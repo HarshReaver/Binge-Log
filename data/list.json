@@ -4670,7 +4670,23 @@
    "title": "No game no life",
    "kind": "anime",
    "status": "watching",
-   "from": "2026-11-26"
+   "from": "2026-11-26",
+   "poster": "anime-no-game-no-life.webp",
+   "info": {
+    "src": "anilist",
+    "id": 19815,
+    "mal": 19815,
+    "name": "No Game, No Life",
+    "format": "TV",
+    "eps": 12,
+    "year": 2014,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Fantasy"
+    ]
+   }
   }
  ]
 }
