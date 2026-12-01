@@ -3064,27 +3064,6 @@
    "group": "indian"
   },
   {
-   "id": "web-mahabharat",
-   "title": "your name",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "web-mahabharat.webp",
-   "info": {
-    "src": "anilist",
-    "id": 21519,
-    "mal": 32281,
-    "name": "Your Name.",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2016,
-    "genres": [
-     "Drama",
-     "Romance",
-     "Supernatural"
-    ]
-   }
-  },
-  {
    "id": "web-the-ba-ds-of-bollywood",
    "title": "The Ba***ds of Bollywood",
    "kind": "web",
