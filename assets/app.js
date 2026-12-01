@@ -1,5 +1,5 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=2';
+import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=3';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account

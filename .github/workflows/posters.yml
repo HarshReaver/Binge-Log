@@ -1,0 +1,44 @@
+# After every change to the list (usually a save from /admin/), give new titles a poster:
+# the image the admin page could not download, or one found by exact name on AniList, TVmaze or IMDb.
+name: Posters for new titles
+
+on:
+  push:
+    branches: [main]
+    paths: [data/list.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: posters
+  cancel-in-progress: false
+
+jobs:
+  posters:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow
+      - run: python tools/fetch_posters.py --ci
+      - name: Save the posters
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing to add."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/list.json posters
+          git commit -m "Posters for new titles"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            sleep 5
+          done
+          # pushes made with this token do not always start a Pages build, so ask for one
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

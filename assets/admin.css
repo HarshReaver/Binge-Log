@@ -72,3 +72,17 @@
   .adm-filters input { flex: 1; }
 }
 .adm-choice .btn { white-space: normal; text-align: left; padding: 8px 14px; }
+
+/* title suggestions (combobox) and the "already on Binge Log" note */
+.combo { position: relative; flex: 1; min-width: 0; }
+.combo input { width: 100%; }
+.sugg { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 30; list-style: none; margin: 0; padding: 4px; background: var(--surface); border: 1px solid var(--line2); border-radius: 8px; max-height: 360px; overflow-y: auto; }
+.sugg-opt { display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 10px; align-items: center; padding: 6px 8px; border-radius: 6px; cursor: pointer; min-height: 44px; }
+.sugg-opt img, .sugg-opt .ph { width: 32px; height: 48px; border-radius: 4px; object-fit: cover; background: var(--raise); display: grid; place-items: center; font-size: 13px; }
+.sugg-opt b { display: block; font-size: 14.5px; line-height: 1.3; }
+.sugg-opt small { display: block; color: var(--muted); font-size: 13px; }
+.sugg-opt:hover, .sugg-opt.active { background: var(--raise); }
+.sugg-opt.active { outline: 2px solid var(--accent); outline-offset: -2px; }
+.on-site { color: var(--accent); }
+.sugg-note { color: var(--muted); font-size: 13.5px; padding: 8px 10px; }
+.dupe { margin: 0; font-size: 13.5px; color: var(--accent); font-weight: 600; }

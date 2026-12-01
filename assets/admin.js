@@ -1,6 +1,6 @@
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=2';
+import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=3';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -129,11 +129,11 @@ async function makePoster(id, source) {
 const posterPaths = name => name ? [`posters/${name}`, `posters/t/${name}`] : [];
 
 /* ---------- poster search (AniList for anime, TVmaze for TV and web) ---------- */
-const AL_FIELDS = 'id idMal format episodes seasonYear startDate{year} genres title{romaji english} coverImage{extraLarge large medium}';
-async function searchAniList(q, kind) {
+const AL_FIELDS = 'id idMal format episodes seasonYear startDate{year} genres synonyms title{romaji english} coverImage{extraLarge large medium}';
+async function searchAniList(q, kind, perPage = 9) {
   const r = await fetch('https://graphql.anilist.co', {
     method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-    body: JSON.stringify({ query: `query($s:String){Page(perPage:9){media(search:$s,type:ANIME,sort:[SEARCH_MATCH]){${AL_FIELDS}}}}`, variables: { s: q } })
+    body: JSON.stringify({ query: `query($s:String){Page(perPage:${perPage}){media(search:$s,type:ANIME,sort:[SEARCH_MATCH]){${AL_FIELDS}}}}`, variables: { s: q } })
   });
   if (r.status === 429) throw new Error('AniList is busy (rate limit). Wait a minute and search again.');
   if (!r.ok) throw new Error('AniList search failed (' + r.status + ').');
@@ -144,6 +144,7 @@ async function searchAniList(q, kind) {
     label: m.title.english || m.title.romaji,
     sub: [FORMATS[m.format] || m.format, m.seasonYear || (m.startDate || {}).year, m.episodes && m.format !== 'MOVIE' ? m.episodes + ' eps' : ''].filter(Boolean).join(' · '),
     thumb: m.coverImage.medium || m.coverImage.large, image: m.coverImage.extraLarge || m.coverImage.large,
+    names: [m.title.english, m.title.romaji].concat(m.synonyms || []).filter(Boolean),
     info: { src: 'anilist', id: m.id, mal: m.idMal, name: m.title.english || m.title.romaji, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, genres: m.genres || [] }
   }));
 }
@@ -155,7 +156,7 @@ async function searchTVmaze(q) {
     const ch = s.network || s.webChannel || {};
     return {
       label: s.name, sub: [ch.name, s.premiered && s.premiered.slice(0, 4)].filter(Boolean).join(' · '),
-      thumb: s.image.medium, image: s.image.original || s.image.medium,
+      thumb: s.image.medium, image: s.image.original || s.image.medium, names: [s.name],
       info: { src: 'tvmaze', id: s.id, name: s.name, year: s.premiered ? +s.premiered.slice(0, 4) : null, net: ch.name || null, genres: s.genres || [] }
     };
   });
@@ -231,7 +232,8 @@ function syncForm() {
 }
 $$('input[name=kind], input[name=status]', form).forEach(r => r.addEventListener('change', syncForm));
 function resetForm() {
-  editing = null; cands = []; form.reset();
+  editing = null; cands = []; picked = null; form.reset();
+  dupeNote.hidden = true; closeSugg();
   putDate(F.fromPrec, F.from, ''); putDate(F.toPrec, F.to, '');
   $('[data-form-h]').textContent = 'Add a title'; saveBtn.textContent = 'Add to Binge Log';
   $('[data-cancel-edit]').hidden = true; $('[data-posterbox]').hidden = true; $('[data-cands]').innerHTML = '';
@@ -244,14 +246,17 @@ $('[data-cancel-edit]').addEventListener('click', () => { resetForm(); say(fstat
 function candHTML(c, i) {
   return `<label class="cand"><input type="radio" name="poster" value="c${i}"><img src="${esc(c.thumb)}" alt="" width="118" height="177" loading="lazy" data-letter="${esc(letter(c.label))}"><b>${esc(c.label)}</b><small>${esc(c.sub)}</small></label>`;
 }
-function renderCands(note) {
+function renderCands(note, preselect, temp) {
+  if (temp) cands = temp; // a placeholder list while a better match loads
   const box = $('[data-cands]'), keep = editing && editing.poster;
   box.innerHTML = (keep ? `<label class="cand"><input type="radio" name="poster" value="keep" checked><img src="${esc(made.get(editing.id) || posterSrc(editing, true))}" alt="" width="118" height="177" data-letter="${esc(letter(editing.title))}"><b>Keep the current poster</b><small>No change</small></label>` : '')
     + cands.map(candHTML).join('')
-    + `<label class="cand"><input type="radio" name="poster" value="none"${keep ? '' : (cands.length ? '' : ' checked')}><span class="ph">No poster</span><b>No poster</b><small>Shows the first letter</small></label>`
+    + `<label class="cand"><input type="radio" name="poster" value="auto"${keep || cands.length ? '' : ' checked'}><span class="ph">Find it for me</span><b>Find it for me</b><small>GitHub looks on AniList, TVmaze and IMDb and adds it in a minute or two</small></label>`
+    + `<label class="cand"><input type="radio" name="poster" value="none"><span class="ph">No poster</span><b>No poster</b><small>Shows the first letter</small></label>`
     + `<label class="cand"><input type="radio" name="poster" value="file"><span class="ph">From this device</span><b>Use my own image</b><small><input class="upl" type="file" accept="image/*" data-file aria-label="Choose an image for the poster"></small></label>`;
   if (!keep && cands.length) box.querySelector('input[value=c0]').checked = true;
-  $('[data-poster-help]').textContent = note || (cands.length ? 'Pick the right one. Its poster, year, format and genres are saved with the title.' : 'No matches. Try a shorter or different title, switch the search site, or use your own image.');
+  if (preselect === 'auto') box.querySelector('input[value=auto]').checked = true;
+  $('[data-poster-help]').textContent = note || (cands.length ? 'Pick the right one. Its poster, year, format and genres are saved with the title.' : 'No matches here. Keep "Find it for me" and GitHub searches AniList, TVmaze and IMDb after you save.');
   $('[data-posterbox]').hidden = false;
   const file = $('[data-file]', box);
   file.addEventListener('change', () => { if (file.files[0]) box.querySelector('input[value=file]').checked = true; });
@@ -266,22 +271,181 @@ async function find() {
 }
 $('[data-find]').addEventListener('click', find);
 $('[data-source]').addEventListener('change', () => { if (!$('[data-posterbox]').hidden) find(); });
-F.title.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); find(); } });
 
+/* ---------- already on the site? (any name, any list) ---------- */
+// "Your Name." and "your name" are the same; so are titles that share an AniList, TVmaze or IMDb id.
+const norm = s => fold(s).replace(/^the\s+/, '').replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
+function dupesOf(title, cand, exceptId) {
+  if (!data) return [];
+  const names = new Set([title].concat((cand && cand.names) || []).map(norm).filter(Boolean));
+  return data.items.filter(x => x.id !== exceptId && (
+    (cand && cand.info && x.info && x.info.src === cand.info.src && String(x.info.id) === String(cand.info.id))
+    || names.has(norm(x.title)) || (x.info && x.info.name && names.has(norm(x.info.name)))));
+}
+function listName(x) {
+  if (x.status === 'next') return 'To watch';
+  if (x.status === 'watching') return 'Watching now';
+  return { anime: 'Anime series', movie: 'Anime movies', web: 'Web series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
+}
+const describe = x => `"${x.title}" (${listName(x)})`;
+const dupeNote = $('#f-dupe');
+let picked = null; // the suggestion chosen for the current title, if any
+function updateDupeNote() {
+  const d = dupesOf(F.title.value.trim(), picked, editing && editing.id);
+  dupeNote.hidden = !d.length || !F.title.value.trim();
+  dupeNote.textContent = d.length ? 'Already on Binge Log: ' + d.slice(0, 3).map(describe).join(', ') + '.' : '';
+}
+
+/* ---------- suggestions while typing ---------- */
+const sugg = $('#f-sugg');
+let suggList = [], suggActive = -1, suggTimer = null, suggSeq = 0;
+function closeSugg() { sugg.hidden = true; F.title.setAttribute('aria-expanded', 'false'); F.title.removeAttribute('aria-activedescendant'); suggActive = -1; }
+function suggRow(s, i) {
+  if (s.local) {
+    const x = s.local, img = x.poster ? `<img src="${esc(made.get(x.id) || posterSrc(x, true))}" alt="" width="32" height="48" data-letter="${esc(letter(x.title))}">` : `<span class="ph" aria-hidden="true">${esc(letter(x.title))}</span>`;
+    return `<li class="sugg-opt is-local" role="option" id="sugg-${i}" data-i="${i}" aria-selected="false">${img}<span><b>${esc(x.title)}</b><small class="on-site">On Binge Log: ${esc(listName(x))}. Pick to change it.</small></span></li>`;
+  }
+  const c = s.cand, d = dupesOf(c.label, c, editing && editing.id);
+  return `<li class="sugg-opt" role="option" id="sugg-${i}" data-i="${i}" aria-selected="false"><img src="${esc(c.thumb)}" alt="" width="32" height="48" data-letter="${esc(letter(c.label))}"><span><b>${esc(c.label)}</b><small>${esc(c.sub)}${d.length ? ` <span class="on-site">· Already on Binge Log (${esc(listName(d[0]))})</span>` : ''}</small></span></li>`;
+}
+function renderSugg(list, busy) {
+  suggList = list; suggActive = -1;
+  sugg.innerHTML = list.map(suggRow).join('')
+    + (busy ? '<li class="sugg-note" role="presentation">Searching...</li>' : list.length ? '' : '<li class="sugg-note" role="presentation">No matches yet. Keep typing, or press Find poster.</li>');
+  sugg.hidden = false; F.title.setAttribute('aria-expanded', 'true'); F.title.removeAttribute('aria-activedescendant');
+}
+// Kitsu matches partial words ("frier" finds Frieren); AniList and TVmaze only match whole words.
+const KITSU_FORMAT = { TV: 'TV', movie: 'MOVIE', ONA: 'ONA', OVA: 'OVA', special: 'SPECIAL', music: 'MUSIC' };
+async function searchKitsu(q, kind) {
+  const r = await fetch('https://kitsu.io/api/edge/anime?page%5Blimit%5D=8&filter%5Btext%5D=' + encodeURIComponent(q)
+    + '&fields%5Banime%5D=canonicalTitle,titles,subtype,startDate,episodeCount,posterImage', { headers: { Accept: 'application/vnd.api+json' } });
+  if (!r.ok) throw new Error('Kitsu search failed (' + r.status + ').');
+  const want = kind === 'movie' ? ['movie'] : ['TV', 'ONA'];
+  const list = ((await r.json()).data || []).filter(a => a.attributes.posterImage);
+  list.sort((a, b) => (want.includes(b.attributes.subtype) ? 1 : 0) - (want.includes(a.attributes.subtype) ? 1 : 0));
+  return list.map(a => {
+    const t = a.attributes, p = t.posterImage, titles = t.titles || {};
+    const label = titles.en || titles.en_us || t.canonicalTitle, year = t.startDate ? +t.startDate.slice(0, 4) : null;
+    const format = KITSU_FORMAT[t.subtype] || t.subtype;
+    return {
+      label, kitsu: true,
+      sub: [FORMATS[format] || format, year, t.episodeCount && t.subtype !== 'movie' ? t.episodeCount + ' eps' : ''].filter(Boolean).join(' · '),
+      thumb: p.small || p.tiny || p.medium, image: p.large || p.original || p.medium,
+      names: [label, t.canonicalTitle, titles.en_jp, titles.en_us].filter(Boolean), // not abbreviatedTitles: an ad lists "Your Name." there
+      info: { src: 'kitsu', id: a.id, name: label, format, eps: t.episodeCount || null, year }
+    };
+  });
+}
+// Wikipedia matches the start of a title ("panch" finds Panchayat); keep only pages about shows and films.
+async function searchWikipedia(q) {
+  const r = await fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=prefixsearch&gpslimit=10&gpssearch='
+    + encodeURIComponent(q) + '&prop=description%7Cpageimages&piprop=thumbnail&pithumbsize=480');
+  if (!r.ok) throw new Error('Wikipedia search failed (' + r.status + ').');
+  const pages = Object.values(((await r.json()).query || {}).pages || {}).sort((a, b) => a.index - b.index);
+  return pages.filter(p => /\b(series|show|sitcom|anime|film|drama)\b/i.test(p.description || '') && !/\bseason\b/i.test(p.title)).map(p => {
+    const label = p.title.replace(/\s*\([^()]*\b(series|film|show|TV)\b[^()]*\)$/i, '');
+    return {
+      label, wiki: true, sub: (p.description || '') + ' (Wikipedia)', thumb: p.thumbnail && p.thumbnail.source, image: p.thumbnail && p.thumbnail.source, names: [label],
+      info: { src: 'wikipedia', name: p.title, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_')) }
+    };
+  });
+}
+async function suggest(q) {
+  const seq = ++suggSeq, fq = fold(q), kind = F.kind.value;
+  const local = data.items.filter(x => fold(x.title + ' ' + ((x.info && x.info.name) || '')).includes(fq)).slice(0, 3).map(x => ({ local: x }));
+  renderSugg(local, true);
+  const settle = p => p.then(v => v, () => []);
+  let found;
+  if (kind === 'web') {
+    const [wiki, tvAll] = await Promise.all([settle(searchWikipedia(q)), q.length >= 3 ? settle(searchTVmaze(q)) : Promise.resolve([])]);
+    const firstWord = fold(q).split(/\s+/)[0];
+    const tv = tvAll.filter(c => fold(c.label).includes(firstWord)); // TVmaze also returns look-alikes ("Punch" for "panch")
+    const seen = new Set(tv.map(c => norm(c.label)));
+    found = tv.filter(c => norm(c.label).startsWith(norm(q).slice(0, 3))).concat(wiki.filter(c => !seen.has(norm(c.label)))).concat(tv.filter(c => !norm(c.label).startsWith(norm(q).slice(0, 3))));
+  } else {
+    found = await settle(searchKitsu(q, kind));
+    if (!found.length) found = await settle(searchAniList(q, kind, 8));
+  }
+  if (seq !== suggSeq || F.title.value.trim() !== q) return; // the text changed while we waited
+  renderSugg(local.concat(found.slice(0, 7).map(c => ({ cand: c }))), false);
+}
+function moveSugg(step) {
+  const opts = $$('.sugg-opt', sugg); if (!opts.length) return;
+  suggActive = (suggActive + step + opts.length) % opts.length;
+  opts.forEach((o, i) => { o.classList.toggle('active', i === suggActive); o.setAttribute('aria-selected', String(i === suggActive)); });
+  F.title.setAttribute('aria-activedescendant', opts[suggActive].id);
+  opts[suggActive].scrollIntoView({ block: 'nearest' });
+}
+function chooseSugg(i) {
+  const s = suggList[i]; if (!s) return;
+  closeSugg();
+  if (s.local) {
+    loadIntoForm(s.local);
+    say(fstatus, `"${s.local.title}" is already on Binge Log (${listName(s.local)}). Change it here, for example the status or dates, then press Save changes.`);
+    return;
+  }
+  const c = s.cand, kind = F.kind.value, others = suggList.filter(x => x.cand && x.cand !== c).map(x => x.cand);
+  picked = c;
+  F.title.value = c.label;
+  updateDupeNote();
+  F.title.focus();
+  if (c.kitsu) { // prefer AniList's entry for the same show: genres, and links to AniList and MyAnimeList
+    renderCands('Finding the best poster...', null, [c]);
+    searchAniList(c.names[1] || c.label, kind, 8).then(al => {
+      const names = new Set(c.names.map(norm));
+      const same = al.find(m => m.names.some(n => names.has(norm(n))));
+      if (same) { picked = same; cands = [same, c].concat(al.filter(m => m !== same)); } else cands = [c].concat(al);
+      renderCands(); updateDupeNote();
+    }, () => { cands = [c].concat(others); renderCands(); });
+    return;
+  }
+  if (c.wiki) { // Wikipedia knows the name; TVmaze usually has the poster
+    renderCands('Finding the poster...', null, [c]);
+    searchTVmaze(c.label).then(tv => {
+      const same = tv.find(m => norm(m.label) === norm(c.label));
+      if (same) { picked = same; cands = [same].concat(tv.filter(m => m !== same), c.image ? [c] : []); renderCands(); }
+      else { cands = tv.concat(c.image ? [c] : []); renderCands('No exact poster match. Keep "Find it for me" and GitHub also checks IMDb, or pick one.', 'auto'); }
+      updateDupeNote();
+    }, () => { cands = c.image ? [c] : []; renderCands(null, 'auto'); });
+    return;
+  }
+  cands = [c].concat(others);
+  renderCands();
+}
+F.title.addEventListener('input', () => {
+  picked = null; updateDupeNote();
+  clearTimeout(suggTimer);
+  const q = F.title.value.trim();
+  if (q.length < 2 || !data) { closeSugg(); return; }
+  suggTimer = setTimeout(() => suggest(q), 350);
+});
+F.title.addEventListener('keydown', e => {
+  const open = !sugg.hidden;
+  if (e.key === 'ArrowDown') { e.preventDefault(); if (!open && F.title.value.trim().length >= 2) suggest(F.title.value.trim()); else moveSugg(1); }
+  else if (e.key === 'ArrowUp' && open) { e.preventDefault(); moveSugg(-1); }
+  else if (e.key === 'Escape' && open) { e.preventDefault(); closeSugg(); }
+  else if (e.key === 'Enter') { e.preventDefault(); if (open && suggActive >= 0) chooseSugg(+$$('.sugg-opt', sugg)[suggActive].dataset.i); else { closeSugg(); find(); } }
+});
+F.title.addEventListener('blur', () => setTimeout(closeSugg, 150));
+sugg.addEventListener('mousedown', e => { const li = e.target.closest('.sugg-opt'); if (li) { e.preventDefault(); chooseSugg(+li.dataset.i); } });
+
+/* ---------- a small question dialog ---------- */
 const choiceDlg = $('[data-choice]');
-function askChoice(oldTitle, newTitle) {
+function ask(heading, text, buttons) {
   return new Promise(resolve => {
-    $('[data-ch-h]').textContent = `Change "${oldTitle}" or add "${newTitle}"?`;
-    $('[data-ch-text]').textContent = `You are editing "${oldTitle}" and the title now says "${newTitle}". Add "${newTitle}" as a separate title and keep "${oldTitle}", or replace "${oldTitle}" with it?`;
-    $('[data-ch-new]').textContent = `Add "${newTitle}"`;
-    $('[data-ch-replace]').textContent = `Replace "${oldTitle}"`;
-    const done = v => { choiceDlg.close(); resolve(v); };
-    $('[data-ch-new]').onclick = () => done('new');
-    $('[data-ch-replace]').onclick = () => done('replace');
-    $('[data-ch-cancel]').onclick = () => done('cancel');
-    choiceDlg.onclose = () => resolve('cancel'); // Escape or the backdrop: save nothing
+    $('[data-ch-h]').textContent = heading;
+    $('[data-ch-text]').textContent = text;
+    const box = $('[data-ch-btns]');
+    box.innerHTML = '';
+    buttons.forEach(([value, label, main]) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'btn' + (main ? ' btn-main' : ''); b.textContent = label;
+      b.addEventListener('click', () => { choiceDlg.close(); resolve(value); });
+      box.appendChild(b);
+    });
+    choiceDlg.onclose = () => resolve('cancel'); // Escape or the backdrop: do nothing
     choiceDlg.showModal();
-    $('[data-ch-new]').focus();
+    box.firstChild.focus();
   });
 }
 function newId(kind, status, title) {
@@ -306,9 +470,32 @@ form.addEventListener('submit', async e => {
   // Typing a different title while editing usually means "add this", not "turn that title into this"
   // (2 Dec 2026: an edit of Mahabharat became "your name" and was then deleted). Ask which one.
   if (was && fold(title) !== fold(was.title)) {
-    const choice = await askChoice(was.title, title);
+    const choice = await ask(`Change "${was.title}" or add "${title}"?`,
+      `You are editing "${was.title}" and the title now says "${title}". Add "${title}" as a separate title and keep "${was.title}", or replace "${was.title}" with it?`,
+      [['new', `Add "${title}"`, true], ['replace', `Replace "${was.title}"`], ['cancel', 'Cancel']]);
     if (choice === 'cancel') { say(fstatus, 'Nothing was saved.'); return; }
     if (choice === 'new') was = null;
+  }
+  const pickEl = form.querySelector('input[name=poster]:checked');
+  let pick = (pickEl && pickEl.value) || (was && was.poster ? 'keep' : 'auto');
+  if (pick === 'keep' && !(was && was.poster)) pick = 'auto'; // "keep" belonged to the title being edited
+  const chosen = pick.startsWith('c') ? cands[+pick.slice(1)] : null;
+  // The same show under another name, or in another list (to watch, watching): say so before adding it twice.
+  if (!was) {
+    const d = dupesOf(title, chosen || picked, null);
+    if (d.length) {
+      const c = await ask('Already on Binge Log',
+        `${describe(d[0])} is already on the site${d.length > 1 ? `, and ${d.length - 1} more like it` : ''}. Update that one (for example move it from To watch to Watched), or add this as a separate title?`,
+        [['update', `Update "${d[0].title}"`, true], ['add', 'Add anyway'], ['cancel', 'Cancel']]);
+      if (c === 'cancel') { say(fstatus, 'Nothing was saved.'); return; }
+      if (c === 'update') {
+        const patch = { status }; if (from) patch.from = from; if (to) patch.to = to;
+        const n = F.note.value.trim(); if (n) patch.note = n;
+        loadIntoForm(d[0], patch);
+        say(fstatus, `Now changing "${d[0].title}". Check the status and dates, then press Save changes.`);
+        return;
+      }
+    }
   }
   const it = { id: was ? was.id : newId(kind, status, title), title, kind, status };
   if (kind === 'web') it.group = F.group.value;
@@ -317,23 +504,28 @@ form.addEventListener('submit', async e => {
   const note = F.note.value.trim(); if (note) it.note = note;
   if (was && was.mark) it.mark = was.mark;
 
-  let pick = (form.querySelector('input[name=poster]:checked') || {}).value || (was && was.poster ? 'keep' : 'none');
-  if (pick === 'keep' && !(was && was.poster)) pick = 'none'; // "keep" belonged to the title being edited
   saveBtn.disabled = true;
-  let files = [];
+  let files = [], later = false;
   try {
     if (pick === 'keep') { it.poster = was.poster; if (was.info) it.info = was.info; }
-    else if (pick.startsWith('c')) {
+    else if (chosen) {
       say(fstatus, 'Making the poster...');
-      const c = cands[+pick.slice(1)], p = await makePoster(it.id, [c.image, c.thumb]);
-      it.poster = p.name; it.info = c.info; files = p.files;
+      it.info = chosen.info;
+      try { const p = await makePoster(it.id, [chosen.image, chosen.thumb]); it.poster = p.name; files = p.files; }
+      catch (err) { it.posterUrl = chosen.image || chosen.thumb; later = true; } // GitHub downloads it instead
+    } else if (pick === 'auto') {
+      if (was && was.info) it.info = was.info;
+      later = true; // GitHub looks it up after the save (tools/fetch_posters.py --ci)
+    } else if (pick === 'none') {
+      it.noPoster = true;
+      if (was && was.info) it.info = was.info;
     } else if (pick === 'file') {
       const f = $('[data-file]').files[0];
       if (!f) throw new Error('Choose an image file first, or pick another option.');
       say(fstatus, 'Making the poster...');
       const p = await makePoster(it.id, f); it.poster = p.name; files = p.files;
       if (was && was.info) it.info = was.info;
-    } else if (was && was.info && pick === 'none') { it.info = was.info; }
+    }
     say(fstatus, 'Saving to GitHub...');
     const verb = was ? (was.status !== 'watched' && status === 'watched' ? 'Mark watched' : was.status === 'next' && status === 'watching' ? 'Start watching' : 'Edit') : 'Add';
     const sha = await save(`${verb}: ${title}`, list => {
@@ -344,7 +536,7 @@ form.addEventListener('submit', async e => {
       return old.poster && old.poster !== it.poster ? posterPaths(old.poster) : [];
     }, files);
     resetForm(); renderRows();
-    say(fstatus, `${was ? 'Saved' : 'Added'} "${title}". binge.harver.in shows it in about a minute.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+    say(fstatus, `${was ? 'Saved' : 'Added'} "${title}". binge.harver.in shows it in about a minute` + (later ? '; GitHub adds the poster a minute or two after that.' : '.'), 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
     F.title.focus();
   } catch (err) { say(fstatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
   saveBtn.disabled = false;
@@ -355,7 +547,8 @@ const rows = $('[data-rows]'), lq = $('[data-lq]'), lf = $('[data-lf]');
 function rowHTML(it) {
   const src = made.get(it.id) || posterSrc(it, true);
   const pic = it.poster ? `<img class="thumb" src="${esc(src)}" width="40" height="60" alt="" loading="lazy" data-letter="${esc(letter(it.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(it.title))}</span>`;
-  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null].filter(Boolean).join(' · ');
+  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
+    !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null].filter(Boolean).join(' · ');
   const acts = [`<button class="btn" type="button" data-act="edit">Edit</button>`];
   if (it.status === 'next') acts.push(`<button class="btn" type="button" data-act="start">Start watching</button>`);
   if (it.status !== 'watched') acts.push(`<button class="btn" type="button" data-act="done">Mark watched</button>`);

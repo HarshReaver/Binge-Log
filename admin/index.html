@@ -11,8 +11,8 @@
 <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css?v=1">
-<link rel="stylesheet" href="/assets/admin.css?v=2">
-<script type="module" src="/assets/admin.js?v=2"></script>
+<link rel="stylesheet" href="/assets/admin.css?v=3">
+<script type="module" src="/assets/admin.js?v=4"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -63,7 +63,11 @@
     </fieldset>
     <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="indian">Indian</option><option value="mcu">Marvel (MCU)</option><option value="animated">Animated</option><option value="asian">Asian originals</option><option value="hollywood">Other Hollywood</option></select></div>
     <div class="field"><label for="f-title">Title</label>
-      <div class="adm-title"><input id="f-title" name="title" autocomplete="off" aria-describedby="f-title-err" required><button class="btn" type="button" data-find>Find poster</button></div>
+      <div class="adm-title"><div class="combo"><input id="f-title" name="title" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="f-sugg" autocomplete="off" spellcheck="false" aria-describedby="f-title-help f-title-err f-dupe" required>
+        <ul class="sugg" id="f-sugg" role="listbox" aria-label="Suggestions" hidden></ul></div>
+        <button class="btn" type="button" data-find>Find poster</button></div>
+      <p class="help" id="f-title-help">Type a few letters and pick from the list: it fills in the name and the poster.</p>
+      <p class="dupe" id="f-dupe" role="status" hidden></p>
       <p class="err" id="f-title-err" hidden>Type the title.</p></div>
     <div class="adm-posters" data-posterbox hidden>
       <div class="adm-posters-top"><p class="help" data-poster-help>Pick the right one. Its poster, year, format and genres are saved with the title.</p>
@@ -97,7 +101,7 @@
 <dialog class="adm-confirm" data-choice aria-labelledby="ch-h">
   <h2 id="ch-h" data-ch-h>Change this title or add a new one?</h2>
   <p data-ch-text></p>
-  <div class="fb-actions adm-choice"><button class="btn btn-main" type="button" data-ch-new>Add as a new title</button><button class="btn" type="button" data-ch-replace>Replace it</button><button class="btn" type="button" data-ch-cancel>Cancel</button></div>
+  <div class="fb-actions adm-choice" data-ch-btns></div>
 </dialog>
 <dialog class="adm-confirm" data-confirm aria-labelledby="cf-h">
   <h2 id="cf-h" data-cf-h>Delete this title?</h2>

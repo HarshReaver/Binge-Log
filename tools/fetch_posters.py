@@ -147,8 +147,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--only', nargs='*', help='item ids to (re)do, even if they have a poster')
     ap.add_argument('--dry', action='store_true', help='match only, no downloads')
+    ap.add_argument('--ci', action='store_true', help='what GitHub runs after each save (see .github/workflows/posters.yml)')
+    ap.add_argument('--root', help='work on another copy of the site (for tests)')
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding='utf-8')
+    if a.root:
+        global ROOT, LIST, OVR, CACHE
+        ROOT = os.path.abspath(a.root)
+        LIST, OVR, CACHE = (os.path.join(ROOT, 'data', 'list.json'), os.path.join(ROOT, 'tools', 'poster_overrides.json'),
+                            os.path.join(ROOT, 'tools', '.match_cache.json'))
+    if a.ci:
+        return ci_run()
     data = json.load(open(LIST, encoding='utf-8'))
     ovr = json.load(open(OVR, encoding='utf-8')) if os.path.exists(OVR) else {}
     todo = [it for it in data['items'] if (a.only and it['id'] in a.only) or (not a.only and not it.get('poster'))]
@@ -214,6 +223,79 @@ def main():
             json.dump(data, fh, ensure_ascii=False, indent=1)
             fh.write('\n')
         print('\nlist.json updated')
+
+
+def imdb_lookup(title, kind):
+    """IMDb's search-box lookup (no official free API exists). Exact title matches only."""
+    raw = http('https://v3.sg.media-imdb.com/suggestion/x/' + urllib.parse.quote(title.lower()) + '.json')
+    want = {'movie': ('movie', 'tvMovie', 'video'), 'anime': ('tvSeries', 'tvMiniSeries'), 'web': ('tvSeries', 'tvMiniSeries', 'tvSpecial')}[kind]
+    for x in (json.loads(raw).get('d', []) if raw else []):
+        if x.get('qid') in want and (x.get('i') or {}).get('imageUrl') and norm(x.get('l')) == norm(title):
+            return {'src': 'imdb', 'id': x['id'], 'name': x['l'], 'year': x.get('y')}, x['i']['imageUrl']
+    return None, None
+
+
+def ci_find(it):
+    """A new title with no poster: AniList (anime), then TVmaze, then IMDb. Only exact names count,
+    because nobody checks these matches by hand."""
+    title, kind = it['title'], it['kind']
+    if kind in ('anime', 'movie'):
+        want = ('MOVIE',) if kind == 'movie' else ('TV', 'TV_SHORT', 'ONA')
+        for m in anilist_search(title, {}):
+            names = [m['title'].get('english'), m['title'].get('romaji')] + (m.get('synonyms') or [])
+            if m.get('format') in want and norm(title) in {norm(n) for n in names if n}:
+                return anime_info(m)
+    if kind != 'movie':
+        raw = http('https://api.tvmaze.com/search/shows?q=' + urllib.parse.quote(title))
+        for r in (json.loads(raw) if raw else []):
+            if norm(r['show']['name']) == norm(title) and r['show'].get('image'):
+                return tvmaze(None, None, r['show']['id'])
+    return imdb_lookup(title, kind)
+
+
+def ci_run():
+    """Give every title saved from the admin page a poster: the image the page could not download
+    (posterUrl), or one found by name. Titles marked noPoster, or already tried, are left alone."""
+    import datetime
+    data = json.load(open(LIST, encoding='utf-8'))
+    changed = 0
+    for it in data['items']:
+        if it.get('poster') and not it.get('posterUrl'):
+            continue
+        if it.get('noPoster') or (it.get('posterTried') and not it.get('posterUrl')):
+            continue
+        tries = []
+        if it.get('posterUrl'):
+            tries.append((it.get('info'), it['posterUrl']))
+        try:
+            tries.append(ci_find(it))
+        except Exception as e:  # a search site is down: try again on the next save
+            print(f'search failed for {it["title"]}: {e}')
+        done = False
+        for info, img in tries:
+            if not img:
+                continue
+            try:
+                it['poster'] = save_poster(img, it['id'])
+                if info:
+                    it['info'] = info
+                done = True
+                break
+            except Exception as e:
+                print(f'download failed for {it["title"]}: {e}')
+        it.pop('posterUrl', None)
+        if done:
+            it.pop('posterTried', None)
+            print(f'poster added: {it["title"]}')
+        else:
+            it['posterTried'] = datetime.date.today().isoformat()
+            print(f'no poster found: {it["title"]} (shows its first letter; pick one in the admin page)')
+        changed += 1
+    if changed:
+        with open(LIST, 'w', encoding='utf-8', newline='\n') as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+    print(f'{changed} titles updated')
 
 
 if __name__ == '__main__':

@@ -23,7 +23,8 @@ The admin page then adds, edits, marks as watched and deletes titles. It finds t
 | `admin/`, `assets/admin.js` | The admin page (not linked from the site, `noindex`). |
 | `data/list.json` | Every title: `title`, `kind` (anime, movie, web), `status` (watched, watching, next), `from` and `to` dates (`YYYY`, `YYYY-MM` or `YYYY-MM-DD`), `note`, `group` for web series, `mark` for titles Harsh coloured green in his original list, `poster` file name, and `info` (AniList or TVmaze id, year, format, episodes, genres). |
 | `posters/`, `posters/t/` | Posters, 320 x 480 and 96 x 144 WebP. |
-| `tools/fetch_posters.py` | Bulk poster finder for titles without one; `tools/poster_overrides.json` pins the right match. |
+| `tools/fetch_posters.py` | Bulk poster finder for titles without one; `tools/poster_overrides.json` pins the right match. With `--ci` it is what GitHub runs after each save. |
+| `.github/workflows/posters.yml` | After every change to the list: posters for new titles (the one the admin page could not download, or one found by exact name on AniList, TVmaze, then IMDb), committed by github-actions. |
 | `tools/mock_github.py` | A local stand-in for the GitHub API, to test the admin page without touching this repository. |
 | `DESIGN.md` | Design direction and the reason for each decision. |
 
