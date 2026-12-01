@@ -2576,28 +2576,6 @@
    }
   },
   {
-   "id": "movie-bleach-fade-to-black",
-   "title": "Bleach: Fade to Black",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-bleach-fade-to-black.webp",
-   "info": {
-    "src": "anilist",
-    "id": 4835,
-    "mal": 4835,
-    "name": "Bleach the Movie: Fade to Black",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2008,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Drama",
-     "Supernatural"
-    ]
-   }
-  },
-  {
    "id": "movie-demon-slayer-infinity-castle",
    "title": "Demon Slayer: Infinity Castle",
    "kind": "movie",
