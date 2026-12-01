@@ -2598,26 +2598,6 @@
    }
   },
   {
-   "id": "movie-bleach-hell-verse",
-   "title": "Bleach: Hell Verse",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-bleach-hell-verse.webp",
-   "info": {
-    "src": "anilist",
-    "id": 8247,
-    "mal": 8247,
-    "name": "Bleach the Movie: Hell Verse",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2010,
-    "genres": [
-     "Action",
-     "Supernatural"
-    ]
-   }
-  },
-  {
    "id": "movie-demon-slayer-infinity-castle",
    "title": "Demon Slayer: Infinity Castle",
    "kind": "movie",
