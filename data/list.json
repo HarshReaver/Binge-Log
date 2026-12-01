@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-12-01",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -4600,6 +4600,26 @@
      "Drama",
      "Romance",
      "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-web-better-call-saul",
+   "title": "Better call saul",
+   "kind": "web",
+   "status": "next",
+   "group": "hollywood",
+   "poster": "next-web-better-call-saul.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 618,
+    "name": "Better Call Saul",
+    "year": 2015,
+    "net": "AMC",
+    "genres": [
+     "Drama",
+     "Crime",
+     "Legal"
     ]
    }
   }
