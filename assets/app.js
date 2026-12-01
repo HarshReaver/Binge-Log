@@ -1,0 +1,534 @@
+// Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
+import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME } from './shared.js?v=1';
+
+const LIVE = location.hostname === 'binge.harver.in';
+const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
+const GA_ID = 'G-LHD2E6JC1V'; // the harver.in GA4 stream, shared by every harver.in site (split reports by hostname)
+const W3F_KEY = ''; // Web3Forms access key of the "Binge Log" form. Empty: Send opens the visitor's email app instead.
+const CONSENT_KEY = 'bl-cookies';
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } return v; }
+const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+const fold = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+
+/* ---------- theme ---------- */
+function paintTheme() {
+  const dark = document.documentElement.dataset.theme !== 'light';
+  $$('[data-theme-toggle]').forEach(b => b.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme'));
+  const tc = $('meta[name=theme-color]'); if (tc) tc.content = dark ? '#131313' : '#faf9f7';
+}
+$$('[data-theme-toggle]').forEach(b => b.addEventListener('click', () => {
+  const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t; store('bl-theme', t); paintTheme();
+}));
+paintTheme();
+
+/* ---------- images: fade in once loaded, letter tile if a poster fails ---------- */
+document.addEventListener('load', e => { if (e.target.tagName === 'IMG') e.target.classList.add('ok'); }, true);
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (img.tagName !== 'IMG' || !img.dataset.letter) return;
+  const s = document.createElement('span');
+  s.className = img.className.replace(/\bok\b/, '').trim() + ' ph';
+  s.setAttribute('aria-hidden', 'true');
+  s.textContent = img.dataset.letter;
+  img.replaceWith(s);
+}, true);
+
+/* ---------- state ---------- */
+const TABS = {
+  anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
+  movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
+  web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
+  next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
+};
+const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view') === 'grid' ? 'grid' : 'list', open: {} };
+let items = [], byId = new Map(), current = [];
+const panel = $('#panel');
+const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
+const genreOk = it => !state.genre || ((it.info && it.info.genres) || []).includes(state.genre);
+const sortVal = () => state.sort[state.tab] || TABS[state.tab].sorts[0][0];
+const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : 'web';
+
+/* ---------- markup ---------- */
+function hi(text) { // highlight the search words inside a title, accent-insensitive
+  const words = fold(state.q).split(/\s+/).filter(Boolean);
+  text = String(text);
+  if (!words.length) return esc(text);
+  let f = ''; const map = [];
+  for (let i = 0; i < text.length; i++) for (const c of fold(text[i])) { f += c; map.push(i); }
+  const marks = new Array(text.length).fill(false);
+  words.forEach(w => { let i = f.indexOf(w); while (i !== -1) { for (let k = i; k < i + w.length; k++) marks[map[k]] = true; i = f.indexOf(w, i + w.length); } });
+  let out = '', on = false;
+  for (let i = 0; i < text.length; i++) {
+    if (marks[i] !== on) { out += marks[i] ? '<mark>' : '</mark>'; on = marks[i]; }
+    out += esc(text[i]);
+  }
+  return out + (on ? '</mark>' : '');
+}
+function pic(it, cls, w, h, small) {
+  const L = esc(letter(it.title));
+  if (!it.poster) return `<span class="${cls} ph" aria-hidden="true">${L}</span>`;
+  return `<img class="${cls}" src="${esc(posterSrc(it, small))}" width="${w}" height="${h}" alt="" loading="lazy" decoding="async" data-letter="${L}">`;
+}
+function stub(it) {
+  const k = keyDate(it);
+  if (!k) return '<span class="stub"></span>';
+  const p = parts(k);
+  if (p.d) return `<span class="stub"><b>${p.d}</b><span>${M[p.m - 1]}</span></span>`;
+  if (p.m) return `<span class="stub"><b>${M[p.m - 1]}</b></span>`;
+  return `<span class="stub"><span>${p.y}</span></span>`;
+}
+const dated = it => it.kind === 'anime' && it.status !== 'next';
+function sub(it) {
+  const b = [], info = it.info || {};
+  if (state.q) b.push(it.status === 'next' ? 'To watch' : KIND[it.kind]);
+  if (it.note) b.push(`<span class="note">${hi(it.note)}</span>`);
+  if (it.kind === 'web' && (state.q || sortVal() === 'az')) b.push(esc(GROUPS[it.group] || ''));
+  if (it.kind === 'web' && info.net) b.push(esc(info.net));
+  if ((it.kind === 'movie' || it.kind === 'web') && info.year) b.push(info.year);
+  if (it.status === 'next' && it.kind === 'anime' && !/episode/i.test(it.note || '') && info.eps) b.push(info.eps + ' episodes');
+  const g = (info.genres || []).slice(0, 3).join(', ');
+  if (g) b.push(esc(g));
+  return b.join(' &middot; ');
+}
+function row(it) {
+  const d = dated(it), w = d ? when(it) : '', sp = d ? span(it) : '';
+  let aside = '';
+  if (it.status === 'watching') aside = `<span class="when"><span class="live">Watching now</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
+  else if (w) aside = `<span class="when">${esc(w)}${sp ? `<small>${sp}</small>` : ''}</span>`;
+  return `<li><a class="row${d ? '' : ' nodate'}" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}${d ? stub(it) : ''}<span><span class="t">${it.mark ? '<span class="mark" title="Green in Harsh\'s original list"></span>' : ''}${hi(it.title)}</span><span class="sub">${sub(it)}</span></span>${aside}</a></li>`;
+}
+function card(it) {
+  const info = it.info || {};
+  const w = it.status === 'watching' ? 'Watching now' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
+  return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? '<span class="mark" title="Green in Harsh\'s original list"></span>' : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
+}
+const listOf = arr => state.view === 'grid' ? `<ul class="grid">${arr.map(card).join('')}</ul>` : `<ul class="list">${arr.map(row).join('')}</ul>`;
+function section(key, title, arr, opts = {}) {
+  const saved = state.open[state.tab + ':' + key];
+  const open = saved === undefined ? !!opts.open : saved;
+  const n = arr.length, unit = n === 1 ? opts.unit.replace(/s$/, '').replace(/^serie$/, 'series') : opts.unit;
+  return `<details class="sec" data-key="${esc(key)}"${open ? ' open' : ''}><summary><h2${opts.small ? ' class="small"' : ''}>${esc(title)}</h2><span class="c">${n} ${unit}</span></summary>${opts.key || ''}${listOf(arr)}</details>`;
+}
+
+/* ---------- toolbar ---------- */
+const bar = $('[data-bar]'), sortSel = $('[data-sort]'), genreSel = $('[data-genre]');
+function fillBar() {
+  sortSel.innerHTML = TABS[state.tab].sorts.map(([v, l]) => `<option value="${v}"${v === sortVal() ? ' selected' : ''}>${l}</option>`).join('');
+  const counts = new Map();
+  items.filter(TABS[state.tab].has).forEach(it => ((it.info && it.info.genres) || []).forEach(g => counts.set(g, (counts.get(g) || 0) + 1)));
+  if (state.genre && !counts.has(state.genre)) state.genre = '';
+  genreSel.innerHTML = '<option value="">All genres</option>' + [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([g, n]) => `<option value="${esc(g)}"${g === state.genre ? ' selected' : ''}>${esc(g)} (${n})</option>`).join('');
+  $('[data-pickbtn]').hidden = state.tab !== 'next';
+  bar.hidden = false;
+}
+sortSel.addEventListener('change', () => { state.sort[state.tab] = sortSel.value; render(); });
+genreSel.addEventListener('change', () => { state.genre = genreSel.value; render(); });
+$('[data-openall]').addEventListener('click', () => $$('details.sec', panel).forEach(d => { d.open = true; }));
+$('[data-closeall]').addEventListener('click', () => $$('details.sec', panel).forEach(d => { d.open = false; }));
+panel.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sec')) state.open[state.tab + ':' + d.dataset.key] = d.open; }, true);
+
+/* ---------- render ---------- */
+function render() {
+  $('[data-tabs]').classList.toggle('searching', !!state.q);
+  panel.setAttribute('aria-busy', 'false');
+  if (state.q) return renderSearch();
+  fillBar();
+  const t = state.tab, s = sortVal(), unit = TABS[t].unit;
+  let arr = items.filter(TABS[t].has).filter(genreOk), html = '', grouped = false;
+  if (t === 'anime' && (s === 'new' || s === 'old')) {
+    grouped = true;
+    const by = new Map();
+    arr.forEach(it => { const y = yearOf(it), g = y >= 2021 ? String(y) : 'Before 2021'; if (!by.has(g)) by.set(g, []); by.get(g).push(it); });
+    const keys = [...by.keys()].filter(k => k !== 'Before 2021').sort((a, b) => b - a);
+    if (by.has('Before 2021')) keys.push('Before 2021');
+    if (s === 'old') keys.reverse();
+    const cmp = (a, b) => keyDate(a).localeCompare(keyDate(b)) || a.i - b.i;
+    current = [];
+    keys.forEach((k, n) => {
+      const list = by.get(k).slice().sort((a, b) => s === 'new' ? cmp(b, a) : cmp(a, b));
+      current.push(...list);
+      const key = list.some(x => x.mark) ? '<p class="key"><span class="mark"></span>Green: marked green in Harsh\'s original list.</p>' : '';
+      html += section(k, k, list, { open: n === 0, unit, key });
+    });
+  } else if (t === 'web' && s === 'group') {
+    grouped = true; current = [];
+    Object.keys(GROUPS).forEach((g, n) => {
+      const list = arr.filter(x => x.group === g);
+      if (!list.length) return;
+      current.push(...list);
+      html += section(g, GROUPS[g], list, { open: n === 0, unit, small: true });
+    });
+  } else if (t === 'next' && s === 'list') {
+    grouped = true; current = [];
+    [['anime', 'Anime series', 'series'], ['movie', 'Movies', 'movies'], ['web', 'Web series', 'series']].forEach(([k, label, u]) => {
+      const list = arr.filter(x => x.kind === k);
+      if (!list.length) return;
+      current.push(...list);
+      html += section(k, label, list, { open: true, unit: u, small: true });
+    });
+  } else {
+    if (s === 'az') arr.sort(az);
+    else if (s === 'long') arr.sort((a, b) => (days(b) ?? -1) - (days(a) ?? -1) || a.i - b.i);
+    else if (s === 'year') arr.sort((a, b) => ((a.info && a.info.year) || 9999) - ((b.info && b.info.year) || 9999) || az(a, b));
+    else if (s === 'eps') arr.sort((a, b) => (episodes(a) ?? 1e6) - (episodes(b) ?? 1e6) || az(a, b));
+    current = arr;
+    html = listOf(arr);
+    if (s === 'long') html = '<p class="key">Only series with a start and finish day in the list have a length; the rest follow.</p>' + html;
+  }
+  $('[data-openall]').hidden = $('[data-closeall]').hidden = !grouped;
+  if (!arr.length) {
+    html = state.genre
+      ? `<div class="state"><p>Nothing in this tab has the genre ${esc(state.genre)}.</p><button class="btn" type="button" data-allgenres>Show all genres</button></div>`
+      : `<p class="state">${t === 'next' ? 'Nothing is queued up right now.' : 'Nothing here yet.'}</p>`;
+    $('[data-openall]').hidden = $('[data-closeall]').hidden = true;
+  }
+  panel.innerHTML = html;
+}
+function hay(it) {
+  if (!it._hay) {
+    const info = it.info || {};
+    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : ''].join(' '));
+  }
+  return it._hay;
+}
+function renderSearch() {
+  bar.hidden = true;
+  const words = fold(state.q).split(/\s+/).filter(Boolean);
+  const first = fold(state.q.trim());
+  const res = items.filter(it => words.every(w => hay(it).includes(w)))
+    .sort((a, b) => (fold(b.title).startsWith(first) - fold(a.title).startsWith(first)) || az(a, b));
+  current = res;
+  const q = esc(state.q.trim());
+  if (!res.length) {
+    panel.innerHTML = `<div class="state"><p>No title matches "${q}".</p><p>Think Harsh should watch it?</p><button class="btn" type="button" data-feedback data-topic="suggest" data-title="${q}">Suggest it</button></div>`;
+    return;
+  }
+  panel.innerHTML = `<p class="results-h"><b>${res.length}</b> ${res.length === 1 ? 'title matches' : 'titles match'} "${q}"</p>` + listOf(res);
+}
+panel.addEventListener('click', e => {
+  if (e.target.closest('[data-allgenres]')) { state.genre = ''; render(); }
+  const retry = e.target.closest('[data-retry]'); if (retry) load();
+});
+
+/* ---------- tabs ---------- */
+const tabBtns = $$('[data-tab]');
+function setTab(t, focus) {
+  state.tab = t;
+  tabBtns.forEach(b => {
+    const on = b.dataset.tab === t; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1;
+    if (on) { if (focus) b.focus(); const bar = b.parentElement; if (b.offsetLeft + b.offsetWidth > bar.scrollLeft + bar.clientWidth || b.offsetLeft < bar.scrollLeft) bar.scrollLeft = b.offsetLeft - 16; } // phones: keep the chosen tab in view
+  });
+  panel.setAttribute('aria-labelledby', 'tab-' + t);
+}
+tabBtns.forEach((b, i) => {
+  b.addEventListener('click', () => {
+    if (state.q) { state.q = ''; $('#q').value = ''; }
+    setTab(b.dataset.tab); render();
+    history.replaceState(null, '', '#' + b.dataset.tab);
+  });
+  b.addEventListener('keydown', e => {
+    const k = { ArrowRight: 1, ArrowLeft: -1, Home: -99, End: 99 }[e.key];
+    if (k === undefined) return;
+    e.preventDefault();
+    const j = Math.max(0, Math.min(tabBtns.length - 1, k === -99 ? 0 : k === 99 ? tabBtns.length - 1 : i + k));
+    tabBtns[j].click(); tabBtns[j].focus();
+  });
+});
+
+/* ---------- search and view ---------- */
+const q = $('#q');
+let qTimer = null;
+q.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = q.value.trim(); render(); }, 90); });
+q.addEventListener('keydown', e => { if (e.key === 'Escape' && q.value) { q.value = ''; state.q = ''; render(); } });
+document.addEventListener('keydown', e => {
+  if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+  const el = document.activeElement;
+  if (el && (el.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName)) || document.querySelector('dialog[open]')) return;
+  e.preventDefault(); q.focus(); q.select();
+});
+function paintView() { $$('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view)); }
+$$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; store('bl-view', state.view); paintView(); if (items.length) render(); }));
+paintView();
+
+/* ---------- detail dialog ---------- */
+const dd = $('[data-detail]'), dBody = $('[data-d-body]'), prevBtn = $('[data-d-prev]'), nextBtn = $('[data-d-next]'), copyBtn = $('[data-d-copy]');
+let dList = [], dIndex = -1, pushed = false, opener = null;
+function fillDetail(it) {
+  const info = it.info || {}, facts = [], w = when(it), sp = span(it);
+  if (it.status === 'watching') facts.push(['Status', 'Watching now']);
+  if (w) facts.push([it.status === 'next' ? 'Date' : 'When', w + (sp ? ', ' + sp : '')]);
+  if (it.note) facts.push(['Harsh\'s note', it.note]);
+  if (it.kind === 'web') facts.push(['Group', GROUPS[it.group] || '']);
+  if (info.format) facts.push(['Format', FORMATS[info.format] || info.format]);
+  if (info.eps && it.kind !== 'movie') facts.push(['Episodes', String(info.eps)]);
+  if (info.net) facts.push(['Network', info.net]);
+  if (info.year) facts.push([it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
+  if (info.genres && info.genres.length) facts.push(['Genres', info.genres.join(', ')]);
+  if (it.mark) facts.push(['Colour', 'Green in Harsh\'s original list']);
+  const links = infoLinks(info);
+  const kind = it.status === 'next' ? 'To watch: ' + KIND[it.kind].toLowerCase() : KIND[it.kind];
+  const src = info.src && SOURCE_NAME[info.src]
+    ? `<p class="d-src">Poster and details from ${esc(SOURCE_NAME[info.src])}${info.name && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : ''}.</p>` : '';
+  dBody.innerHTML = `<div class="d-head">${it.poster
+    ? `<img class="d-poster" src="${esc(posterSrc(it))}" width="220" height="330" alt="Poster of ${esc(it.title)}" data-letter="${esc(letter(it.title))}">`
+    : `<span class="ph" aria-hidden="true">${esc(letter(it.title))}</span>`}<div class="d-titles"><h2 id="d-title" tabindex="-1">${esc(it.title)}</h2><p class="d-kind">${esc(kind)}</p></div></div>`
+    + `<div class="d-info"><dl class="d-facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`
+    + (links.length ? `<div class="d-links">${links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}<span class="sr"> (opens in a new tab)</span></a>`).join('')}</div>` : '')
+    + src + '</div>';
+  prevBtn.disabled = dIndex <= 0;
+  nextBtn.disabled = dIndex >= dList.length - 1;
+  copyBtn.textContent = 'Copy link';
+}
+function openDetail(id, push) {
+  const it = byId.get(id);
+  if (!it) return false;
+  dList = current.some(x => x.id === id) ? current : [it];
+  dIndex = dList.findIndex(x => x.id === id);
+  fillDetail(it);
+  if (push) { history.pushState({ d: 1 }, '', '#t/' + encodeURIComponent(id)); pushed = true; }
+  if (!dd.open) { opener = document.activeElement; dd.showModal(); }
+  dBody.scrollTop = 0;
+  $('#d-title').focus({ preventScroll: true }); // start reading at the title, not the first link
+  return true;
+}
+function step(n) {
+  const j = dIndex + n;
+  if (j < 0 || j >= dList.length) return;
+  dIndex = j; fillDetail(dList[j]);
+  history.replaceState(pushed ? { d: 1 } : null, '', '#t/' + encodeURIComponent(dList[j].id));
+}
+prevBtn.addEventListener('click', () => step(-1));
+nextBtn.addEventListener('click', () => step(1));
+dd.addEventListener('keydown', e => {
+  if (e.target.closest('a, button') && (e.key === 'Enter' || e.key === ' ')) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+});
+$('[data-d-close]').addEventListener('click', () => dd.close());
+dd.addEventListener('click', e => { if (e.target === dd) dd.close(); });
+dd.addEventListener('close', () => {
+  if (pushed) { pushed = false; history.back(); }
+  else if (/^#t\//.test(location.hash)) history.replaceState(null, '', '#' + state.tab);
+  // return to the title last shown (Next may have walked into a closed year: open it)
+  const back = dList[dIndex] && panel.querySelector(`[data-id="${CSS.escape(dList[dIndex].id)}"]`);
+  const sec = back && back.closest('details');
+  if (sec && !sec.open) sec.open = true;
+  (back || opener || q).focus({ preventScroll: !back });
+  if (back) back.scrollIntoView({ block: 'nearest' });
+});
+copyBtn.addEventListener('click', async () => {
+  const url = location.origin + '/#t/' + encodeURIComponent(dList[dIndex].id);
+  let ok = false;
+  try { await navigator.clipboard.writeText(url); ok = true; } catch (e) {
+    const ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    dd.appendChild(ta); ta.select(); try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } ta.remove();
+  }
+  copyBtn.textContent = ok ? 'Link copied' : 'Copy failed';
+  setTimeout(() => { copyBtn.textContent = 'Copy link'; }, 2200);
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-id]');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return;
+  e.preventDefault();
+  openDetail(a.dataset.id, true);
+});
+window.addEventListener('popstate', () => {
+  const m = /^#t\/(.+)$/.exec(location.hash);
+  if (m) { openDetail(decodeURIComponent(m[1]), false); return; }
+  pushed = false;
+  if (dd.open) dd.close();
+  const t = location.hash.slice(1);
+  if (TABS[t] && t !== state.tab) { setTab(t); render(); }
+});
+
+/* ---------- pick one for me ---------- */
+const pk = $('[data-pick]'), pImg = $('[data-p-img]'), pPh = $('[data-p-ph]'), pTitle = $('[data-p-title]'), pMeta = $('[data-p-meta]');
+let pickId = null, pTimer = null;
+function pickMeta(it) {
+  const e = episodes(it);
+  return [it.kind === 'movie' ? 'Movie' : KIND[it.kind], it.kind !== 'movie' && e ? e + ' episodes' : '', ((it.info && it.info.genres) || []).slice(0, 2).join(', ')].filter(Boolean).join(' · ');
+}
+function showPick(it, small) {
+  if (it.poster) { pImg.hidden = false; pPh.hidden = true; pImg.src = posterSrc(it, small); pImg.alt = small ? '' : 'Poster of ' + it.title; }
+  else { pImg.hidden = true; pPh.hidden = false; pPh.textContent = letter(it.title); }
+  pTitle.textContent = it.title;
+  pMeta.textContent = pickMeta(it);
+}
+function runPick() {
+  const pool = items.filter(it => it.status === 'next').filter(genreOk);
+  if (!pool.length) return;
+  let final = pool[Math.floor(Math.random() * pool.length)];
+  if (pool.length > 1) while (final.id === pickId) final = pool[Math.floor(Math.random() * pool.length)];
+  clearTimeout(pTimer);
+  const lock = on => { $('[data-p-again]').disabled = on; $('[data-p-open]').disabled = on; };
+  const done = () => { pickId = final.id; showPick(final, false); pk.classList.remove('shuffling'); $('[data-p-status]').textContent = 'Picked: ' + final.title; lock(false); };
+  if (reduce.matches || pool.length < 3) return done();
+  pk.classList.add('shuffling'); lock(true);
+  let n = 0;
+  const tick = () => {
+    if (n++ < 12) { showPick(pool[Math.floor(Math.random() * pool.length)], true); pTimer = setTimeout(tick, 35 + n * n * 1.4); } // about 1.3 s, slowing down
+    else done();
+  };
+  tick();
+}
+$('[data-pickbtn]').addEventListener('click', () => { pk.showModal(); runPick(); });
+$('[data-p-again]').addEventListener('click', runPick);
+$('[data-p-close]').addEventListener('click', () => pk.close());
+$('[data-p-open]').addEventListener('click', () => { const id = pickId; pk.close(); if (id) openDetail(id, true); });
+pk.addEventListener('click', e => { if (e.target === pk) pk.close(); });
+pk.addEventListener('close', () => { clearTimeout(pTimer); pk.classList.remove('shuffling'); $('[data-pickbtn]').focus(); });
+
+/* ---------- watching now ---------- */
+function paintNow() {
+  const now = items.filter(it => it.status === 'watching');
+  $('[data-now]').hidden = !now.length;
+  $('[data-now-list]').innerHTML = now.map(it => `<li><a href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}<span><b>${esc(it.title)}</b><small>${esc(when(it) || KIND[it.kind])}</small></span></a></li>`).join('');
+}
+
+/* ---------- load ---------- */
+async function load() {
+  panel.setAttribute('aria-busy', 'true');
+  panel.innerHTML = '<p class="state">Loading the list...</p>';
+  try {
+    const r = await fetch('/data/list.json', { cache: 'no-cache' });
+    if (!r.ok) throw new Error(r.status);
+    const data = await r.json();
+    items = data.items.map((it, i) => Object.assign({ i }, it));
+    byId = new Map(items.map(it => [it.id, it]));
+  } catch (e) {
+    panel.setAttribute('aria-busy', 'false');
+    panel.innerHTML = '<div class="state"><p>The list did not load. Check your connection and try again.</p><button class="btn" type="button" data-retry>Try again</button></div>';
+    return;
+  }
+  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = items.filter(TABS[t].has).length; });
+  q.placeholder = `Search ${items.length} titles`;
+  paintNow();
+  const m = /^#t\/(.+)$/.exec(location.hash), h = location.hash.slice(1);
+  if (m && byId.has(decodeURIComponent(m[1]))) setTab(tabOf(byId.get(decodeURIComponent(m[1]))));
+  else if (TABS[h]) setTab(h);
+  render();
+  if (m) openDetail(decodeURIComponent(m[1]), false);
+}
+load();
+
+/* ---------- feedback dialog (Web3Forms; the Marvel Timelines and Exam Stash pattern) ---------- */
+const fb = $('[data-fb]'), ff = $('[data-fb-form]'), fbDone = $('[data-fb-done]'), fbStatus = $('[data-fb-status]'), sendBtn = $('[data-fb-send]');
+const stars = $$('[data-star]', fb), WORDS = ['', 'Poor', 'Fair', 'Good', 'Very good', 'Excellent'];
+let rating = 0, fbOpener = null;
+$$('[data-feedback]').forEach(b => { b.hidden = false; });
+function paintStars(n) { stars.forEach(b => b.classList.toggle('on', +b.dataset.star <= n)); $('[data-star-word]').textContent = n ? WORDS[n] : ''; }
+function setRating(n) { rating = n; stars.forEach(b => { const k = +b.dataset.star; b.setAttribute('aria-checked', String(k === n)); b.tabIndex = (n ? k === n : k === 1) ? 0 : -1; }); paintStars(n); }
+stars.forEach(b => {
+  b.addEventListener('click', () => setRating(+b.dataset.star === rating ? 0 : +b.dataset.star));
+  b.addEventListener('mouseenter', () => paintStars(+b.dataset.star));
+  b.addEventListener('keydown', e => {
+    const k = +b.dataset.star; let n = 0;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') n = Math.min(5, k + 1);
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') n = Math.max(1, k - 1);
+    if (n) { e.preventDefault(); setRating(n); stars[n - 1].focus(); }
+  });
+});
+$('.stars', fb).addEventListener('mouseleave', () => paintStars(rating));
+const topic = ff.elements.topic;
+function syncTopic() {
+  const t = topic.value;
+  $('[data-fb-titlebox]').hidden = t !== 'suggest';
+  $('[data-fb-ratebox]').hidden = t !== 'feedback';
+  $('[data-msg-opt]').textContent = t === 'suggest' ? '(optional, say why)' : t === 'feedback' ? '(optional if you leave a rating)' : '(required)';
+}
+topic.addEventListener('change', syncTopic);
+function setErr(field, bad) { field.setAttribute('aria-invalid', bad ? 'true' : 'false'); document.getElementById(field.getAttribute('aria-describedby').split(' ').pop()).hidden = !bad; }
+function say(text, cls) { fbStatus.textContent = text; fbStatus.className = 'form-status' + (cls ? ' ' + cls : ''); }
+function resetFb() {
+  ff.reset(); setRating(0); say('');
+  $$('[aria-invalid]', ff).forEach(f => f.setAttribute('aria-invalid', 'false'));
+  $$('.err', ff).forEach(p => { p.hidden = true; });
+  ff.hidden = false; fbDone.hidden = true; syncTopic();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-feedback]');
+  if (b) {
+    fbOpener = b; resetFb();
+    if (b.dataset.topic) { topic.value = b.dataset.topic; syncTopic(); }
+    if (b.dataset.title) ff.elements.title.value = b.dataset.title;
+    fb.showModal();
+    (topic.value === 'suggest' ? (ff.elements.title.value ? ff.elements.message : ff.elements.title) : topic).focus();
+    return;
+  }
+  if (e.target.closest('[data-fb-close]')) fb.close();
+});
+fb.addEventListener('click', e => { if (e.target === fb) fb.close(); });
+fb.addEventListener('close', () => { if (fbOpener && fbOpener.isConnected) fbOpener.focus(); });
+ff.addEventListener('submit', e => {
+  e.preventDefault();
+  if (ff.elements.botcheck.value) return; // a bot filled the hidden field
+  const t = topic.value, label = topic.options[topic.selectedIndex].text;
+  const msg = ff.elements.message.value.trim(), mail = ff.elements.email.value.trim(), title = ff.elements.title.value.trim();
+  const bad = [];
+  const check = (field, isBad) => { setErr(field, isBad); if (isBad) bad.push(field); };
+  if (t === 'suggest') { check(ff.elements.title, !title); check(ff.elements.message, false); }
+  else check(ff.elements.message, t === 'feedback' ? !rating && msg.length < 2 : msg.length < 5);
+  check(ff.elements.email, mail !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail));
+  if (bad.length) { bad[0].focus(); say('Fix the highlighted field.', 'bad'); return; }
+  const data = {
+    access_key: W3F_KEY, from_name: 'Binge Log',
+    subject: 'Binge Log: new message, ' + label + (rating ? ', ' + rating + '/5' : ''),
+    topic: label,
+    message: msg || '(no message)',
+    page: document.title + ' · ' + location.href
+  };
+  if (t === 'suggest') data.suggested_title = title;
+  if (t === 'feedback') data.rating = rating ? rating + '/5 (' + WORDS[rating] + ')' : 'Not given';
+  if (ff.elements.name.value.trim()) data.name = ff.elements.name.value.trim();
+  if (mail) data.email = mail;
+  const finish = text => { $('[data-fb-done-text]').textContent = text; ff.hidden = true; fbDone.hidden = false; $('button', fbDone).focus(); };
+  if (!W3F_KEY) { // no form key yet: hand the message to the visitor's email app
+    const to = ['harshkrish2323', 'gmail.com'].join('@');
+    const body = Object.entries(data).filter(([k]) => !['access_key', 'from_name', 'subject'].includes(k)).map(([k, v]) => k.replace(/_/g, ' ') + ': ' + v).join('\n');
+    location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(data.subject) + '&body=' + encodeURIComponent(body);
+    finish('Your email app should open with the message filled in. Send it from there.');
+    return;
+  }
+  sendBtn.disabled = true; sendBtn.textContent = 'Sending...'; say('');
+  fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
+    .then(r => r.json().catch(() => ({})).then(j => r.ok && j.success))
+    .then(ok => { if (ok) finish('Your message was sent' + (mail ? ', and Harsh can reply to the email you gave.' : '.')); else say('It did not send. Try again in a minute.', 'bad'); })
+    .catch(() => say('It did not send (no connection?). Try again in a minute.', 'bad'))
+    .then(() => { sendBtn.disabled = false; sendBtn.textContent = 'Send'; });
+});
+
+/* ---------- visitor counts and the cookie bar ---------- */
+if (LIVE) { // GoatCounter: no cookies, live site only
+  const gc = document.createElement('script');
+  gc.async = true; gc.src = 'https://gc.zgo.at/count.js'; gc.setAttribute('data-goatcounter', GOATCOUNTER);
+  document.head.appendChild(gc);
+}
+const banner = $('[data-cookie-banner]');
+if (GA_ID && banner) { // Google Analytics 4 only after "Accept all"
+  const show = on => { banner.hidden = !on; document.body.style.paddingBottom = on ? banner.offsetHeight + 'px' : ''; };
+  window.addEventListener('resize', () => { if (!banner.hidden) show(true); });
+  $('[data-cookie-row]').hidden = false;
+  const loadGA = () => {
+    if (!LIVE || window.gtag) return;
+    const s = document.createElement('script');
+    s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+  };
+  const choose = val => { store(CONSENT_KEY, val); show(false); if (val === 'all') loadGA(); else if (window.gtag) location.reload(); };
+  const saved = store(CONSENT_KEY);
+  if (saved === 'all') loadGA();
+  else if (saved !== 'essential') show(true);
+  $('[data-cookie-accept]').addEventListener('click', () => choose('all'));
+  $('[data-cookie-essential]').addEventListener('click', () => choose('essential'));
+  $('[data-cookie-settings]').addEventListener('click', () => { show(true); $('[data-cookie-accept]').focus(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !banner.hidden && store(CONSENT_KEY)) show(false); });
+}

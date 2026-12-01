@@ -1,0 +1,212 @@
+"""Find posters and details for titles in data/list.json that have none yet.
+
+Anime series and movies are matched on AniList, web series on TVmaze (Wikipedia
+as a last resort). Each poster is saved twice as WebP: posters/<id>.webp
+(320 x 480) and posters/t/<id>.webp (96 x 144). The admin page does the same
+in the browser for titles added later, so this script is only needed for bulk
+work or to redo a wrong match.
+
+Wrong match? Put the right one in tools/poster_overrides.json, for example
+  "anime-baki-and-baki-hanma": {"search": "Baki"}
+  "web-cat": {"tvmaze": 61839}
+  "anime-lucky-man": {"anilist": 4567}
+  "web-ekaki": {"none": true}
+then run:  python tools/fetch_posters.py --only anime-baki-and-baki-hanma
+
+Needs Python 3.9+ and Pillow (pip install pillow).
+"""
+import argparse, io, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LIST = os.path.join(ROOT, 'data', 'list.json')
+OVR = os.path.join(ROOT, 'tools', 'poster_overrides.json')
+UA = {'User-Agent': 'BingeLog-poster-tool/1.0', 'Accept': 'application/json'}
+FIELDS = 'id idMal format episodes seasonYear startDate{year} genres title{romaji english} synonyms coverImage{extraLarge large}'
+
+
+CACHE = os.path.join(ROOT, 'tools', '.match_cache.json')  # git-ignored; makes re-runs cheap
+
+
+def http(url, data=None, headers=None, tries=6):
+    h = dict(UA, **(headers or {}))
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=data, headers=h)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return None
+            if e.code == 429 and i < tries - 1:
+                wait = int(e.headers.get('Retry-After') or 60)
+                print(f'  rate limited, waiting {wait}s', file=sys.stderr)
+                time.sleep(wait + 1)
+                continue
+            raise
+        except urllib.error.URLError as e:  # dropped connection: back off and retry
+            if i == tries - 1:
+                raise
+            print(f'  connection error ({e.reason}), retrying', file=sys.stderr)
+            time.sleep(10 * (i + 1))
+    return None
+
+
+def norm(s):
+    s = unicodedata.normalize('NFKD', s or '').encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '', s)
+
+
+def anilist_search(text, cache):
+    """Up to 6 AniList candidates for a search text. AniList allows about 30 requests a minute
+    and counts every aliased search, so this runs one search per request, 2.1 s apart."""
+    if text in cache:
+        return cache[text]
+    q = 'query($s: String) { Page(perPage: 6) { media(search: $s, type: ANIME, sort: [SEARCH_MATCH]) { ' + FIELDS + ' } } }'
+    raw = http('https://graphql.anilist.co', json.dumps({'query': q, 'variables': {'s': text}}).encode(), {'Content-Type': 'application/json'})
+    cache[text] = json.loads(raw)['data']['Page']['media'] or []
+    time.sleep(2.1)
+    return cache[text]
+
+
+def anilist_by_id(mid):
+    q = 'query($id: Int) { Media(id: $id, type: ANIME) { ' + FIELDS + ' } }'
+    raw = http('https://graphql.anilist.co', json.dumps({'query': q, 'variables': {'id': mid}}).encode(), {'Content-Type': 'application/json'})
+    return json.loads(raw)['data']['Media']
+
+
+def pick_anime(cands, title, kind):
+    if not cands:
+        return None
+    want = {'movie': ('MOVIE',), 'anime': ('TV', 'TV_SHORT', 'ONA')}[kind]
+    t = norm(title)
+    names = lambda m: [norm(m['title'].get('english')), norm(m['title'].get('romaji'))] + [norm(x) for x in (m.get('synonyms') or [])]
+    for m in cands:  # exact title and the right format
+        if m.get('format') in want and t in names(m):
+            return m
+    for m in cands:  # right format
+        if m.get('format') in want:
+            return m
+    return cands[0]
+
+
+def anime_info(m):
+    return {'src': 'anilist', 'id': m['id'], 'mal': m.get('idMal'), 'name': m['title'].get('english') or m['title'].get('romaji'),
+            'format': m.get('format'), 'eps': m.get('episodes'), 'year': m.get('seasonYear') or (m.get('startDate') or {}).get('year'),
+            'genres': m.get('genres') or []}, (m.get('coverImage') or {}).get('extraLarge') or (m.get('coverImage') or {}).get('large')
+
+
+def tvmaze(title, group, show_id=None):
+    if show_id:
+        s = json.loads(http(f'https://api.tvmaze.com/shows/{show_id}'))
+    else:
+        raw = http('https://api.tvmaze.com/search/shows?q=' + urllib.parse.quote(title))
+        res = json.loads(raw) if raw else []
+        if not res:
+            return None, None
+        def country(sh):
+            ch = sh.get('network') or sh.get('webChannel') or {}
+            return ((ch.get('country') or {}).get('code'))
+        t = norm(title)
+        exact = [r['show'] for r in res if norm(r['show']['name']) == t]
+        pool = exact or [r['show'] for r in res]
+        if group == 'indian':
+            pool = [sh for sh in pool if country(sh) == 'IN' or sh.get('language') == 'Hindi'] or pool
+        s = pool[0]
+    ch = s.get('network') or s.get('webChannel') or {}
+    info = {'src': 'tvmaze', 'id': s['id'], 'name': s['name'], 'year': int(s['premiered'][:4]) if s.get('premiered') else None,
+            'net': ch.get('name'), 'genres': s.get('genres') or []}
+    img = (s.get('image') or {}).get('original') or (s.get('image') or {}).get('medium')
+    return info, img
+
+
+def wikipedia(title):
+    raw = http('https://en.wikipedia.org/api/rest_v1/page/summary/' + urllib.parse.quote(title.replace(' ', '_')))
+    if not raw:
+        return None, None
+    d = json.loads(raw)
+    img = (d.get('originalimage') or d.get('thumbnail') or {}).get('source')
+    return ({'src': 'wikipedia', 'name': d.get('title'), 'page': (d.get('content_urls') or {}).get('desktop', {}).get('page')}, img) if img else (None, None)
+
+
+def save_poster(url, item_id):
+    raw = http(url, headers={'Accept': 'image/*'})
+    im = Image.open(io.BytesIO(raw)).convert('RGB')
+    for size, sub, q in (((320, 480), '', 80), ((96, 144), 't', 72)):
+        w, h = im.size
+        tw, th = size
+        scale = max(tw / w, th / h)
+        r = im.resize((max(tw, round(w * scale)), max(th, round(h * scale))), Image.LANCZOS)
+        left, top = (r.width - tw) // 2, (r.height - th) // 2
+        r = r.crop((left, top, left + tw, top + th))
+        r.save(os.path.join(ROOT, 'posters', sub, f'{item_id}.webp'), 'WEBP', quality=q, method=6)
+    return f'{item_id}.webp'
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--only', nargs='*', help='item ids to (re)do, even if they have a poster')
+    ap.add_argument('--dry', action='store_true', help='match only, no downloads')
+    a = ap.parse_args()
+    sys.stdout.reconfigure(encoding='utf-8')
+    data = json.load(open(LIST, encoding='utf-8'))
+    ovr = json.load(open(OVR, encoding='utf-8')) if os.path.exists(OVR) else {}
+    todo = [it for it in data['items'] if (a.only and it['id'] in a.only) or (not a.only and not it.get('poster'))]
+    print(f'{len(todo)} titles to match')
+
+    found = {}
+    elsewhere = lambda it: any(k in ovr.get(it['id'], {}) for k in ('tvmaze', 'wikipedia'))  # an anime listed on TVmaze, say
+    anime = [it for it in todo if it['kind'] in ('anime', 'movie') and not ovr.get(it['id'], {}).get('none') and not elsewhere(it)]
+    by_id = [it for it in anime if 'anilist' in ovr.get(it['id'], {})]
+    searched = [it for it in anime if it not in by_id]
+    cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
+    for it in by_id:
+        found[it['id']] = anime_info(anilist_by_id(ovr[it['id']]['anilist']))
+        time.sleep(2.1)
+    try:
+        for n, it in enumerate(searched, 1):
+            text = ovr.get(it['id'], {}).get('search') or it['title']
+            m = pick_anime(anilist_search(text, cache), text, it['kind'])
+            if m:
+                found[it['id']] = anime_info(m)
+            if n % 20 == 0:
+                print(f'  {n}/{len(searched)} anime searched', file=sys.stderr)
+    finally:
+        with open(CACHE, 'w', encoding='utf-8') as fh:
+            json.dump(cache, fh, ensure_ascii=False)
+    for it in [x for x in todo if (x['kind'] == 'web' or elsewhere(x)) and not ovr.get(x['id'], {}).get('none')]:
+        o = ovr.get(it['id'], {})
+        if o.get('wikipedia'):
+            info, img = wikipedia(o['wikipedia'])
+        else:
+            info, img = tvmaze(o.get('search') or it['title'], it.get('group'), o.get('tvmaze'))
+            if not img:
+                info, img = wikipedia(o.get('search') or it['title'])
+        if info and img:
+            found[it['id']] = (info, img)
+        time.sleep(0.6)
+
+    print(f"\n{'id':48} {'match':45} fmt   year eps")
+    for it in todo:
+        f = found.get(it['id'])
+        if not f:
+            print(f"{it['id']:48} -- no match --")
+            continue
+        info, img = f
+        print(f"{it['id']:48} {str(info.get('name'))[:45]:45} {str(info.get('format') or info.get('net') or '')[:5]:5} {str(info.get('year') or ''):4} {str(info.get('eps') or '')}")
+        if not a.dry and img:
+            try:
+                it['poster'] = save_poster(img, it['id'])
+                it['info'] = info
+            except Exception as e:
+                print(f'  poster failed for {it["id"]}: {e}')
+            time.sleep(0.15)
+    if not a.dry:
+        with open(LIST, 'w', encoding='utf-8') as fh:
+            json.dump(data, fh, ensure_ascii=False, indent=1)
+            fh.write('\n')
+        print('\nlist.json updated')
+
+
+if __name__ == '__main__':
+    main()

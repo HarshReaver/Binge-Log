@@ -1,0 +1,7 @@
+# Binge Log
+
+> Harsh Verma's personal watch list at binge.harver.in: the anime series he has watched (most with the dates he watched them, since 2021), anime movies, web series (Indian, Marvel, animated, Asian and Hollywood), and a to-watch list.
+
+- The whole list is one JSON file: https://binge.harver.in/data/list.json (fields: title, kind = anime | movie | web, status = watched | watching | next, from and to dates as YYYY, YYYY-MM or YYYY-MM-DD, note, group for web series, info with AniList or TVmaze ids, year, format, episodes and genres).
+- Posters and details come from AniList and TVmaze. Titles and posters belong to their owners.
+- Owner: Harsh Verma, https://harver.in

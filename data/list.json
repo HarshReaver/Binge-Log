@@ -1,0 +1,4607 @@
+{
+ "updated": "2026-11-15",
+ "source": "original anime watchlist.docx",
+ "items": [
+  {
+   "id": "anime-doraemon",
+   "title": "Doraemon",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-doraemon.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2471,
+    "mal": 2471,
+    "name": "Doraemon",
+    "format": "TV_SHORT",
+    "eps": 1787,
+    "year": 1979,
+    "genres": [
+     "Comedy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-shinchan",
+   "title": "Shinchan",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-shinchan.webp",
+   "info": {
+    "src": "anilist",
+    "id": 966,
+    "mal": 966,
+    "name": "Shin Chan",
+    "format": "TV",
+    "eps": null,
+    "year": 1992,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "anime-lucky-man",
+   "title": "Lucky Man",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-lucky-man.webp",
+   "info": {
+    "src": "anilist",
+    "id": 3672,
+    "mal": 3672,
+    "name": "Tottemo! Luckyman",
+    "format": "TV",
+    "eps": 50,
+    "year": 1994,
+    "genres": [
+     "Comedy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-ultra-b",
+   "title": "Ultra B",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-ultra-b.webp",
+   "info": {
+    "src": "anilist",
+    "id": 10250,
+    "mal": 10250,
+    "name": "Ultra B",
+    "format": "TV",
+    "eps": 119,
+    "year": 1987,
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-gon-the-dinosaur",
+   "title": "Gon (The Dinosaur)",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-gon-the-dinosaur.webp",
+   "info": {
+    "src": "anilist",
+    "id": 7867,
+    "mal": 7867,
+    "name": "Gon",
+    "format": "TV",
+    "eps": 50,
+    "year": 2012,
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "anime-gon-the-stone-age-boy",
+   "title": "Gon: The Stone Age Boy",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-gon-the-stone-age-boy.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8764,
+    "mal": 8764,
+    "name": "Hajime Ningen Gon",
+    "format": "TV",
+    "eps": 39,
+    "year": 1996,
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-kiteretsu",
+   "title": "Kiteretsu",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-kiteretsu.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6509,
+    "mal": 6509,
+    "name": "Kiteretsu Encyclopedia",
+    "format": "TV",
+    "eps": 331,
+    "year": 1988,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "anime-obocchama-kun",
+   "title": "Obocchama-kun",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-obocchama-kun.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20075,
+    "mal": 20075,
+    "name": "Obocchama-kun",
+    "format": "TV",
+    "eps": 164,
+    "year": 1989,
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-ninja-hattori",
+   "title": "Ninja Hattori",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-ninja-hattori.webp",
+   "info": {
+    "src": "anilist",
+    "id": 4936,
+    "mal": 4936,
+    "name": "Ninja Hattori-kun",
+    "format": "TV_SHORT",
+    "eps": 694,
+    "year": 1981,
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-chimpui",
+   "title": "Chimpui",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-chimpui.webp",
+   "info": {
+    "src": "anilist",
+    "id": 5908,
+    "mal": 5908,
+    "name": "Chinpui",
+    "format": "TV",
+    "eps": 56,
+    "year": 1989,
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-idaten-jump",
+   "title": "Idaten Jump",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-idaten-jump.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1316,
+    "mal": 1316,
+    "name": "Idaten Jump",
+    "format": "TV",
+    "eps": 52,
+    "year": 2005,
+    "genres": [
+     "Adventure",
+     "Mystery",
+     "Sports",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-monster-boy",
+   "title": "Monster Boy",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-monster-boy.webp",
+   "info": {
+    "src": "anilist",
+    "id": 3130,
+    "mal": 3130,
+    "name": "Kaibutsu-kun (1980)",
+    "format": "TV",
+    "eps": 94,
+    "year": 1980,
+    "genres": [
+     "Comedy",
+     "Horror"
+    ]
+   }
+  },
+  {
+   "id": "anime-digimon-xros-wars",
+   "title": "Digimon Xros Wars",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2012",
+   "to": "2013",
+   "mark": "green",
+   "poster": "anime-digimon-xros-wars.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8624,
+    "mal": 8624,
+    "name": "Digimon Fusion",
+    "format": "TV",
+    "eps": 30,
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-heroman",
+   "title": "Heroman",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2013",
+   "mark": "green",
+   "poster": "anime-heroman.webp",
+   "info": {
+    "src": "anilist",
+    "id": 4334,
+    "mal": 4334,
+    "name": "HEROMAN",
+    "format": "TV",
+    "eps": 26,
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Mecha",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-pokemon",
+   "title": "Pokémon",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2013",
+   "to": "2017",
+   "note": "Seasons 1 to 4",
+   "mark": "green",
+   "poster": "anime-pokemon.webp",
+   "info": {
+    "src": "anilist",
+    "id": 527,
+    "mal": 527,
+    "name": "Pokémon",
+    "format": "TV",
+    "eps": 276,
+    "year": 1997,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-beyblade",
+   "title": "Beyblade",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2012",
+   "to": "2015",
+   "mark": "green",
+   "poster": "anime-beyblade.webp",
+   "info": {
+    "src": "anilist",
+    "id": 288,
+    "mal": 288,
+    "name": "Beyblade",
+    "format": "TV",
+    "eps": 51,
+    "year": 2001,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Sci-Fi",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-beyblade-v-force",
+   "title": "Beyblade V-Force",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2015",
+   "to": "2019",
+   "mark": "green",
+   "poster": "anime-beyblade-v-force.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1669,
+    "mal": 1669,
+    "name": "Beyblade V-Force",
+    "format": "TV",
+    "eps": 51,
+    "year": 2002,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Sci-Fi",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-beyblade-g-revolution",
+   "title": "Beyblade G-Revolution",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2015",
+   "to": "2019",
+   "mark": "green",
+   "poster": "anime-beyblade-g-revolution.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1668,
+    "mal": 1668,
+    "name": "Beyblade G Revolution",
+    "format": "TV",
+    "eps": 52,
+    "year": 2003,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Sci-Fi",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-dragon-ball-z",
+   "title": "Dragon Ball Z",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2020",
+   "mark": "green",
+   "poster": "anime-dragon-ball-z.webp",
+   "info": {
+    "src": "anilist",
+    "id": 813,
+    "mal": 813,
+    "name": "Dragon Ball Z",
+    "format": "TV",
+    "eps": 291,
+    "year": 1989,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-one-punch-man",
+   "title": "One Punch Man",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-03",
+   "poster": "anime-one-punch-man.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21087,
+    "mal": 30276,
+    "name": "One-Punch Man",
+    "format": "TV",
+    "eps": 12,
+    "year": 2015,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-death-note",
+   "title": "Death Note",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-05",
+   "poster": "anime-death-note.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1535,
+    "mal": 1535,
+    "name": "Death Note",
+    "format": "TV",
+    "eps": 37,
+    "year": 2006,
+    "genres": [
+     "Mystery",
+     "Psychological",
+     "Supernatural",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "anime-demon-slayer",
+   "title": "Demon Slayer",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-06",
+   "poster": "anime-demon-slayer.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101922,
+    "mal": 38000,
+    "name": "Demon Slayer: Kimetsu no Yaiba",
+    "format": "TV",
+    "eps": 26,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-my-hero-academia",
+   "title": "My Hero Academia",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-06",
+   "to": "2025-12-13",
+   "poster": "anime-my-hero-academia.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21459,
+    "mal": 31964,
+    "name": "My Hero Academia",
+    "format": "TV",
+    "eps": 13,
+    "year": 2016,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-attack-on-titan",
+   "title": "Attack on Titan",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-07",
+   "to": "2023-11-19",
+   "poster": "anime-attack-on-titan.webp",
+   "info": {
+    "src": "anilist",
+    "id": 16498,
+    "mal": 16498,
+    "name": "Attack on Titan",
+    "format": "TV",
+    "eps": 25,
+    "year": 2013,
+    "genres": [
+     "Action",
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "anime-jujutsu-kaisen",
+   "title": "Jujutsu Kaisen",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-07",
+   "poster": "anime-jujutsu-kaisen.webp",
+   "info": {
+    "src": "anilist",
+    "id": 113415,
+    "mal": 40748,
+    "name": "JUJUTSU KAISEN",
+    "format": "TV",
+    "eps": 24,
+    "year": 2020,
+    "genres": [
+     "Action",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-tokyo-ghoul",
+   "title": "Tokyo Ghoul",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-08",
+   "poster": "anime-tokyo-ghoul.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20605,
+    "mal": 22319,
+    "name": "Tokyo Ghoul",
+    "format": "TV",
+    "eps": 12,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Drama",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-mob-psycho-100",
+   "title": "Mob Psycho 100",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-09",
+   "to": "2022-12-22",
+   "poster": "anime-mob-psycho-100.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21507,
+    "mal": 32182,
+    "name": "Mob Psycho 100",
+    "format": "TV",
+    "eps": 12,
+    "year": 2016,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Psychological",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-fullmetal-alchemist",
+   "title": "Fullmetal Alchemist",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-10",
+   "note": "60 days",
+   "poster": "anime-fullmetal-alchemist.webp",
+   "info": {
+    "src": "anilist",
+    "id": 121,
+    "mal": 121,
+    "name": "Fullmetal Alchemist",
+    "format": "TV",
+    "eps": 51,
+    "year": 2003,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-cowboy-bebop",
+   "title": "Cowboy Bebop",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-01",
+   "poster": "anime-cowboy-bebop.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1,
+    "mal": 1,
+    "name": "Cowboy Bebop",
+    "format": "TV",
+    "eps": 26,
+    "year": 1998,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-baki-and-baki-hanma",
+   "title": "Baki and Baki Hanma",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-05-03",
+   "to": "2023-08-30",
+   "poster": "anime-baki-and-baki-hanma.webp",
+   "info": {
+    "src": "anilist",
+    "id": 97888,
+    "mal": 34443,
+    "name": "BAKI",
+    "format": "ONA",
+    "eps": 26,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-hunter-x-hunter",
+   "title": "Hunter x Hunter",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-06-01",
+   "to": "2022-07-27",
+   "poster": "anime-hunter-x-hunter.webp",
+   "info": {
+    "src": "anilist",
+    "id": 11061,
+    "mal": 11061,
+    "name": "Hunter x Hunter (2011)",
+    "format": "TV",
+    "eps": 148,
+    "year": 2011,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-spy-x-family",
+   "title": "Spy x Family",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-06-07",
+   "poster": "anime-spy-x-family.webp",
+   "info": {
+    "src": "anilist",
+    "id": 140960,
+    "mal": 50265,
+    "name": "SPY x FAMILY",
+    "format": "TV",
+    "eps": 12,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-assassination-classroom",
+   "title": "Assassination Classroom",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-09",
+   "to": "2022-10-27",
+   "poster": "anime-assassination-classroom.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20755,
+    "mal": 24833,
+    "name": "Assassination Classroom",
+    "format": "TV",
+    "eps": 22,
+    "year": 2015,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-chainsaw-man",
+   "title": "Chainsaw Man",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-10-12",
+   "poster": "anime-chainsaw-man.webp",
+   "info": {
+    "src": "anilist",
+    "id": 127230,
+    "mal": 44511,
+    "name": "Chainsaw Man",
+    "format": "TV",
+    "eps": 12,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Drama",
+     "Horror",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-tokyo-revengers",
+   "title": "Tokyo Revengers",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022-11",
+   "poster": "anime-tokyo-revengers.webp",
+   "info": {
+    "src": "anilist",
+    "id": 120120,
+    "mal": 42249,
+    "name": "Tokyo Revengers",
+    "format": "TV",
+    "eps": 24,
+    "year": 2021,
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-steins-gate",
+   "title": "Steins;Gate",
+   "kind": "anime",
+   "status": "watched",
+   "to": "2022-12-18",
+   "note": "Finished on the FIFA World Cup final day",
+   "poster": "anime-steins-gate.webp",
+   "info": {
+    "src": "anilist",
+    "id": 9253,
+    "mal": 9253,
+    "name": "Steins;Gate",
+    "format": "TV",
+    "eps": 24,
+    "year": 2011,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "anime-steins-gate-0",
+   "title": "Steins;Gate 0",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022",
+   "to": "2023-01-18",
+   "poster": "anime-steins-gate-0.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21127,
+    "mal": 30484,
+    "name": "Steins;Gate 0",
+    "format": "TV",
+    "eps": 23,
+    "year": 2018,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "anime-noragami-and-noragami-aragoto",
+   "title": "Noragami and Noragami Aragoto",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-01-30",
+   "to": "2023-02-03",
+   "poster": "anime-noragami-and-noragami-aragoto.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20447,
+    "mal": 20507,
+    "name": "Noragami",
+    "format": "TV",
+    "eps": 12,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-neon-genesis-evangelion",
+   "title": "Neon Genesis Evangelion",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-02-16",
+   "to": "2023-02-22",
+   "poster": "anime-neon-genesis-evangelion.webp",
+   "info": {
+    "src": "anilist",
+    "id": 30,
+    "mal": 30,
+    "name": "Neon Genesis Evangelion",
+    "format": "TV",
+    "eps": 26,
+    "year": 1995,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mecha",
+     "Mystery",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-attack-on-titan-junior-high",
+   "title": "Attack on Titan: Junior High",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-03-07",
+   "to": "2023-03-10",
+   "poster": "anime-attack-on-titan-junior-high.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21281,
+    "mal": 31374,
+    "name": "Attack on Titan: Junior High",
+    "format": "TV",
+    "eps": 12,
+    "year": 2015,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "anime-code-geass",
+   "title": "Code Geass",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-03-23",
+   "to": "2023-04-21",
+   "poster": "anime-code-geass.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1575,
+    "mal": 1575,
+    "name": "Code Geass: Lelouch of the Rebellion",
+    "format": "TV",
+    "eps": 25,
+    "year": 2006,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mecha",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "anime-oshi-no-ko",
+   "title": "Oshi no Ko",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-04-25",
+   "poster": "anime-oshi-no-ko.webp",
+   "info": {
+    "src": "anilist",
+    "id": 150672,
+    "mal": 52034,
+    "name": "OSHI NO KO",
+    "format": "TV",
+    "eps": 11,
+    "year": 2023,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-hell-s-paradise",
+   "title": "Hell's Paradise",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-05-13",
+   "poster": "anime-hell-s-paradise.webp",
+   "info": {
+    "src": "anilist",
+    "id": 128893,
+    "mal": 46569,
+    "name": "Hell’s Paradise",
+    "format": "TV",
+    "eps": 13,
+    "year": 2023,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-naruto",
+   "title": "Naruto",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-05-16",
+   "to": "2023-07-16",
+   "note": "60 days",
+   "poster": "anime-naruto.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20,
+    "mal": 20,
+    "name": "Naruto",
+    "format": "TV",
+    "eps": 220,
+    "year": 2002,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-naruto-shippuden",
+   "title": "Naruto Shippuden",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-08-07",
+   "to": "2024-08-27",
+   "poster": "anime-naruto-shippuden.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1735,
+    "mal": 1735,
+    "name": "Naruto: Shippuden",
+    "format": "TV",
+    "eps": 500,
+    "year": 2007,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-classroom-of-the-elite",
+   "title": "Classroom of the Elite",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2023-08-30",
+   "poster": "anime-classroom-of-the-elite.webp",
+   "info": {
+    "src": "anilist",
+    "id": 98659,
+    "mal": 35507,
+    "name": "Classroom of the Elite",
+    "format": "TV",
+    "eps": 12,
+    "year": 2017,
+    "genres": [
+     "Drama",
+     "Psychological"
+    ]
+   }
+  },
+  {
+   "id": "anime-solo-leveling",
+   "title": "Solo Leveling",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-02-04",
+   "poster": "anime-solo-leveling.webp",
+   "info": {
+    "src": "anilist",
+    "id": 151807,
+    "mal": 52299,
+    "name": "Solo Leveling",
+    "format": "TV",
+    "eps": 12,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-death-parade",
+   "title": "Death Parade",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-02-13",
+   "to": "2024-02-18",
+   "poster": "anime-death-parade.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20931,
+    "mal": 28223,
+    "name": "Death Parade",
+    "format": "TV",
+    "eps": 12,
+    "year": 2015,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Supernatural",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "anime-blue-lock",
+   "title": "Blue Lock",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-02-19",
+   "poster": "anime-blue-lock.webp",
+   "info": {
+    "src": "anilist",
+    "id": 137822,
+    "mal": 49596,
+    "name": "BLUE LOCK",
+    "format": "TV",
+    "eps": 24,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Drama",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-parasyte",
+   "title": "Parasyte",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-05-29",
+   "to": "2024-06-11",
+   "poster": "anime-parasyte.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20623,
+    "mal": 22535,
+    "name": "Parasyte -the maxim-",
+    "format": "TV",
+    "eps": 24,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Drama",
+     "Horror",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-kaiju-no-8",
+   "title": "Kaiju No. 8",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-06-08",
+   "poster": "anime-kaiju-no-8.webp",
+   "info": {
+    "src": "anilist",
+    "id": 153288,
+    "mal": 52588,
+    "name": "Kaiju No. 8",
+    "format": "TV",
+    "eps": 12,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-goblin-slayer",
+   "title": "Goblin Slayer",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-07-02",
+   "poster": "anime-goblin-slayer.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101165,
+    "mal": 37349,
+    "name": "GOBLIN SLAYER",
+    "format": "TV",
+    "eps": 12,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-black-clover",
+   "title": "Black Clover",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-07-03",
+   "to": "2024-10-02",
+   "note": "Season 1",
+   "poster": "anime-black-clover.webp",
+   "info": {
+    "src": "anilist",
+    "id": 97940,
+    "mal": 34572,
+    "name": "Black Clover",
+    "format": "TV",
+    "eps": 170,
+    "year": 2017,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-dandadan",
+   "title": "Dandadan",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-10-11",
+   "poster": "anime-dandadan.webp",
+   "info": {
+    "src": "anilist",
+    "id": 171018,
+    "mal": 57334,
+    "name": "DAN DA DAN",
+    "format": "TV",
+    "eps": 12,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Sci-Fi",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-wind-breaker",
+   "title": "Wind Breaker",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2024-10-29",
+   "poster": "anime-wind-breaker.webp",
+   "info": {
+    "src": "anilist",
+    "id": 163270,
+    "mal": 54900,
+    "name": "WIND BREAKER",
+    "format": "TV",
+    "eps": 13,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama"
+    ]
+   }
+  },
+  {
+   "id": "anime-vinland-saga",
+   "title": "Vinland Saga",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-01-13",
+   "poster": "anime-vinland-saga.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101348,
+    "mal": 37521,
+    "name": "Vinland Saga",
+    "format": "TV",
+    "eps": 24,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama"
+    ]
+   }
+  },
+  {
+   "id": "anime-sakamoto-days",
+   "title": "Sakamoto Days",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-01-20",
+   "poster": "anime-sakamoto-days.webp",
+   "info": {
+    "src": "anilist",
+    "id": 177709,
+    "mal": 58939,
+    "name": "SAKAMOTO DAYS",
+    "format": "ONA",
+    "eps": 11,
+    "year": 2025,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "anime-cyberpunk-edgerunners",
+   "title": "Cyberpunk: Edgerunners",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-02-17",
+   "to": "2025-02-19",
+   "poster": "anime-cyberpunk-edgerunners.webp",
+   "info": {
+    "src": "anilist",
+    "id": 120377,
+    "mal": 42310,
+    "name": "Cyberpunk: Edgerunners",
+    "format": "ONA",
+    "eps": 10,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Drama",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-haikyuu",
+   "title": "Haikyuu!!",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-02-26",
+   "poster": "anime-haikyuu.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20464,
+    "mal": 20583,
+    "name": "HAIKYU!!",
+    "format": "TV",
+    "eps": 25,
+    "year": 2014,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-dr-stone",
+   "title": "Dr. Stone",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-03-15",
+   "to": "2026-06-25",
+   "poster": "anime-dr-stone.webp",
+   "info": {
+    "src": "anilist",
+    "id": 105333,
+    "mal": 38691,
+    "name": "Dr. STONE",
+    "format": "TV",
+    "eps": 24,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "anime-komi-can-t-communicate",
+   "title": "Komi Can't Communicate",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-04-05",
+   "poster": "anime-komi-can-t-communicate.webp",
+   "info": {
+    "src": "anilist",
+    "id": 133965,
+    "mal": 48926,
+    "name": "Komi Can’t Communicate",
+    "format": "TV",
+    "eps": 12,
+    "year": 2021,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "anime-devil-may-cry",
+   "title": "Devil May Cry",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-04-05",
+   "to": "2025-04-07",
+   "poster": "anime-devil-may-cry.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 71529,
+    "name": "Devil May Cry",
+    "year": 2025,
+    "net": "Netflix",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Horror"
+    ]
+   }
+  },
+  {
+   "id": "anime-my-hero-academia-vigilantes",
+   "title": "My Hero Academia: Vigilantes",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-04-08",
+   "poster": "anime-my-hero-academia-vigilantes.webp",
+   "info": {
+    "src": "anilist",
+    "id": 185736,
+    "mal": 60593,
+    "name": "My Hero Academia: Vigilantes",
+    "format": "TV",
+    "eps": 13,
+    "year": 2025,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "anime-bleach",
+   "title": "Bleach",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2025-04-27",
+   "to": "2026-04-04",
+   "poster": "anime-bleach.webp",
+   "info": {
+    "src": "anilist",
+    "id": 269,
+    "mal": 269,
+    "name": "Bleach",
+    "format": "TV",
+    "eps": 366,
+    "year": 2004,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-lookism",
+   "title": "Lookism",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-03-07",
+   "poster": "anime-lookism.webp",
+   "info": {
+    "src": "anilist",
+    "id": 158539,
+    "mal": 53149,
+    "name": "Lookism",
+    "format": "ONA",
+    "eps": 8,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-baki-dou",
+   "title": "Baki-Dou",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-02-27",
+   "poster": "anime-baki-dou.webp",
+   "info": {
+    "src": "anilist",
+    "id": 176509,
+    "mal": 58573,
+    "name": "BAKI-DOU: The Invincible Samurai",
+    "format": "ONA",
+    "eps": 13,
+    "year": 2026,
+    "genres": [
+     "Action",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-bleach-thousand-year-blood-war",
+   "title": "Bleach: Thousand-Year Blood War",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-04-09",
+   "to": "2026-10-27",
+   "poster": "anime-bleach-thousand-year-blood-war.webp",
+   "info": {
+    "src": "anilist",
+    "id": 116674,
+    "mal": 41467,
+    "name": "BLEACH: Thousand-Year Blood War",
+    "format": "TV",
+    "eps": 13,
+    "year": 2022,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-serial-experiments-lain",
+   "title": "Serial Experiments Lain",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-04-28",
+   "to": "2026-04-30",
+   "poster": "anime-serial-experiments-lain.webp",
+   "info": {
+    "src": "anilist",
+    "id": 339,
+    "mal": 339,
+    "name": "Serial Experiments Lain",
+    "format": "TV",
+    "eps": 13,
+    "year": 1998,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Sci-Fi",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-dororo",
+   "title": "Dororo",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-05-11",
+   "to": "2026-05-22",
+   "poster": "anime-dororo.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101347,
+    "mal": 37520,
+    "name": "Dororo",
+    "format": "TV",
+    "eps": 24,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "anime-hajime-no-ippo",
+   "title": "Hajime no Ippo",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-05-29",
+   "to": "2026-10-03",
+   "poster": "anime-hajime-no-ippo.webp",
+   "info": {
+    "src": "anilist",
+    "id": 263,
+    "mal": 263,
+    "name": "Hajime no Ippo: The Fighting!",
+    "format": "TV",
+    "eps": 75,
+    "year": 2000,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-azumanga-daioh",
+   "title": "Azumanga Daioh",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-09-16",
+   "poster": "anime-azumanga-daioh.webp",
+   "info": {
+    "src": "anilist",
+    "id": 66,
+    "mal": 66,
+    "name": "Azumanga Daioh",
+    "format": "TV",
+    "eps": 26,
+    "year": 2002,
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "anime-angel-beats",
+   "title": "Angel Beats!",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2026-10-21",
+   "to": "2026-11-09",
+   "poster": "anime-angel-beats.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6547,
+    "mal": 6547,
+    "name": "Angel Beats!",
+    "format": "TV",
+    "eps": 13,
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-pokemon-the-origin-of-mewtwo",
+   "title": "Pokémon: The Origin of Mewtwo",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-pokemon-the-origin-of-mewtwo.webp",
+   "info": {
+    "src": "anilist",
+    "id": 528,
+    "mal": 528,
+    "name": "Pokémon: The First Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1998,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-pokemon-the-movie-2000",
+   "title": "Pokémon the Movie 2000",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-pokemon-the-movie-2000.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1117,
+    "mal": 1117,
+    "name": "Pokémon the Movie 2000",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1999,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-pokemon-spell-of-the-unown",
+   "title": "Pokémon: Spell of the Unown",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-pokemon-spell-of-the-unown.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1118,
+    "mal": 1118,
+    "name": "Pokémon 3: The Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2000,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-pokemon-4ever",
+   "title": "Pokémon 4Ever",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-pokemon-4ever.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1119,
+    "mal": 1119,
+    "name": "Pokémon 4Ever",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2001,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-pokemon-jirachi-wish-maker",
+   "title": "Pokémon: Jirachi Wish Maker",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-pokemon-jirachi-wish-maker.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1121,
+    "mal": 1121,
+    "name": "Pokémon: Jirachi Wish Maker",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2003,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-spirited-away",
+   "title": "Spirited Away",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-spirited-away.webp",
+   "info": {
+    "src": "anilist",
+    "id": 199,
+    "mal": 199,
+    "name": "Spirited Away",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2001,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-your-name",
+   "title": "Your Name",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-your-name.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21519,
+    "mal": 32281,
+    "name": "Your Name.",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2016,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-weathering-with-you",
+   "title": "Weathering with You",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-weathering-with-you.webp",
+   "info": {
+    "src": "anilist",
+    "id": 106286,
+    "mal": 38826,
+    "name": "Weathering With You",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2019,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-demon-slayer-mugen-train",
+   "title": "Demon Slayer: Mugen Train",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-demon-slayer-mugen-train.webp",
+   "info": {
+    "src": "anilist",
+    "id": 112151,
+    "mal": 40456,
+    "name": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2020,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-cowboy-bebop-the-movie",
+   "title": "Cowboy Bebop: The Movie",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-cowboy-bebop-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 5,
+    "mal": 5,
+    "name": "Cowboy Bebop: The Movie - Knockin' on Heaven's Door",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2001,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mystery",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-jujutsu-kaisen-0",
+   "title": "Jujutsu Kaisen 0",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-jujutsu-kaisen-0.webp",
+   "info": {
+    "src": "anilist",
+    "id": 131573,
+    "mal": 48561,
+    "name": "JUJUTSU KAISEN 0",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2021,
+    "genres": [
+     "Action",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-my-hero-academia-two-heroes",
+   "title": "My Hero Academia: Two Heroes",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-hero-academia-two-heroes.webp",
+   "info": {
+    "src": "anilist",
+    "id": 100723,
+    "mal": 36896,
+    "name": "My Hero Academia: Two Heroes",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-steins-gate-load-region-of-deja-vu",
+   "title": "Steins;Gate: Load Region of Déjà Vu",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-steins-gate-load-region-of-deja-vu.webp",
+   "info": {
+    "src": "anilist",
+    "id": 11577,
+    "mal": 11577,
+    "name": "Steins;Gate The Movie – Load Region of Déjà Vu",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "movie-my-hero-academia-world-heroes-mission",
+   "title": "My Hero Academia: World Heroes' Mission",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-hero-academia-world-heroes-mission.webp",
+   "info": {
+    "src": "anilist",
+    "id": 126659,
+    "mal": 44200,
+    "name": "My Hero Academia: World Heroes' Mission",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2021,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-my-hero-academia-heroes-rising",
+   "title": "My Hero Academia: Heroes Rising",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-hero-academia-heroes-rising.webp",
+   "info": {
+    "src": "anilist",
+    "id": 108553,
+    "mal": 39565,
+    "name": "My Hero Academia: Heroes Rising",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-hunter-x-hunter-phantom-rouge",
+   "title": "Hunter x Hunter: Phantom Rouge",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-hunter-x-hunter-phantom-rouge.webp",
+   "info": {
+    "src": "anilist",
+    "id": 13271,
+    "mal": 13271,
+    "name": "Hunter x Hunter: Phantom Rouge",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-the-end-of-evangelion",
+   "title": "The End of Evangelion",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-the-end-of-evangelion.webp",
+   "info": {
+    "src": "anilist",
+    "id": 32,
+    "mal": 32,
+    "name": "Neon Genesis Evangelion: The End of Evangelion",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1997,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mecha",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-hunter-x-hunter-the-last-mission",
+   "title": "Hunter x Hunter: The Last Mission",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-hunter-x-hunter-the-last-mission.webp",
+   "info": {
+    "src": "anilist",
+    "id": 19951,
+    "mal": 19951,
+    "name": "Hunter x Hunter: The Last Mission",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-evangelion-death-and-rebirth",
+   "title": "Evangelion: Death and Rebirth",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-evangelion-death-and-rebirth.webp",
+   "info": {
+    "src": "anilist",
+    "id": 31,
+    "mal": 31,
+    "name": "Neon Genesis Evangelion: Death & Rebirth",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1997,
+    "genres": [
+     "Drama",
+     "Mecha",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "movie-whisper-of-the-heart",
+   "title": "Whisper of the Heart",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-whisper-of-the-heart.webp",
+   "info": {
+    "src": "anilist",
+    "id": 585,
+    "mal": 585,
+    "name": "Whisper of the Heart",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1995,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "movie-death-billiards",
+   "title": "Death Billiards",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-death-billiards.webp",
+   "info": {
+    "src": "anilist",
+    "id": 14353,
+    "mal": 14353,
+    "name": "Death Billiards",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-ninja-clash-in-the-land-of-snow",
+   "title": "Naruto: Ninja Clash in the Land of Snow",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-ninja-clash-in-the-land-of-snow.webp",
+   "info": {
+    "src": "anilist",
+    "id": 442,
+    "mal": 442,
+    "name": "Naruto the Movie: Ninja Clash in the Land of Snow",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2004,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-legend-of-the-stone-of-gelel",
+   "title": "Naruto: Legend of the Stone of Gelel",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-legend-of-the-stone-of-gelel.webp",
+   "info": {
+    "src": "anilist",
+    "id": 936,
+    "mal": 936,
+    "name": "Naruto the Movie: Legend of the Stone of Gelel",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2005,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-guardians-of-the-crescent-moon-kingdom",
+   "title": "Naruto: Guardians of the Crescent Moon Kingdom",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-guardians-of-the-crescent-moon-kingdom.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2144,
+    "mal": 2144,
+    "name": "Naruto the Movie: Guardians of the Crescent Moon Kingdom",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2006,
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-shippuden-the-movie",
+   "title": "Naruto Shippuden: The Movie",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-shippuden-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2472,
+    "mal": 2472,
+    "name": "Naruto Shippuden the Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2007,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-shippuden-bonds",
+   "title": "Naruto Shippuden: Bonds",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-shippuden-bonds.webp",
+   "info": {
+    "src": "anilist",
+    "id": 4437,
+    "mal": 4437,
+    "name": "Naruto Shippuden the Movie: Bonds",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2008,
+    "genres": [
+     "Action",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-shippuden-the-will-of-fire",
+   "title": "Naruto Shippuden: The Will of Fire",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-shippuden-the-will-of-fire.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6325,
+    "mal": 6325,
+    "name": "Naruto Shippuden the Movie: The Will of Fire",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2009,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-shippuden-the-lost-tower",
+   "title": "Naruto Shippuden: The Lost Tower",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-shippuden-the-lost-tower.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8246,
+    "mal": 8246,
+    "name": "Naruto Shippuden the Movie: The Lost Tower",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "movie-naruto-blood-prison",
+   "title": "Naruto: Blood Prison",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-naruto-blood-prison.webp",
+   "info": {
+    "src": "anilist",
+    "id": 10589,
+    "mal": 10589,
+    "name": "Naruto Shippuden the Movie: Blood Prison",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2011,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "movie-road-to-ninja-naruto-the-movie",
+   "title": "Road to Ninja: Naruto the Movie",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-road-to-ninja-naruto-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 13667,
+    "mal": 13667,
+    "name": "Road to Ninja: Naruto the Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2012,
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "movie-the-last-naruto-the-movie",
+   "title": "The Last: Naruto the Movie",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-the-last-naruto-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 16870,
+    "mal": 16870,
+    "name": "The Last: Naruto the Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-boruto-naruto-the-movie",
+   "title": "Boruto: Naruto the Movie",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-boruto-naruto-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21220,
+    "mal": 28755,
+    "name": "Boruto: Naruto the Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2015,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "movie-baki-hanma-vs-kengan-ashura",
+   "title": "Baki Hanma vs Kengan Ashura",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-baki-hanma-vs-kengan-ashura.webp",
+   "info": {
+    "src": "anilist",
+    "id": 176287,
+    "mal": 58510,
+    "name": "Baki Hanma VS Kengan Ashura",
+    "format": "ONA",
+    "eps": 1,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "movie-black-clover-sword-of-the-wizard-king",
+   "title": "Black Clover: Sword of the Wizard King",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-black-clover-sword-of-the-wizard-king.webp",
+   "info": {
+    "src": "anilist",
+    "id": 131680,
+    "mal": 48585,
+    "name": "Black Clover: Sword of the Wizard King",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2023,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "movie-the-boy-and-the-heron",
+   "title": "The Boy and the Heron",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-the-boy-and-the-heron.webp",
+   "info": {
+    "src": "anilist",
+    "id": 109979,
+    "mal": 36699,
+    "name": "The Boy and the Heron",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2023,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-grave-of-the-fireflies",
+   "title": "Grave of the Fireflies",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-grave-of-the-fireflies.webp",
+   "info": {
+    "src": "anilist",
+    "id": 578,
+    "mal": 578,
+    "name": "Grave of the Fireflies",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1988,
+    "genres": [
+     "Drama"
+    ]
+   }
+  },
+  {
+   "id": "movie-blue-lock-episode-nagi",
+   "title": "Blue Lock: Episode Nagi",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-blue-lock-episode-nagi.webp",
+   "info": {
+    "src": "anilist",
+    "id": 163147,
+    "mal": 54866,
+    "name": "BLUE LOCK THE MOVIE -EPISODE NAGI-",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2024,
+    "genres": [
+     "Action",
+     "Drama",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "movie-my-neighbor-totoro",
+   "title": "My Neighbor Totoro",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-neighbor-totoro.webp",
+   "info": {
+    "src": "anilist",
+    "id": 523,
+    "mal": 523,
+    "name": "My Neighbor Totoro",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1988,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-spy-x-family-code-white",
+   "title": "Spy x Family Code: White",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-spy-x-family-code-white.webp",
+   "info": {
+    "src": "anilist",
+    "id": 158928,
+    "mal": 53888,
+    "name": "SPY x FAMILY CODE: White",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2023,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-haikyuu-the-dumpster-battle",
+   "title": "Haikyuu!! The Dumpster Battle",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-haikyuu-the-dumpster-battle.webp",
+   "info": {
+    "src": "anilist",
+    "id": 153658,
+    "mal": 52742,
+    "name": "HAIKYU!! The Dumpster Battle",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2024,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "movie-bleach-memories-of-nobody",
+   "title": "Bleach: Memories of Nobody",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-bleach-memories-of-nobody.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1686,
+    "mal": 1686,
+    "name": "Bleach the Movie: Memories of Nobody",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2006,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-bleach-the-diamonddust-rebellion",
+   "title": "Bleach: The DiamondDust Rebellion",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-bleach-the-diamonddust-rebellion.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2889,
+    "mal": 2889,
+    "name": "Bleach the Movie: The DiamondDust Rebellion",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2007,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-bleach-fade-to-black",
+   "title": "Bleach: Fade to Black",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-bleach-fade-to-black.webp",
+   "info": {
+    "src": "anilist",
+    "id": 4835,
+    "mal": 4835,
+    "name": "Bleach the Movie: Fade to Black",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2008,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-bleach-hell-verse",
+   "title": "Bleach: Hell Verse",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-bleach-hell-verse.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8247,
+    "mal": 8247,
+    "name": "Bleach the Movie: Hell Verse",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-demon-slayer-infinity-castle",
+   "title": "Demon Slayer: Infinity Castle",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-demon-slayer-infinity-castle.webp",
+   "info": {
+    "src": "anilist",
+    "id": 178788,
+    "mal": 59192,
+    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2025,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "movie-chainsaw-man-the-movie-reze-arc",
+   "title": "Chainsaw Man: The Movie: Reze Arc",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-chainsaw-man-the-movie-reze-arc.webp",
+   "info": {
+    "src": "anilist",
+    "id": 171627,
+    "mal": 57555,
+    "name": "Chainsaw Man – The Movie: Reze Arc",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2025,
+    "genres": [
+     "Action",
+     "Drama",
+     "Horror",
+     "Romance",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "web-kota-factory",
+   "title": "Kota Factory",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-kota-factory.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 49403,
+    "name": "Kota Factory",
+    "year": 2019,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Romance"
+    ]
+   }
+  },
+  {
+   "id": "web-pitchers",
+   "title": "Pitchers",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "note": "Season 1",
+   "poster": "web-pitchers.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 7329,
+    "name": "TVF Pitchers",
+    "year": 2015,
+    "net": "ZEE5",
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-panchayat",
+   "title": "Panchayat",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-panchayat.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 47014,
+    "name": "Panchayat",
+    "year": 2020,
+    "net": "Prime Video",
+    "genres": [
+     "Drama",
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-special-ops",
+   "title": "Special Ops",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-special-ops.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 46754,
+    "name": "Special OPS",
+    "year": 2020,
+    "net": "JioHotstar",
+    "genres": [
+     "Drama",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-special-ops-1-5-the-himmat-story",
+   "title": "Special Ops 1.5: The Himmat Story",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-special-ops-1-5-the-himmat-story.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 66700,
+    "name": "Special Ops 1.5",
+    "year": 2021,
+    "net": "JioHotstar",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Espionage"
+    ]
+   }
+  },
+  {
+   "id": "web-scam-1992",
+   "title": "Scam 1992",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-scam-1992.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 51127,
+    "name": "Scam 1992: The Harshad Mehta Story",
+    "year": 2020,
+    "net": "SonyLIV",
+    "genres": [
+     "Drama",
+     "Crime",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-scam-2003",
+   "title": "Scam 2003",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-scam-2003.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 70991,
+    "name": "Scam 2003: The Telgi Story",
+    "year": 2023,
+    "net": "SonyLIV",
+    "genres": [
+     "Drama",
+     "Crime"
+    ]
+   }
+  },
+  {
+   "id": "web-farzi",
+   "title": "Farzi",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-farzi.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 66905,
+    "name": "Farzi",
+    "year": 2023,
+    "net": "Prime Video",
+    "genres": [
+     "Crime",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-mirzapur",
+   "title": "Mirzapur",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-mirzapur.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 39868,
+    "name": "Mirzapur",
+    "year": 2018,
+    "net": "Prime Video",
+    "genres": [
+     "Drama",
+     "Action",
+     "Crime"
+    ]
+   }
+  },
+  {
+   "id": "web-the-family-man",
+   "title": "The Family Man",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-the-family-man.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43728,
+    "name": "The Family Man",
+    "year": 2019,
+    "net": "Prime Video",
+    "genres": [
+     "Drama",
+     "Action",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-sandeep-bhaiya",
+   "title": "Sandeep Bhaiya",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-sandeep-bhaiya.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 70530,
+    "name": "Sandeep Bhaiya",
+    "year": 2023,
+    "net": "YouTube",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-s-k-sir-ki-class",
+   "title": "S.K. Sir Ki Class",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian"
+  },
+  {
+   "id": "web-aspirants",
+   "title": "Aspirants",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-aspirants.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 55489,
+    "name": "Aspirants",
+    "year": 2021,
+    "net": "Prime Video",
+    "genres": [
+     "Drama"
+    ]
+   }
+  },
+  {
+   "id": "web-bachelors",
+   "title": "Bachelors",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-bachelors.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 52507,
+    "name": "Bachelors",
+    "year": 2017,
+    "net": "Amazon miniTV",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-awkward-conversations-with-parents",
+   "title": "Awkward Conversations with Parents",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian"
+  },
+  {
+   "id": "web-awkward-conversations-with-girlfriend",
+   "title": "Awkward Conversations with Girlfriend",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-awkward-conversations-with-girlfriend.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 49543,
+    "name": "Awkward Conversations with Girlfriend",
+    "year": 2020,
+    "net": "TVFPlay",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-dhindora",
+   "title": "Dhindora",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-dhindora.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 70529,
+    "name": "Dhindora",
+    "year": 2021,
+    "net": "YouTube",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-taaza-khabar",
+   "title": "Taaza Khabar",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-taaza-khabar.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 65827,
+    "name": "Taaza Khabar",
+    "year": 2023,
+    "net": "JioHotstar",
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-cat",
+   "title": "CAT",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-cat.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 65657,
+    "name": "CAT",
+    "year": 2022,
+    "net": "Netflix",
+    "genres": [
+     "Crime",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-rocket-boys",
+   "title": "Rocket Boys",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-rocket-boys.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 60326,
+    "name": "Rocket Boys",
+    "year": 2022,
+    "net": "SonyLIV",
+    "genres": [
+     "Drama",
+     "History"
+    ]
+   }
+  },
+  {
+   "id": "web-maamla-legal-hai",
+   "title": "Maamla Legal Hai",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-maamla-legal-hai.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 74540,
+    "name": "Maamla Legal Hai",
+    "year": 2024,
+    "net": "Netflix",
+    "genres": [
+     "Comedy",
+     "Legal"
+    ]
+   }
+  },
+  {
+   "id": "web-guns-gulaabs",
+   "title": "Guns & Gulaabs",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-guns-gulaabs.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 70177,
+    "name": "Guns & Gulaabs",
+    "year": 2023,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Crime"
+    ]
+   }
+  },
+  {
+   "id": "web-ramayana",
+   "title": "Ramayana",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian"
+  },
+  {
+   "id": "web-mahabharat",
+   "title": "Mahabharat",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian"
+  },
+  {
+   "id": "web-the-ba-ds-of-bollywood",
+   "title": "The Ba***ds of Bollywood",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-the-ba-ds-of-bollywood.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 87140,
+    "name": "The Ba***ds of Bollywood",
+    "year": 2025,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "web-ekaki",
+   "title": "Ekaki",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian"
+  },
+  {
+   "id": "web-hello-bacchon",
+   "title": "Hello Bacchon",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-hello-bacchon.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 90612,
+    "name": "Hello Bachhon",
+    "year": 2026,
+    "net": "Netflix",
+    "genres": [
+     "Drama"
+    ]
+   }
+  },
+  {
+   "id": "web-pritam-pedro",
+   "title": "Pritam & Pedro",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-pritam-pedro.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 92908,
+    "name": "Pritam and Pedro",
+    "year": 2026,
+    "net": "JioHotstar",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-adarsh-bal-vidyalaya",
+   "title": "Adarsh Bal Vidyalaya",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-adarsh-bal-vidyalaya.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 90935,
+    "name": "Adarsh Baal Vidyalaya",
+    "year": 2026,
+    "net": "Prime Video",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-loki",
+   "title": "Loki",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-loki.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 41007,
+    "name": "Loki",
+    "year": 2021,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-wandavision",
+   "title": "WandaVision",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-wandavision.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 41748,
+    "name": "WandaVision",
+    "year": 2021,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Comedy",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-the-falcon-and-the-winter-soldier",
+   "title": "The Falcon and the Winter Soldier",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-the-falcon-and-the-winter-soldier.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 41749,
+    "name": "The Falcon and The Winter Soldier",
+    "year": 2021,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-moon-knight",
+   "title": "Moon Knight",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-moon-knight.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43518,
+    "name": "Moon Knight",
+    "year": 2022,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-hawkeye",
+   "title": "Hawkeye",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-hawkeye.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43102,
+    "name": "Hawkeye",
+    "year": 2021,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "web-she-hulk",
+   "title": "She-Hulk",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-she-hulk.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43517,
+    "name": "She-Hulk: Attorney at Law",
+    "year": 2022,
+    "net": "Disney+",
+    "genres": [
+     "Comedy",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-ms-marvel",
+   "title": "Ms. Marvel",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-ms-marvel.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43519,
+    "name": "Ms. Marvel",
+    "year": 2022,
+    "net": "Disney+",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-secret-invasion",
+   "title": "Secret Invasion",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-secret-invasion.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 52352,
+    "name": "Secret Invasion",
+    "year": 2023,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Science-Fiction",
+     "Espionage"
+    ]
+   }
+  },
+  {
+   "id": "web-echo",
+   "title": "Echo",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-echo.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 58950,
+    "name": "Echo",
+    "year": 2024,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-werewolf-by-night",
+   "title": "Werewolf by Night",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-werewolf-by-night.webp",
+   "info": {
+    "src": "wikipedia",
+    "name": "Werewolf by Night",
+    "page": "https://en.wikipedia.org/wiki/Werewolf_by_Night"
+   }
+  },
+  {
+   "id": "web-the-guardians-of-the-galaxy-holiday-special",
+   "title": "The Guardians of the Galaxy Holiday Special",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-the-guardians-of-the-galaxy-holiday-special.webp",
+   "info": {
+    "src": "wikipedia",
+    "name": "The Guardians of the Galaxy Holiday Special",
+    "page": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+   }
+  },
+  {
+   "id": "web-visionquest",
+   "title": "VisionQuest",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-visionquest.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 64950,
+    "name": "VisionQuest",
+    "year": 2026,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-what-if",
+   "title": "What If…?",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-what-if.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 41750,
+    "name": "What If...?",
+    "year": 2021,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-i-am-groot",
+   "title": "I Am Groot",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-i-am-groot.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 52351,
+    "name": "I Am Groot",
+    "year": 2022,
+    "net": "Disney+",
+    "genres": [
+     "Comedy",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-ultimate-spider-man",
+   "title": "Ultimate Spider-Man",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-ultimate-spider-man.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3114,
+    "name": "Marvel's Ultimate Spider-Man",
+    "year": 2012,
+    "net": "Disney XD",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-arcane",
+   "title": "Arcane",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-arcane.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 55138,
+    "name": "Arcane: League of Legends",
+    "year": 2021,
+    "net": "Netflix",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-invincible",
+   "title": "Invincible",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-invincible.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 37196,
+    "name": "Invincible",
+    "year": 2021,
+    "net": "Prime Video",
+    "genres": [
+     "Drama",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-monsters-at-work",
+   "title": "Monsters at Work",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-monsters-at-work.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 41698,
+    "name": "Monsters at Work",
+    "year": 2021,
+    "net": "Disney Channel",
+    "genres": [
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-marvel-zombies",
+   "title": "Marvel Zombies",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-marvel-zombies.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 58949,
+    "name": "Marvel Zombies",
+    "year": 2025,
+    "net": "Disney+",
+    "genres": [
+     "Horror",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-all-of-us-are-dead",
+   "title": "All of Us Are Dead",
+   "kind": "web",
+   "status": "watched",
+   "group": "asian",
+   "poster": "web-all-of-us-are-dead.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 47199,
+    "name": "All of Us Are Dead",
+    "year": 2022,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Horror"
+    ]
+   }
+  },
+  {
+   "id": "web-squid-game",
+   "title": "Squid Game",
+   "kind": "web",
+   "status": "watched",
+   "group": "asian",
+   "poster": "web-squid-game.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 43687,
+    "name": "Squid Game",
+    "year": 2021,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Thriller",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "web-alice-in-borderland",
+   "title": "Alice in Borderland",
+   "kind": "web",
+   "status": "watched",
+   "group": "asian",
+   "poster": "web-alice-in-borderland.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 50036,
+    "name": "Alice in Borderland",
+    "year": 2020,
+    "net": "Netflix",
+    "genres": [
+     "Science-Fiction",
+     "Thriller",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "web-the-boys",
+   "title": "The Boys",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-the-boys.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 15299,
+    "name": "The Boys",
+    "year": 2019,
+    "net": "Prime Video",
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Adult"
+    ]
+   }
+  },
+  {
+   "id": "web-breaking-bad",
+   "title": "Breaking Bad",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-breaking-bad.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 169,
+    "name": "Breaking Bad",
+    "year": 2008,
+    "net": "AMC",
+    "genres": [
+     "Drama",
+     "Crime",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "web-young-sheldon",
+   "title": "Young Sheldon",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-young-sheldon.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 26020,
+    "name": "Young Sheldon",
+    "year": 2017,
+    "net": "CBS",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-stranger-things",
+   "title": "Stranger Things",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-stranger-things.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2993,
+    "name": "Stranger Things",
+    "year": 2016,
+    "net": "Netflix",
+    "genres": [
+     "Drama",
+     "Horror",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-wednesday",
+   "title": "Wednesday",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-wednesday.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 53647,
+    "name": "Wednesday",
+    "year": 2022,
+    "net": "Netflix",
+    "genres": [
+     "Comedy",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "web-beast-games",
+   "title": "Beast Games",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "note": "Season 1",
+   "poster": "web-beast-games.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 75430,
+    "name": "Beast Games",
+    "year": 2024,
+    "net": "Prime Video",
+    "genres": []
+   }
+  },
+  {
+   "id": "next-anime-sword-art-online",
+   "title": "Sword Art Online",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-sword-art-online.webp",
+   "info": {
+    "src": "anilist",
+    "id": 11757,
+    "mal": 11757,
+    "name": "Sword Art Online",
+    "format": "TV",
+    "eps": 25,
+    "year": 2012,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-re-zero",
+   "title": "Re:Zero",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-re-zero.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21355,
+    "mal": 31240,
+    "name": "Re:ZERO -Starting Life in Another World-",
+    "format": "TV",
+    "eps": 25,
+    "year": 2016,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Psychological",
+     "Romance",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-monster",
+   "title": "Monster",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-monster.webp",
+   "info": {
+    "src": "anilist",
+    "id": 19,
+    "mal": 19,
+    "name": "Monster",
+    "format": "TV",
+    "eps": 74,
+    "year": 2004,
+    "genres": [
+     "Drama",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-the-apothecary-diaries",
+   "title": "The Apothecary Diaries",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-the-apothecary-diaries.webp",
+   "info": {
+    "src": "anilist",
+    "id": 161645,
+    "mal": 54492,
+    "name": "The Apothecary Diaries",
+    "format": "TV",
+    "eps": 24,
+    "year": 2023,
+    "genres": [
+     "Drama",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-fullmetal-alchemist-brotherhood",
+   "title": "Fullmetal Alchemist: Brotherhood",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-fullmetal-alchemist-brotherhood.webp",
+   "info": {
+    "src": "anilist",
+    "id": 5114,
+    "mal": 5114,
+    "name": "Fullmetal Alchemist: Brotherhood",
+    "format": "TV",
+    "eps": 64,
+    "year": 2009,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-erased",
+   "title": "Erased",
+   "kind": "anime",
+   "status": "next",
+   "note": "12 episodes",
+   "poster": "next-anime-erased.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21234,
+    "mal": 31043,
+    "name": "ERASED",
+    "format": "TV",
+    "eps": 12,
+    "year": 2016,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Supernatural",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-no-game-no-life",
+   "title": "No Game No Life",
+   "kind": "anime",
+   "status": "next",
+   "note": "12 episodes",
+   "poster": "next-anime-no-game-no-life.webp",
+   "info": {
+    "src": "anilist",
+    "id": 19815,
+    "mal": 19815,
+    "name": "No Game, No Life",
+    "format": "TV",
+    "eps": 12,
+    "year": 2014,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-dragon-ball-super",
+   "title": "Dragon Ball Super",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-dragon-ball-super.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21175,
+    "mal": 30694,
+    "name": "Dragon Ball Super",
+    "format": "TV",
+    "eps": 131,
+    "year": 2015,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-one-piece",
+   "title": "One Piece",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-one-piece.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21,
+    "mal": 21,
+    "name": "ONE PIECE",
+    "format": "TV",
+    "eps": null,
+    "year": 1999,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-berserk",
+   "title": "Berserk",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-berserk.webp",
+   "info": {
+    "src": "anilist",
+    "id": 33,
+    "mal": 33,
+    "name": "Berserk",
+    "format": "TV",
+    "eps": 25,
+    "year": 1997,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Horror",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-tengen-toppa-gurren-lagann",
+   "title": "Tengen Toppa Gurren Lagann",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-tengen-toppa-gurren-lagann.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2001,
+    "mal": 2001,
+    "name": "Gurren Lagann",
+    "format": "TV",
+    "eps": 27,
+    "year": 2007,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Mecha",
+     "Romance",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-the-seven-deadly-sins",
+   "title": "The Seven Deadly Sins",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-the-seven-deadly-sins.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20789,
+    "mal": 23755,
+    "name": "The Seven Deadly Sins",
+    "format": "TV",
+    "eps": 24,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-fairy-tail",
+   "title": "Fairy Tail",
+   "kind": "anime",
+   "status": "next",
+   "note": "328 episodes",
+   "poster": "next-anime-fairy-tail.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6702,
+    "mal": 6702,
+    "name": "Fairy Tail",
+    "format": "TV",
+    "eps": 175,
+    "year": 2009,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-clannad-after-story",
+   "title": "Clannad: After Story",
+   "kind": "anime",
+   "status": "next",
+   "note": "24 episodes",
+   "poster": "next-anime-clannad-after-story.webp",
+   "info": {
+    "src": "anilist",
+    "id": 4181,
+    "mal": 4181,
+    "name": "Clannad: After Story",
+    "format": "TV",
+    "eps": 24,
+    "year": 2008,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-psycho-pass",
+   "title": "Psycho-Pass",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-psycho-pass.webp",
+   "info": {
+    "src": "anilist",
+    "id": 13601,
+    "mal": 13601,
+    "name": "PSYCHO-PASS",
+    "format": "TV",
+    "eps": 22,
+    "year": 2012,
+    "genres": [
+     "Action",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-fire-force",
+   "title": "Fire Force",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-fire-force.webp",
+   "info": {
+    "src": "anilist",
+    "id": 105310,
+    "mal": 38671,
+    "name": "Fire Force",
+    "format": "TV",
+    "eps": 24,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Drama",
+     "Sci-Fi",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-kaguya-sama-love-is-war",
+   "title": "Kaguya-sama: Love Is War",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-kaguya-sama-love-is-war.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101921,
+    "mal": 37999,
+    "name": "Kaguya-sama: Love is War",
+    "format": "TV",
+    "eps": 12,
+    "year": 2019,
+    "genres": [
+     "Comedy",
+     "Psychological",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-gintama",
+   "title": "Gintama",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-gintama.webp",
+   "info": {
+    "src": "anilist",
+    "id": 918,
+    "mal": 918,
+    "name": "Gintama",
+    "format": "TV",
+    "eps": 201,
+    "year": 2006,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-made-in-abyss",
+   "title": "Made in Abyss",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-made-in-abyss.webp",
+   "info": {
+    "src": "anilist",
+    "id": 97986,
+    "mal": 34599,
+    "name": "Made in Abyss",
+    "format": "TV",
+    "eps": 13,
+    "year": 2017,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Horror",
+     "Mystery",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-violet-evergarden",
+   "title": "Violet Evergarden",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-violet-evergarden.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21827,
+    "mal": 33352,
+    "name": "Violet Evergarden",
+    "format": "TV",
+    "eps": 13,
+    "year": 2018,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure",
+   "title": "JoJo's Bizarre Adventure",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure.webp",
+   "info": {
+    "src": "anilist",
+    "id": 14719,
+    "mal": 14719,
+    "name": "JoJo's Bizarre Adventure (TV)",
+    "format": "TV",
+    "eps": 26,
+    "year": 2012,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-your-lie-in-april",
+   "title": "Your Lie in April",
+   "kind": "anime",
+   "status": "next",
+   "note": "22 episodes",
+   "poster": "next-anime-your-lie-in-april.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20665,
+    "mal": 23273,
+    "name": "Your lie in April",
+    "format": "TV",
+    "eps": 22,
+    "year": 2014,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-sousou-no-frieren",
+   "title": "Sousou no Frieren",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-sousou-no-frieren.webp",
+   "info": {
+    "src": "anilist",
+    "id": 154587,
+    "mal": 52991,
+    "name": "Frieren: Beyond Journey’s End",
+    "format": "TV",
+    "eps": 28,
+    "year": 2023,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-dorohedoro",
+   "title": "Dorohedoro",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-dorohedoro.webp",
+   "info": {
+    "src": "anilist",
+    "id": 105228,
+    "mal": 38668,
+    "name": "Dorohedoro",
+    "format": "TV",
+    "eps": 12,
+    "year": 2020,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy",
+     "Horror",
+     "Mystery"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-akame-ga-kill",
+   "title": "Akame ga Kill!",
+   "kind": "anime",
+   "status": "next",
+   "note": "24 episodes",
+   "poster": "next-anime-akame-ga-kill.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20613,
+    "mal": 22199,
+    "name": "Akame ga Kill!",
+    "format": "TV",
+    "eps": 24,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Horror",
+     "Psychological",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-rascal-does-not-dream-of-bunny-girl-senpai",
+   "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-rascal-does-not-dream-of-bunny-girl-senpai.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101291,
+    "mal": 37450,
+    "name": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "format": "TV",
+    "eps": 13,
+    "year": 2018,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Romance",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-future-diary",
+   "title": "Future Diary",
+   "kind": "anime",
+   "status": "next",
+   "note": "26 episodes",
+   "poster": "next-anime-future-diary.webp",
+   "info": {
+    "src": "anilist",
+    "id": 10620,
+    "mal": 10620,
+    "name": "The Future Diary",
+    "format": "TV",
+    "eps": 26,
+    "year": 2011,
+    "genres": [
+     "Action",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Supernatural",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-blue-exorcist",
+   "title": "Blue Exorcist",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-blue-exorcist.webp",
+   "info": {
+    "src": "anilist",
+    "id": 9919,
+    "mal": 9919,
+    "name": "Blue Exorcist",
+    "format": "TV",
+    "eps": 25,
+    "year": 2011,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-the-promised-neverland",
+   "title": "The Promised Neverland",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-the-promised-neverland.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101759,
+    "mal": 37779,
+    "name": "The Promised Neverland",
+    "format": "TV",
+    "eps": 12,
+    "year": 2019,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Thriller"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-orb-on-the-movements-of-the-earth",
+   "title": "Orb: On the Movements of the Earth",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-orb-on-the-movements-of-the-earth.webp",
+   "info": {
+    "src": "anilist",
+    "id": 151514,
+    "mal": 52215,
+    "name": "Orb: On the Movements of the Earth",
+    "format": "TV",
+    "eps": 25,
+    "year": 2024,
+    "genres": [
+     "Drama",
+     "Psychological"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-violet-evergarden-the-movie",
+   "title": "Violet Evergarden: The Movie",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-violet-evergarden-the-movie.webp",
+   "info": {
+    "src": "anilist",
+    "id": 103047,
+    "mal": 37987,
+    "name": "Violet Evergarden: the Movie",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2020,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-violet-evergarden-eternity-and-the-auto-memory-doll",
+   "title": "Violet Evergarden: Eternity and the Auto Memory Doll",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-violet-evergarden-eternity-and-the-auto-memory-doll.webp",
+   "info": {
+    "src": "anilist",
+    "id": 109190,
+    "mal": 39741,
+    "name": "Violet Evergarden: Eternity and the Auto Memory Doll",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2019,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-the-first-slam-dunk",
+   "title": "The First Slam Dunk",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-the-first-slam-dunk.webp",
+   "info": {
+    "src": "anilist",
+    "id": 128207,
+    "mal": 45649,
+    "name": "THE FIRST SLAM DUNK",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2022,
+    "genres": [
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-howl-s-moving-castle",
+   "title": "Howl's Moving Castle",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-howl-s-moving-castle.webp",
+   "info": {
+    "src": "anilist",
+    "id": 431,
+    "mal": 431,
+    "name": "Howl‘s Moving Castle",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2004,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-princess-mononoke",
+   "title": "Princess Mononoke",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-princess-mononoke.webp",
+   "info": {
+    "src": "anilist",
+    "id": 164,
+    "mal": 164,
+    "name": "Princess Mononoke",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1997,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-ponyo",
+   "title": "Ponyo",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-ponyo.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2890,
+    "mal": 2890,
+    "name": "Ponyo",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2008,
+    "genres": [
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-i-want-to-eat-your-pancreas",
+   "title": "I Want to Eat Your Pancreas",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-i-want-to-eat-your-pancreas.webp",
+   "info": {
+    "src": "anilist",
+    "id": 99750,
+    "mal": 36098,
+    "name": "I Want to Eat Your Pancreas",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2018,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-dragon-ball-super-broly",
+   "title": "Dragon Ball Super: Broly",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-dragon-ball-super-broly.webp",
+   "info": {
+    "src": "anilist",
+    "id": 101302,
+    "mal": 36946,
+    "name": "Dragon Ball Super: Broly",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Sci-Fi"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-a-silent-voice",
+   "title": "A Silent Voice",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-a-silent-voice.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20954,
+    "mal": 28851,
+    "name": "A Silent Voice",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2016,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-suzume",
+   "title": "Suzume",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-suzume.webp",
+   "info": {
+    "src": "anilist",
+    "id": 142770,
+    "mal": 50594,
+    "name": "Suzume",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2022,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-movie-5-centimeters-per-second",
+   "title": "5 Centimeters per Second",
+   "kind": "movie",
+   "status": "next",
+   "poster": "next-movie-5-centimeters-per-second.webp",
+   "info": {
+    "src": "anilist",
+    "id": 1689,
+    "mal": 1689,
+    "name": "5 Centimeters per Second",
+    "format": "MOVIE",
+    "eps": 3,
+    "year": 2007,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ]
+   }
+  }
+ ]
+}

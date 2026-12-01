@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | Binge Log</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#131313">
+<link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png?v=1" sizes="32x32" type="image/png">
+<script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/style.css?v=1">
+<link rel="stylesheet" href="/assets/admin.css?v=1">
+<script type="module" src="/assets/admin.js?v=1"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+  <a class="brand" href="/">Binge Log</a>
+  <span class="adm-where">Admin</span>
+  <div class="tools"><button class="iconbtn" type="button" data-theme-toggle aria-label="Switch to light theme"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path class="fill" d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg></button></div>
+</header>
+
+<main id="main" tabindex="-1">
+<noscript><p class="state">The admin page needs JavaScript.</p></noscript>
+
+<section class="adm-connect" data-connect hidden aria-labelledby="c-h">
+  <h1 id="c-h">Add and edit titles</h1>
+  <p>Changes are saved to the <a href="https://github.com/HarshReaver/Binge-Log">HarshReaver/Binge-Log</a> repository on GitHub, and binge.harver.in shows them about a minute later. Saving needs a GitHub token that can write to that repository, so visitors can only read the site.</p>
+  <h2>Connect once on each device</h2>
+  <ol class="steps">
+    <li>Open GitHub's <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">new fine-grained token page<span class="sr"> (opens in a new tab)</span></a>.</li>
+    <li>Token name: <b>Binge Log admin</b>. Expiration: the longest it offers; connect again here with a new token when it runs out.</li>
+    <li>Repository access: <b>Only select repositories</b>, then pick <b>HarshReaver/Binge-Log</b>.</li>
+    <li>Permissions, Repository permissions: set <b>Contents</b> to <b>Read and write</b>. Leave everything else as it is.</li>
+    <li>Generate the token, copy it, and paste it here.</li>
+  </ol>
+  <form class="adm-card" data-connect-form novalidate>
+    <div class="field"><label for="tok">GitHub token</label><input id="tok" name="token" type="password" autocomplete="off" spellcheck="false" autocapitalize="off" aria-describedby="tok-help tok-err" required>
+      <p class="help" id="tok-help">It stays in this browser and is sent only to api.github.com. It is never written into the site or the repository.</p>
+      <p class="err" id="tok-err" hidden>Paste the token first.</p></div>
+    <label class="check"><input type="checkbox" name="remember" checked> Remember on this device</label>
+    <div class="fb-actions"><button class="btn btn-main" type="submit" data-connect-btn>Connect</button><p class="form-status" role="status" aria-live="polite" data-connect-status></p></div>
+  </form>
+</section>
+
+<section data-app hidden>
+  <p class="adm-who"><span data-who></span> <button class="linklike" type="button" data-forget>Forget the token on this device</button></p>
+
+  <form class="adm-card adm-form" data-form novalidate aria-labelledby="f-h">
+    <div class="adm-form-top"><h1 id="f-h" data-form-h>Add a title</h1><button class="btn" type="button" data-cancel-edit hidden>Cancel edit</button></div>
+    <fieldset class="seg"><legend>What it is</legend>
+      <label><input type="radio" name="kind" value="anime" checked><span>Anime series</span></label>
+      <label><input type="radio" name="kind" value="movie"><span>Anime movie</span></label>
+      <label><input type="radio" name="kind" value="web"><span>Web series</span></label>
+    </fieldset>
+    <fieldset class="seg"><legend>Status</legend>
+      <label><input type="radio" name="status" value="watched" checked><span>Watched</span></label>
+      <label><input type="radio" name="status" value="watching"><span>Watching now</span></label>
+      <label><input type="radio" name="status" value="next"><span>To watch</span></label>
+    </fieldset>
+    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="indian">Indian</option><option value="mcu">Marvel (MCU)</option><option value="animated">Animated</option><option value="asian">Asian originals</option><option value="hollywood">Other Hollywood</option></select></div>
+    <div class="field"><label for="f-title">Title</label>
+      <div class="adm-title"><input id="f-title" name="title" autocomplete="off" aria-describedby="f-title-err" required><button class="btn" type="button" data-find>Find poster</button></div>
+      <p class="err" id="f-title-err" hidden>Type the title.</p></div>
+    <div class="adm-posters" data-posterbox hidden>
+      <div class="adm-posters-top"><p class="help" data-poster-help>Pick the right one. Its poster, year, format and genres are saved with the title.</p>
+        <label class="sel"><span>Search on</span><select data-source><option value="anilist">AniList (anime)</option><option value="tvmaze">TVmaze (TV and web)</option></select></label></div>
+      <div class="adm-cands" role="radiogroup" aria-label="Poster" data-cands></div>
+    </div>
+    <div class="adm-dates" data-datebox>
+      <div class="field"><label for="f-from">Started <span class="opt">(optional)</span></label>
+        <div class="adm-date"><select name="fromPrec" aria-label="How exact the start date is"><option value="day">Exact day</option><option value="month">Month only</option><option value="year">Year only</option></select><input id="f-from" name="from" type="date"></div></div>
+      <div class="field" data-tobox><label for="f-to">Finished <span class="opt">(optional)</span></label>
+        <div class="adm-date"><select name="toPrec" aria-label="How exact the finish date is"><option value="day">Exact day</option><option value="month">Month only</option><option value="year">Year only</option></select><input id="f-to" name="to" type="date" aria-describedby="f-to-err"></div>
+        <p class="err" id="f-to-err" hidden>The finish date is before the start date.</p></div>
+    </div>
+    <div class="field"><label for="f-note">Note <span class="opt">(optional, for example Season 1 or 12 episodes)</span></label><input id="f-note" name="note" maxlength="120" autocomplete="off"></div>
+    <div class="fb-actions"><button class="btn btn-main" type="submit" data-save>Add to Binge Log</button><button class="btn" type="button" data-clear>Clear</button><p class="form-status" role="status" aria-live="polite" data-status></p></div>
+  </form>
+
+  <section class="adm-list" aria-labelledby="l-h">
+    <div class="adm-list-top"><h2 id="l-h">On the site <span class="c" data-total></span></h2>
+      <div class="adm-filters"><input type="search" data-lq placeholder="Find a title" aria-label="Find a title on the site">
+        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
+    <p class="form-status" role="status" aria-live="polite" data-list-status></p>
+    <ul class="adm-rows" data-rows></ul>
+    <p class="state" data-rows-state hidden></p>
+  </section>
+</section>
+<p class="state" data-loading>Loading...</p>
+</main>
+</div>
+
+<dialog class="adm-confirm" data-confirm aria-labelledby="cf-h">
+  <h2 id="cf-h" data-cf-h>Delete this title?</h2>
+  <p data-cf-text></p>
+  <div class="fb-actions"><button class="btn btn-danger" type="button" data-cf-yes>Delete</button><button class="btn" type="button" data-cf-no>Keep it</button></div>
+</dialog>
+</body>
+</html>
