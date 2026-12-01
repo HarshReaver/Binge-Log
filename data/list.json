@@ -2554,28 +2554,6 @@
    }
   },
   {
-   "id": "movie-bleach-the-diamonddust-rebellion",
-   "title": "Bleach: The DiamondDust Rebellion",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-bleach-the-diamonddust-rebellion.webp",
-   "info": {
-    "src": "anilist",
-    "id": 2889,
-    "mal": 2889,
-    "name": "Bleach the Movie: The DiamondDust Rebellion",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2007,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Drama",
-     "Supernatural"
-    ]
-   }
-  },
-  {
    "id": "movie-demon-slayer-infinity-castle",
    "title": "Demon Slayer: Infinity Castle",
    "kind": "movie",
