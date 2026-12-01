@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -3065,10 +3065,24 @@
   },
   {
    "id": "web-mahabharat",
-   "title": "Mahabharat",
-   "kind": "web",
+   "title": "your name",
+   "kind": "movie",
    "status": "watched",
-   "group": "indian"
+   "poster": "web-mahabharat.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21519,
+    "mal": 32281,
+    "name": "Your Name.",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2016,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Supernatural"
+    ]
+   }
   },
   {
    "id": "web-the-ba-ds-of-bollywood",
