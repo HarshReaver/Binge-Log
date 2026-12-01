@@ -1,5 +1,5 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=3';
+import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=4';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -42,6 +42,8 @@ const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
   movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
+  // Ongoing: Harsh has watched what is out and more is coming (his idea, 2 Dec 2026). These also stay in their own tab.
+  ongoing: { has: it => it.status === 'ongoing', unit: 'series', sorts: [['recent', 'Last watched first'], ['az', 'A to Z']] },
   next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
 };
 const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view') === 'grid' ? 'grid' : 'list', open: {} };
@@ -98,12 +100,13 @@ function row(it) {
   const d = dated(it), w = d ? when(it) : '', sp = d ? span(it) : '';
   let aside = '';
   if (it.status === 'watching') aside = `<span class="when"><span class="live">Watching now</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
+  else if (it.status === 'ongoing') aside = `<span class="when"><span class="live">Ongoing</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
   else if (w) aside = `<span class="when">${esc(w)}${sp ? `<small>${sp}</small>` : ''}</span>`;
   return `<li><a class="row${d ? '' : ' nodate'}" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}${d ? stub(it) : ''}<span><span class="t">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="sub">${sub(it)}</span></span>${aside}</a></li>`;
 }
 function card(it) {
   const info = it.info || {};
-  const w = it.status === 'watching' ? 'Watching now' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
+  const w = it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
   return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
 }
 const listOf = arr => state.view === 'grid' ? `<ul class="grid">${arr.map(card).join('')}</ul>` : `<ul class="list">${arr.map(row).join('')}</ul>`;
@@ -163,10 +166,12 @@ function render() {
       current.push(...list);
       html += section(g, GROUPS[g], list, { open: n === 0, unit, small: true });
     });
-  } else if (t === 'next' && s === 'list') {
+  } else if ((t === 'next' && s === 'list') || (t === 'ongoing' && s === 'recent')) {
     grouped = true; current = [];
+    const recent = (a, b) => (b.to || b.from || '').localeCompare(a.to || a.from || '') || b.i - a.i; // last watched first
     [['anime', 'Anime series', 'series'], ['movie', 'Movies', 'movies'], ['web', 'Web series', 'series']].forEach(([k, label, u]) => {
       const list = arr.filter(x => x.kind === k);
+      if (t === 'ongoing') list.sort(recent);
       if (!list.length) return;
       current.push(...list);
       html += section(k, label, list, { open: true, unit: u, small: true });
@@ -192,7 +197,7 @@ function render() {
 function hay(it) {
   if (!it._hay) {
     const info = it.info || {};
-    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : ''].join(' '));
+    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : it.status === 'ongoing' ? 'ongoing' : ''].join(' '));
   }
   return it._hay;
 }
@@ -261,6 +266,7 @@ let dList = [], dIndex = -1, pushed = false, opener = null;
 function fillDetail(it) {
   const info = it.info || {}, facts = [], w = when(it), sp = span(it);
   if (it.status === 'watching') facts.push(['Status', 'Watching now']);
+  if (it.status === 'ongoing') facts.push(['Status', 'Ongoing: caught up, more is coming']);
   if (w) facts.push([it.status === 'next' ? 'Date' : 'When', w + (sp ? ', ' + sp : '')]);
   if (it.note) facts.push(['Harsh\'s note', it.note]);
   if (it.kind === 'web') facts.push(['Group', GROUPS[it.group] || '']);

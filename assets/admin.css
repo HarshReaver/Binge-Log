@@ -86,3 +86,4 @@
 .on-site { color: var(--accent); }
 .sugg-note { color: var(--muted); font-size: 13.5px; padding: 8px 10px; }
 .dupe { margin: 0; font-size: 13.5px; color: var(--accent); font-weight: 600; }
+.seg-help { width: 100%; margin: 2px 0 0; }

@@ -27,6 +27,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Rows: poster thumbnail, date stub, title with his note and genres, dates and how long it took on the right. On phones the dates move under the title.
 - List or Posters: a switch, because posters are how people scan media apps; the choice is remembered on that device.
 - Years open and close (his rule for long lists): the newest year starts open, Open all and Close all sit above.
+- Ongoing (Harsh, 2 Dec 2026): a status of its own for series he has caught up on while more seasons or films are coming. They keep their place in the year lists with an amber "Ongoing" label (the same treatment as "Watching now"), and the Ongoing tab collects them, last watched first, so he never has to track release news himself.
 - Detail dialog: the large poster, his dates and how many days they cover, his note, format, episodes, year and genres from AniList or TVmaze, links out, Previous and Next to walk the list, and Copy link to share a title.
 - Search covers every tab at once and "/" jumps to it. Sort and genre filter work inside a tab.
 - One bright moment: "Pick one for me" on To watch.

@@ -436,7 +436,7 @@
    "id": "anime-one-punch-man",
    "title": "One Punch Man",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2021-03",
    "poster": "anime-one-punch-man.webp",
    "info": {
@@ -482,7 +482,7 @@
    "id": "anime-demon-slayer",
    "title": "Demon Slayer",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2021-06",
    "poster": "anime-demon-slayer.webp",
    "info": {
@@ -553,7 +553,7 @@
    "id": "anime-jujutsu-kaisen",
    "title": "Jujutsu Kaisen",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2021-07",
    "poster": "anime-jujutsu-kaisen.webp",
    "info": {
@@ -718,7 +718,7 @@
    "id": "anime-spy-x-family",
    "title": "Spy x Family",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2022-06-07",
    "poster": "anime-spy-x-family.webp",
    "info": {
@@ -765,7 +765,7 @@
    "id": "anime-chainsaw-man",
    "title": "Chainsaw Man",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2022-10-12",
    "poster": "anime-chainsaw-man.webp",
    "info": {
@@ -788,7 +788,7 @@
    "id": "anime-tokyo-revengers",
    "title": "Tokyo Revengers",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2022-11",
    "poster": "anime-tokyo-revengers.webp",
    "info": {
@@ -957,7 +957,7 @@
    "id": "anime-oshi-no-ko",
    "title": "Oshi no Ko",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2023-04-25",
    "poster": "anime-oshi-no-ko.webp",
    "info": {
@@ -980,7 +980,7 @@
    "id": "anime-hell-s-paradise",
    "title": "Hell's Paradise",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2023-05-13",
    "poster": "anime-hell-s-paradise.webp",
    "info": {
@@ -1056,7 +1056,7 @@
    "id": "anime-classroom-of-the-elite",
    "title": "Classroom of the Elite",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2023-08-30",
    "poster": "anime-classroom-of-the-elite.webp",
    "info": {
@@ -1077,7 +1077,7 @@
    "id": "anime-solo-leveling",
    "title": "Solo Leveling",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-02-04",
    "poster": "anime-solo-leveling.webp",
    "info": {
@@ -1124,7 +1124,7 @@
    "id": "anime-blue-lock",
    "title": "Blue Lock",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-02-19",
    "poster": "anime-blue-lock.webp",
    "info": {
@@ -1171,7 +1171,7 @@
    "id": "anime-kaiju-no-8",
    "title": "Kaiju No. 8",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-06-08",
    "poster": "anime-kaiju-no-8.webp",
    "info": {
@@ -1214,7 +1214,7 @@
    "id": "anime-black-clover",
    "title": "Black Clover",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-07-03",
    "to": "2024-10-02",
    "note": "Season 1",
@@ -1239,7 +1239,7 @@
    "id": "anime-dandadan",
    "title": "Dandadan",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-10-11",
    "poster": "anime-dandadan.webp",
    "info": {
@@ -1264,7 +1264,7 @@
    "id": "anime-wind-breaker",
    "title": "Wind Breaker",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2024-10-29",
    "poster": "anime-wind-breaker.webp",
    "info": {
@@ -1286,7 +1286,7 @@
    "id": "anime-vinland-saga",
    "title": "Vinland Saga",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2025-01-13",
    "poster": "anime-vinland-saga.webp",
    "info": {
@@ -1308,7 +1308,7 @@
    "id": "anime-sakamoto-days",
    "title": "Sakamoto Days",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2025-01-20",
    "poster": "anime-sakamoto-days.webp",
    "info": {
@@ -1329,7 +1329,7 @@
    "id": "anime-cyberpunk-edgerunners",
    "title": "Cyberpunk: Edgerunners",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2025-02-17",
    "to": "2025-02-19",
    "poster": "anime-cyberpunk-edgerunners.webp",
@@ -1421,7 +1421,7 @@
    "id": "anime-devil-may-cry",
    "title": "Devil May Cry",
    "kind": "anime",
-   "status": "watching",
+   "status": "ongoing",
    "from": "2025-04-05",
    "poster": "anime-devil-may-cry.webp",
    "info": {
@@ -1435,13 +1435,14 @@
      "Fantasy",
      "Horror"
     ]
-   }
+   },
+   "to": "2025-04-07"
   },
   {
    "id": "anime-my-hero-academia-vigilantes",
    "title": "My Hero Academia: Vigilantes",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2025-04-08",
    "poster": "anime-my-hero-academia-vigilantes.webp",
    "info": {
@@ -1510,7 +1511,7 @@
    "id": "anime-baki-dou",
    "title": "Baki-Dou",
    "kind": "anime",
-   "status": "watched",
+   "status": "ongoing",
    "from": "2026-02-27",
    "poster": "anime-baki-dou.webp",
    "info": {
@@ -2604,7 +2605,7 @@
    "id": "web-kota-factory",
    "title": "Kota Factory",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-kota-factory.webp",
    "info": {
@@ -2644,7 +2645,7 @@
    "id": "web-panchayat",
    "title": "Panchayat",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-panchayat.webp",
    "info": {
@@ -2780,7 +2781,7 @@
    "id": "web-the-family-man",
    "title": "The Family Man",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-the-family-man.webp",
    "info": {
@@ -2898,7 +2899,7 @@
    "id": "web-dhindora",
    "title": "Dhindora",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-dhindora.webp",
    "info": {
@@ -2914,7 +2915,7 @@
    "id": "web-taaza-khabar",
    "title": "Taaza Khabar",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-taaza-khabar.webp",
    "info": {
@@ -2972,7 +2973,7 @@
    "id": "web-maamla-legal-hai",
    "title": "Maamla Legal Hai",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-maamla-legal-hai.webp",
    "info": {
@@ -3097,7 +3098,7 @@
    "id": "web-pritam-pedro",
    "title": "Pritam & Pedro",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-pritam-pedro.webp",
    "info": {
@@ -3113,7 +3114,7 @@
    "id": "web-adarsh-bal-vidyalaya",
    "title": "Adarsh Bal Vidyalaya",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "indian",
    "poster": "web-adarsh-bal-vidyalaya.webp",
    "info": {
@@ -3435,7 +3436,7 @@
    "id": "web-invincible",
    "title": "Invincible",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "animated",
    "poster": "web-invincible.webp",
    "info": {
@@ -3493,7 +3494,7 @@
    "id": "web-all-of-us-are-dead",
    "title": "All of Us Are Dead",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "asian",
    "poster": "web-all-of-us-are-dead.webp",
    "info": {
@@ -3631,7 +3632,7 @@
    "id": "web-wednesday",
    "title": "Wednesday",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "hollywood",
    "poster": "web-wednesday.webp",
    "info": {
@@ -3651,7 +3652,7 @@
    "id": "web-beast-games",
    "title": "Beast Games",
    "kind": "web",
-   "status": "watched",
+   "status": "ongoing",
    "group": "hollywood",
    "note": "Season 1",
    "poster": "web-beast-games.webp",

@@ -2,7 +2,7 @@
 export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const KIND = { anime: 'Anime series', movie: 'Anime movie', web: 'Web series' };
 export const GROUPS = { indian: 'Indian', mcu: 'Marvel (MCU)', animated: 'Animated', asian: 'Asian originals', hollywood: 'Other Hollywood' };
-export const STATUS = { watched: 'Watched', watching: 'Watching now', next: 'To watch' };
+export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
 
 // Dates are "2023", "2023-05" or "2023-05-16" (as precise as Harsh's list is).

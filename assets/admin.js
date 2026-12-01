@@ -1,6 +1,6 @@
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=3';
+import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=4';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -227,7 +227,7 @@ function syncForm() {
   const kind = F.kind.value, status = F.status.value;
   $('[data-groupbox]').hidden = kind !== 'web';
   $('[data-datebox]').hidden = status === 'next';
-  $('[data-tobox]').hidden = status !== 'watched';
+  $('[data-tobox]').hidden = status !== 'watched' && status !== 'ongoing'; // ongoing: the day you caught up
   $('[data-source]').value = kind === 'web' ? 'tvmaze' : 'anilist';
 }
 $$('input[name=kind], input[name=status]', form).forEach(r => r.addEventListener('change', syncForm));
@@ -285,6 +285,7 @@ function dupesOf(title, cand, exceptId) {
 function listName(x) {
   if (x.status === 'next') return 'To watch';
   if (x.status === 'watching') return 'Watching now';
+  if (x.status === 'ongoing') return 'Ongoing';
   return { anime: 'Anime series', movie: 'Anime movies', web: 'Web series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
 }
 const describe = x => `"${x.title}" (${listName(x)})`;
@@ -457,7 +458,7 @@ function newId(kind, status, title) {
 form.addEventListener('submit', async e => {
   e.preventDefault();
   const title = F.title.value.trim(), kind = F.kind.value, status = F.status.value;
-  const from = status === 'next' ? '' : readDate(F.fromPrec, F.from), to = status === 'watched' ? readDate(F.toPrec, F.to) : '';
+  const from = status === 'next' ? '' : readDate(F.fromPrec, F.from), to = status === 'watched' || status === 'ongoing' ? readDate(F.toPrec, F.to) : '';
   F.title.setAttribute('aria-invalid', String(!title)); $('#f-title-err').hidden = !!title;
   const badOrder = from && to && to < from;
   F.to.setAttribute('aria-invalid', String(!!badOrder || to === null)); $('#f-to-err').hidden = !(badOrder || to === null);
@@ -527,7 +528,7 @@ form.addEventListener('submit', async e => {
       if (was && was.info) it.info = was.info;
     }
     say(fstatus, 'Saving to GitHub...');
-    const verb = was ? (was.status !== 'watched' && status === 'watched' ? 'Mark watched' : was.status === 'next' && status === 'watching' ? 'Start watching' : 'Edit') : 'Add';
+    const verb = was ? (was.status !== 'watched' && status === 'watched' ? 'Mark watched' : was.status !== 'ongoing' && status === 'ongoing' ? 'Mark ongoing' : was.status === 'next' && status === 'watching' ? 'Start watching' : 'Edit') : 'Add';
     const sha = await save(`${verb}: ${title}`, list => {
       const i = list.items.findIndex(x => x.id === it.id);
       if (!was) { if (i !== -1) throw new Error('A title with this id was just added from somewhere else. Reload the page.'); list.items.push(it); return []; }
@@ -547,11 +548,12 @@ const rows = $('[data-rows]'), lq = $('[data-lq]'), lf = $('[data-lf]');
 function rowHTML(it) {
   const src = made.get(it.id) || posterSrc(it, true);
   const pic = it.poster ? `<img class="thumb" src="${esc(src)}" width="40" height="60" alt="" loading="lazy" data-letter="${esc(letter(it.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(it.title))}</span>`;
-  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
+  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
     !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null].filter(Boolean).join(' · ');
   const acts = [`<button class="btn" type="button" data-act="edit">Edit</button>`];
   if (it.status === 'next') acts.push(`<button class="btn" type="button" data-act="start">Start watching</button>`);
-  if (it.status !== 'watched') acts.push(`<button class="btn" type="button" data-act="done">Mark watched</button>`);
+  if (it.status === 'ongoing') acts.push(`<button class="btn" type="button" data-act="done">Mark finished</button>`);
+  else if (it.status !== 'watched') acts.push(`<button class="btn" type="button" data-act="done">Mark watched</button>`);
   acts.push(`<button class="btn" type="button" data-act="del">Delete</button>`);
   return `<li class="adm-row" data-id="${esc(it.id)}">${pic}<span><span class="t">${esc(it.title)}</span><span class="sub">${esc(meta)}</span></span><span class="adm-acts" aria-label="Actions for ${esc(it.title)}">${acts.join('')}</span></li>`;
 }
@@ -561,6 +563,7 @@ function renderRows() {
   const shown = data.items.filter(it => {
     if (f === 'next' && it.status !== 'next') return false;
     if (f === 'watching' && it.status !== 'watching') return false;
+    if (f === 'ongoing' && it.status !== 'ongoing') return false;
     if (f === 'noposter' && it.poster) return false;
     if (['anime', 'movie', 'web'].includes(f) && (it.kind !== f || it.status === 'next')) return false;
     const h = fold(it.title + ' ' + (it.note || ''));

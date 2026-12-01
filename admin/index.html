@@ -11,8 +11,8 @@
 <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css?v=1">
-<link rel="stylesheet" href="/assets/admin.css?v=3">
-<script type="module" src="/assets/admin.js?v=4"></script>
+<link rel="stylesheet" href="/assets/admin.css?v=4">
+<script type="module" src="/assets/admin.js?v=5"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -58,8 +58,10 @@
     </fieldset>
     <fieldset class="seg"><legend>Status</legend>
       <label><input type="radio" name="status" value="watched" checked><span>Watched</span></label>
+      <label><input type="radio" name="status" value="ongoing"><span>Ongoing</span></label>
       <label><input type="radio" name="status" value="watching"><span>Watching now</span></label>
       <label><input type="radio" name="status" value="next"><span>To watch</span></label>
+      <p class="help seg-help">Ongoing: you have watched everything out so far and more is coming (a new season or film).</p>
     </fieldset>
     <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="indian">Indian</option><option value="mcu">Marvel (MCU)</option><option value="animated">Animated</option><option value="asian">Asian originals</option><option value="hollywood">Other Hollywood</option></select></div>
     <div class="field"><label for="f-title">Title</label>
@@ -88,7 +90,7 @@
   <section class="adm-list" aria-labelledby="l-h">
     <div class="adm-list-top"><h2 id="l-h">On the site <span class="c" data-total></span></h2>
       <div class="adm-filters"><input type="search" data-lq placeholder="Find a title" aria-label="Find a title on the site">
-        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
+        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
     <p class="form-status" role="status" aria-live="polite" data-list-status></p>
     <ul class="adm-rows" data-rows></ul>
     <p class="state" data-rows-state hidden></p>
