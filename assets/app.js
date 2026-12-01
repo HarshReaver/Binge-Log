@@ -1,10 +1,10 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME } from './shared.js?v=1';
+import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=2';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
 const GA_ID = 'G-LHD2E6JC1V'; // the harver.in GA4 stream, shared by every harver.in site (split reports by hostname)
-const W3F_KEY = ''; // Web3Forms access key of the "Binge Log" form. Empty: Send opens the visitor's email app instead.
+const W3F_KEY = 'ad2137f2-0b35-45ff-96b4-039b2f26f827'; // Web3Forms "Binge Log" form (public by design). Empty: Send opens the email app instead.
 const CONSENT_KEY = 'bl-cookies';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -99,12 +99,12 @@ function row(it) {
   let aside = '';
   if (it.status === 'watching') aside = `<span class="when"><span class="live">Watching now</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
   else if (w) aside = `<span class="when">${esc(w)}${sp ? `<small>${sp}</small>` : ''}</span>`;
-  return `<li><a class="row${d ? '' : ' nodate'}" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}${d ? stub(it) : ''}<span><span class="t">${it.mark ? '<span class="mark" title="Green in Harsh\'s original list"></span>' : ''}${hi(it.title)}</span><span class="sub">${sub(it)}</span></span>${aside}</a></li>`;
+  return `<li><a class="row${d ? '' : ' nodate'}" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}${d ? stub(it) : ''}<span><span class="t">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="sub">${sub(it)}</span></span>${aside}</a></li>`;
 }
 function card(it) {
   const info = it.info || {};
   const w = it.status === 'watching' ? 'Watching now' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
-  return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? '<span class="mark" title="Green in Harsh\'s original list"></span>' : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
+  return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
 }
 const listOf = arr => state.view === 'grid' ? `<ul class="grid">${arr.map(card).join('')}</ul>` : `<ul class="list">${arr.map(row).join('')}</ul>`;
 function section(key, title, arr, opts = {}) {
@@ -152,7 +152,7 @@ function render() {
     keys.forEach((k, n) => {
       const list = by.get(k).slice().sort((a, b) => s === 'new' ? cmp(b, a) : cmp(a, b));
       current.push(...list);
-      const key = list.some(x => x.mark) ? '<p class="key"><span class="mark"></span>Green: marked green in Harsh\'s original list.</p>' : '';
+      const key = list.some(x => x.mark) ? `<p class="key"><span class="mark"></span>${MARK_KEY}</p>` : '';
       html += section(k, k, list, { open: n === 0, unit, key });
     });
   } else if (t === 'web' && s === 'group') {
@@ -269,7 +269,7 @@ function fillDetail(it) {
   if (info.net) facts.push(['Network', info.net]);
   if (info.year) facts.push([it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
   if (info.genres && info.genres.length) facts.push(['Genres', info.genres.join(', ')]);
-  if (it.mark) facts.push(['Colour', 'Green in Harsh\'s original list']);
+  if (it.mark) facts.push(['From', 'Harsh\'s childhood (green in his list)']);
   const links = infoLinks(info);
   const kind = it.status === 'next' ? 'To watch: ' + KIND[it.kind].toLowerCase() : KIND[it.kind];
   const src = info.src && SOURCE_NAME[info.src]

@@ -71,3 +71,4 @@
   .adm-filters, .adm-filters input { width: 100%; }
   .adm-filters input { flex: 1; }
 }
+.adm-choice .btn { white-space: normal; text-align: left; padding: 8px 14px; }

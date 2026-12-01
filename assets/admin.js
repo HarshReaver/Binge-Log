@@ -1,6 +1,6 @@
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=1';
+import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=2';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -100,14 +100,25 @@ function encode(bmp, w, h, q) {
     c.toBlob(j => j ? res(j) : rej(new Error('This browser could not make the poster image.')), 'image/jpeg', 0.82); // Safari cannot write WebP
   }, 'image/webp', q));
 }
-async function makePoster(id, source) {
-  let blob = source;
-  if (typeof source === 'string') {
-    let r;
-    try { r = await fetch(source, { mode: 'cors' }); } catch (e) { throw new Error('The poster site refused the download. Pick another match or use an image from this device.'); }
-    if (!r.ok) throw new Error('The poster download failed (' + r.status + '). Pick another match or use an image from this device.');
-    blob = await r.blob();
+// Try the full-size poster, then the smaller one, then the same image through the public wsrv.nl image
+// relay. Some browsers or extensions block a direct download that works elsewhere (seen 1 Dec 2026 with
+// TVmaze in Harsh's browser, while the same download worked in another), so one failure is not the end.
+async function download(urls) {
+  const tries = [];
+  urls.filter(Boolean).forEach(u => tries.push(u));
+  urls.filter(Boolean).forEach(u => tries.push('https://wsrv.nl/?url=' + encodeURIComponent(u.replace(/^https?:\/\//, ''))));
+  let last = '';
+  for (const u of [...new Set(tries)]) {
+    try {
+      const r = await fetch(u, { mode: 'cors', cache: 'reload' });
+      if (r.ok) { const b = await r.blob(); if (b.size > 500 && /^image\//.test(b.type)) return b; last = 'not an image'; }
+      else last = 'HTTP ' + r.status;
+    } catch (e) { last = e.message || String(e); }
   }
+  throw new Error(`This browser could not download the poster (${last}). Press Save again, pick another match, or save the picture and use "Use my own image".`);
+}
+async function makePoster(id, source) {
+  const blob = source instanceof Blob ? source : await download(Array.isArray(source) ? source : [source]);
   let bmp;
   try { bmp = await createImageBitmap(blob); } catch (e) { throw new Error('That file is not an image this browser can read.'); }
   const big = await encode(bmp, 320, 480, 0.8), small = await encode(bmp, 96, 144, 0.72);
@@ -257,6 +268,22 @@ $('[data-find]').addEventListener('click', find);
 $('[data-source]').addEventListener('change', () => { if (!$('[data-posterbox]').hidden) find(); });
 F.title.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); find(); } });
 
+const choiceDlg = $('[data-choice]');
+function askChoice(oldTitle, newTitle) {
+  return new Promise(resolve => {
+    $('[data-ch-h]').textContent = `Change "${oldTitle}" or add "${newTitle}"?`;
+    $('[data-ch-text]').textContent = `You are editing "${oldTitle}" and the title now says "${newTitle}". Add "${newTitle}" as a separate title and keep "${oldTitle}", or replace "${oldTitle}" with it?`;
+    $('[data-ch-new]').textContent = `Add "${newTitle}"`;
+    $('[data-ch-replace]').textContent = `Replace "${oldTitle}"`;
+    const done = v => { choiceDlg.close(); resolve(v); };
+    $('[data-ch-new]').onclick = () => done('new');
+    $('[data-ch-replace]').onclick = () => done('replace');
+    $('[data-ch-cancel]').onclick = () => done('cancel');
+    choiceDlg.onclose = () => resolve('cancel'); // Escape or the backdrop: save nothing
+    choiceDlg.showModal();
+    $('[data-ch-new]').focus();
+  });
+}
 function newId(kind, status, title) {
   const base = (status === 'next' ? 'next-' : '') + kind + '-' + (slug(title) || 'title');
   let id = base, n = 2;
@@ -275,7 +302,14 @@ form.addEventListener('submit', async e => {
   if (from === null) { F.from.focus(); say(fstatus, 'Type a four-digit year for the start.', 'bad'); return; }
   if (badOrder || to === null) { F.to.focus(); say(fstatus, 'Fix the highlighted field.', 'bad'); return; }
 
-  const was = editing;
+  let was = editing;
+  // Typing a different title while editing usually means "add this", not "turn that title into this"
+  // (2 Dec 2026: an edit of Mahabharat became "your name" and was then deleted). Ask which one.
+  if (was && fold(title) !== fold(was.title)) {
+    const choice = await askChoice(was.title, title);
+    if (choice === 'cancel') { say(fstatus, 'Nothing was saved.'); return; }
+    if (choice === 'new') was = null;
+  }
   const it = { id: was ? was.id : newId(kind, status, title), title, kind, status };
   if (kind === 'web') it.group = F.group.value;
   if (from) it.from = from;
@@ -283,14 +317,15 @@ form.addEventListener('submit', async e => {
   const note = F.note.value.trim(); if (note) it.note = note;
   if (was && was.mark) it.mark = was.mark;
 
-  const pick = (form.querySelector('input[name=poster]:checked') || {}).value || (was && was.poster ? 'keep' : 'none');
+  let pick = (form.querySelector('input[name=poster]:checked') || {}).value || (was && was.poster ? 'keep' : 'none');
+  if (pick === 'keep' && !(was && was.poster)) pick = 'none'; // "keep" belonged to the title being edited
   saveBtn.disabled = true;
   let files = [];
   try {
     if (pick === 'keep') { it.poster = was.poster; if (was.info) it.info = was.info; }
     else if (pick.startsWith('c')) {
       say(fstatus, 'Making the poster...');
-      const c = cands[+pick.slice(1)], p = await makePoster(it.id, c.image);
+      const c = cands[+pick.slice(1)], p = await makePoster(it.id, [c.image, c.thumb]);
       it.poster = p.name; it.info = c.info; files = p.files;
     } else if (pick === 'file') {
       const f = $('[data-file]').files[0];

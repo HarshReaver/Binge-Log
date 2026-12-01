@@ -155,7 +155,13 @@ def main():
     print(f'{len(todo)} titles to match')
 
     found = {}
-    elsewhere = lambda it: any(k in ovr.get(it['id'], {}) for k in ('tvmaze', 'wikipedia'))  # an anime listed on TVmaze, say
+    # A title nobody's API lists: pin the poster's address and its IMDb id by hand, for example
+    #   "web-ekaki": {"imdb": "tt36812904", "image": "https://m.media-amazon.com/...jpg", "name": "Ekaki", "year": 2025}
+    for it in todo:
+        o = ovr.get(it['id'], {})
+        if o.get('image'):
+            found[it['id']] = ({'src': 'imdb', 'id': o['imdb'], 'name': o.get('name') or it['title'], 'year': o.get('year')} if o.get('imdb') else {'src': 'upload'}, o['image'])
+    elsewhere = lambda it: any(k in ovr.get(it['id'], {}) for k in ('tvmaze', 'wikipedia', 'image'))  # an anime listed on TVmaze, say
     anime = [it for it in todo if it['kind'] in ('anime', 'movie') and not ovr.get(it['id'], {}).get('none') and not elsewhere(it)]
     by_id = [it for it in anime if 'anilist' in ovr.get(it['id'], {})]
     searched = [it for it in anime if it not in by_id]
@@ -176,6 +182,8 @@ def main():
             json.dump(cache, fh, ensure_ascii=False)
     for it in [x for x in todo if (x['kind'] == 'web' or elsewhere(x)) and not ovr.get(x['id'], {}).get('none')]:
         o = ovr.get(it['id'], {})
+        if o.get('image'):
+            continue  # pinned above
         if o.get('wikipedia'):
             info, img = wikipedia(o['wikipedia'])
         else:

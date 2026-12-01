@@ -1,29 +1,92 @@
 {
- "anime-doraemon": {"anilist": 2471},
- "anime-shinchan": {"anilist": 966},
- "anime-lucky-man": {"anilist": 3672},
- "anime-gon-the-dinosaur": {"anilist": 7867},
- "anime-gon-the-stone-age-boy": {"anilist": 8764},
- "anime-chimpui": {"anilist": 5908},
- "anime-monster-boy": {"anilist": 3130},
- "anime-pokemon": {"anilist": 527},
- "anime-demon-slayer": {"anilist": 101922},
- "anime-baki-and-baki-hanma": {"anilist": 97888},
- "anime-hunter-x-hunter": {"anilist": 11061},
- "anime-noragami-and-noragami-aragoto": {"anilist": 20447},
- "anime-code-geass": {"anilist": 1575},
- "anime-devil-may-cry": {"tvmaze": 71529},
- "anime-hajime-no-ippo": {"anilist": 263},
- "movie-pokemon-the-origin-of-mewtwo": {"anilist": 528},
- "movie-pokemon-the-movie-2000": {"anilist": 1117},
- "movie-pokemon-spell-of-the-unown": {"anilist": 1118},
- "movie-pokemon-4ever": {"anilist": 1119},
- "movie-pokemon-jirachi-wish-maker": {"anilist": 1121},
- "movie-steins-gate-load-region-of-deja-vu": {"anilist": 11577},
- "movie-haikyuu-the-dumpster-battle": {"anilist": 153658},
- "web-ramayana": {"none": true},
- "web-mahabharat": {"none": true},
- "web-s-k-sir-ki-class": {"none": true},
- "web-awkward-conversations-with-parents": {"none": true},
- "web-ekaki": {"none": true}
+ "anime-doraemon": {
+  "anilist": 2471
+ },
+ "anime-shinchan": {
+  "anilist": 966
+ },
+ "anime-lucky-man": {
+  "anilist": 3672
+ },
+ "anime-gon-the-dinosaur": {
+  "anilist": 7867
+ },
+ "anime-gon-the-stone-age-boy": {
+  "anilist": 8764
+ },
+ "anime-chimpui": {
+  "anilist": 5908
+ },
+ "anime-monster-boy": {
+  "anilist": 3130
+ },
+ "anime-pokemon": {
+  "anilist": 527
+ },
+ "anime-demon-slayer": {
+  "anilist": 101922
+ },
+ "anime-baki-and-baki-hanma": {
+  "anilist": 97888
+ },
+ "anime-hunter-x-hunter": {
+  "anilist": 11061
+ },
+ "anime-noragami-and-noragami-aragoto": {
+  "anilist": 20447
+ },
+ "anime-code-geass": {
+  "anilist": 1575
+ },
+ "anime-devil-may-cry": {
+  "tvmaze": 71529
+ },
+ "anime-hajime-no-ippo": {
+  "anilist": 263
+ },
+ "movie-pokemon-the-origin-of-mewtwo": {
+  "anilist": 528
+ },
+ "movie-pokemon-the-movie-2000": {
+  "anilist": 1117
+ },
+ "movie-pokemon-spell-of-the-unown": {
+  "anilist": 1118
+ },
+ "movie-pokemon-4ever": {
+  "anilist": 1119
+ },
+ "movie-pokemon-jirachi-wish-maker": {
+  "anilist": 1121
+ },
+ "movie-steins-gate-load-region-of-deja-vu": {
+  "anilist": 11577
+ },
+ "movie-haikyuu-the-dumpster-battle": {
+  "anilist": 153658
+ },
+ "web-ramayana": {
+  "tvmaze": 70400
+ },
+ "web-mahabharat": {
+  "tvmaze": 16607
+ },
+ "web-s-k-sir-ki-class": {
+  "imdb": "tt26750072",
+  "image": "https://m.media-amazon.com/images/M/MV5BOTEzMDJjMWQtMmY3Zi00MzU0LTlhNmQtODk5MzJkNWVjYTM0XkEyXkFqcGc@._V1_QL85_UY720_.jpg",
+  "name": "SK Sir Ki Class",
+  "year": 2023
+ },
+ "web-awkward-conversations-with-parents": {
+  "imdb": "tt8860930",
+  "image": "https://m.media-amazon.com/images/M/MV5BZDA5ZTI0OTAtNDQ2MC00ZGM5LTk3MTQtNjAyMTM5YTgwNzBlXkEyXkFqcGc@._V1_QL85_UY720_.jpg",
+  "name": "Awkward Conversations with Parents",
+  "year": 2018
+ },
+ "web-ekaki": {
+  "imdb": "tt36812904",
+  "image": "https://m.media-amazon.com/images/M/MV5BMGEyNDA2N2MtYmNhNi00MjEwLTllMGEtODA3ODU5NThjMDZhXkEyXkFqcGc@._V1_QL85_UY720_.jpg",
+  "name": "Ekaki",
+  "year": 2025
+ }
 }

@@ -64,7 +64,11 @@ export function infoLinks(info) {
     return l;
   }
   if (info.src === 'tvmaze') return [['TVmaze', 'https://www.tvmaze.com/shows/' + info.id]];
+  if (info.src === 'imdb') return [['IMDb', 'https://www.imdb.com/title/' + info.id + '/']];
   if (info.src === 'wikipedia' && info.page) return [['Wikipedia', info.page]];
   return [];
 }
-export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', upload: 'an uploaded image' };
+export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb' };
+// Harsh's green in the original doc (1 Dec 2026): shows from his childhood, watched an episode here and there.
+export const MARK_TIP = 'A childhood show';
+export const MARK_KEY = 'Green: childhood shows, mostly watched an episode here and there rather than start to finish.';

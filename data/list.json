@@ -300,7 +300,8 @@
      "Mecha",
      "Sci-Fi"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-pokemon",
@@ -2880,7 +2881,14 @@
    "title": "S.K. Sir Ki Class",
    "kind": "web",
    "status": "watched",
-   "group": "indian"
+   "group": "indian",
+   "poster": "web-s-k-sir-ki-class.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt26750072",
+    "name": "SK Sir Ki Class",
+    "year": 2023
+   }
   },
   {
    "id": "web-aspirants",
@@ -2923,7 +2931,14 @@
    "title": "Awkward Conversations with Parents",
    "kind": "web",
    "status": "watched",
-   "group": "indian"
+   "group": "indian",
+   "poster": "web-awkward-conversations-with-parents.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt8860930",
+    "name": "Awkward Conversations with Parents",
+    "year": 2018
+   }
   },
   {
    "id": "web-awkward-conversations-with-girlfriend",
@@ -3061,7 +3076,34 @@
    "title": "Ramayana",
    "kind": "web",
    "status": "watched",
-   "group": "indian"
+   "group": "indian",
+   "poster": "web-ramayana.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 70400,
+    "name": "Ramayan",
+    "year": 1987,
+    "net": "DD National",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-mahabharat",
+   "title": "Mahabharat",
+   "kind": "web",
+   "status": "watched",
+   "group": "indian",
+   "poster": "web-mahabharat.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 16607,
+    "name": "Mahabharat",
+    "year": 1988,
+    "net": "DD National",
+    "genres": [
+     "Drama"
+    ]
+   }
   },
   {
    "id": "web-the-ba-ds-of-bollywood",
@@ -3088,7 +3130,14 @@
    "title": "Ekaki",
    "kind": "web",
    "status": "watched",
-   "group": "indian"
+   "group": "indian",
+   "poster": "web-ekaki.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt36812904",
+    "name": "Ekaki",
+    "year": 2025
+   }
   },
   {
    "id": "web-hello-bacchon",

@@ -11,8 +11,8 @@
 <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css?v=1">
-<link rel="stylesheet" href="/assets/admin.css?v=1">
-<script type="module" src="/assets/admin.js?v=1"></script>
+<link rel="stylesheet" href="/assets/admin.css?v=2">
+<script type="module" src="/assets/admin.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -94,6 +94,11 @@
 </main>
 </div>
 
+<dialog class="adm-confirm" data-choice aria-labelledby="ch-h">
+  <h2 id="ch-h" data-ch-h>Change this title or add a new one?</h2>
+  <p data-ch-text></p>
+  <div class="fb-actions adm-choice"><button class="btn btn-main" type="button" data-ch-new>Add as a new title</button><button class="btn" type="button" data-ch-replace>Replace it</button><button class="btn" type="button" data-ch-cancel>Cancel</button></div>
+</dialog>
 <dialog class="adm-confirm" data-confirm aria-labelledby="cf-h">
   <h2 id="cf-h" data-cf-h>Delete this title?</h2>
   <p data-cf-text></p>
