@@ -46,7 +46,7 @@ const TABS = {
   ongoing: { has: it => it.status === 'ongoing', unit: 'series', sorts: [['recent', 'Last watched first'], ['az', 'A to Z']] },
   next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
 };
-const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view') === 'grid' ? 'grid' : 'list', open: {} };
+const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view2') === 'list' ? 'list' : 'grid', open: {} };
 let items = [], byId = new Map(), current = [];
 const panel = $('#panel');
 const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
@@ -257,7 +257,7 @@ document.addEventListener('keydown', e => {
   e.preventDefault(); q.focus(); q.select();
 });
 function paintView() { $$('[data-view]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view === state.view)); }
-$$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; store('bl-view', state.view); paintView(); if (items.length) render(); }));
+$$('[data-view]').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; store('bl-view2', state.view); paintView(); if (items.length) render(); }));
 paintView();
 
 /* ---------- detail dialog ---------- */

@@ -25,7 +25,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Identity motif: the date stub (day over month) at the start of every dated row. It is what makes the list a diary.
 - Layout: one centred column (max 920 px), because a list reads best at one line length; tabs follow the doc's own sections.
 - Rows: poster thumbnail, date stub, title with his note and genres, dates and how long it took on the right. On phones the dates move under the title.
-- List or Posters: a switch, because posters are how people scan media apps; the choice is remembered on that device.
+- List or Posters: a switch, because posters are how people scan media apps; Posters is the default (his pick, 3 Dec 2026), and the choice is remembered on that device.
 - Years open and close (his rule for long lists): the newest year starts open, Open all and Close all sit above.
 - Ongoing (Harsh, 2 Dec 2026): a status of its own for series he has caught up on while more seasons or films are coming. They keep their place in the year lists with an amber "Ongoing" label (the same treatment as "Watching now"), and the Ongoing tab collects them, last watched first, so he never has to track release news himself.
 - Detail dialog: the large poster, his dates and how many days they cover, his note, format, episodes, year and genres from AniList or TVmaze, links out, Previous and Next to walk the list, and Copy link to share a title.
