@@ -4603,6 +4603,30 @@
      "Fantasy"
     ]
    }
+  },
+  {
+   "id": "next-anime-mushi-shi",
+   "title": "Mushi-Shi",
+   "kind": "anime",
+   "status": "next",
+   "info": {
+    "src": "anilist",
+    "id": 457,
+    "mal": 457,
+    "name": "MUSHI-SHI",
+    "format": "TV",
+    "eps": 26,
+    "year": 2005,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Mystery",
+     "Psychological",
+     "Slice of Life",
+     "Supernatural"
+    ]
+   },
+   "poster": "next-anime-mushi-shi.webp"
   }
  ]
 }
