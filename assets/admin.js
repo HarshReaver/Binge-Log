@@ -1,3 +1,5 @@
+// Clickjacking guard: the admin page holds a GitHub token, so it refuses to run inside another site's frame.
+if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
 import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=4';

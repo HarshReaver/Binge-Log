@@ -508,10 +508,11 @@ ff.addEventListener('submit', e => {
     .then(() => { sendBtn.disabled = false; sendBtn.textContent = 'Send'; });
 });
 
+document.querySelectorAll('[data-mail]').forEach(a => { a.href = 'mailto:' + ['harshkrish2323', 'gmail.com'].join('@') + '?subject=' + encodeURIComponent('Binge Log'); });
 /* ---------- visitor counts and the cookie bar ---------- */
 if (LIVE) { // GoatCounter: no cookies, live site only
   const gc = document.createElement('script');
-  gc.async = true; gc.src = 'https://gc.zgo.at/count.js'; gc.setAttribute('data-goatcounter', GOATCOUNTER);
+  gc.async = true; gc.src = 'https://gc.zgo.at/count.v4.js'; gc.integrity = 'sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+'; gc.crossOrigin = 'anonymous'; gc.setAttribute('data-goatcounter', GOATCOUNTER);
   document.head.appendChild(gc);
 }
 const banner = $('[data-cookie-banner]');

@@ -13,7 +13,8 @@ document.querySelectorAll('[data-theme-toggle]').forEach(b => b.addEventListener
 paint();
 if (location.hostname === 'binge.harver.in') {
   const gc = document.createElement('script');
-  gc.async = true; gc.src = 'https://gc.zgo.at/count.js';
+  gc.async = true; gc.src = 'https://gc.zgo.at/count.v4.js'; gc.integrity = 'sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+'; gc.crossOrigin = 'anonymous';
   gc.setAttribute('data-goatcounter', 'https://bingelog.goatcounter.com/count');
   document.head.appendChild(gc);
 }
+document.querySelectorAll('[data-mail]').forEach(a => { a.href = 'mailto:' + ['harshkrish2323', 'gmail.com'].join('@') + '?subject=' + encodeURIComponent('Binge Log'); });

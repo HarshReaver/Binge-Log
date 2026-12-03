@@ -253,3 +253,8 @@ dialog::backdrop { background: var(--dim); }
   @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 }
 @media print { .tools, .tabs, .bar, .foot-fb, .cookie, .skip { display: none !important; } body { background: #fff; color: #000; } }
+
+/* social links row (the Marvel Timelines pattern) */
+.foot-social { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 14px; }
+.foot-social a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line2, var(--line)); border-radius: 50%; color: var(--muted); text-decoration: none; }
+.foot-social a:hover { color: var(--accent, var(--text)); border-color: currentColor; }

@@ -35,6 +35,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Surfaces: flat, 1 px lines between rows, no shadows (Harsh reads offset shadows as vibe-coded); the only depth is the dim behind an open dialog.
 - Radius: 8 px on posters, inputs and dialogs, 6 px on rows and buttons. No pills.
 - Icons: only the theme switch and the List / Posters switch, drawn as inline SVG next to text labels. No icon library.
+- Social links (Harsh, 2 Dec 2026: every site of his carries them, as Marvel Timelines does): a row of round 44 px icon links in the footer for the GitHub source, LinkedIn, Instagram and email. The email address is assembled in app.js and page.js.
 - Missing poster: a tile with the title's first letter in the row's place, so rows never jump.
 - States: loading line, error with Try again, empty search, empty To watch, image errors fall back to the letter tile.
 - Copy: plain, no persona. No em dashes, no hype words. Every count is computed from the list.

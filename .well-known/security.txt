@@ -1,0 +1,5 @@
+# Found a security problem on binge.harver.in? Report it here. It reaches Harsh directly.
+Contact: https://harver.in/#contact
+Expires: 2027-12-31T18:30:00.000Z
+Preferred-Languages: en
+Canonical: https://binge.harver.in/.well-known/security.txt
