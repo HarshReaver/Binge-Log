@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -4583,8 +4583,10 @@
    "id": "anime-no-game-no-life",
    "title": "No Game No Life",
    "kind": "anime",
-   "status": "watching",
+   "status": "watched",
    "from": "2026-11-26",
+   "to": "2026-12-03",
+   "note": "12 episodes",
    "poster": "anime-no-game-no-life.webp",
    "info": {
     "src": "anilist",
@@ -4600,8 +4602,7 @@
      "Ecchi",
      "Fantasy"
     ]
-   },
-   "note": "12 episodes"
+   }
   }
  ]
 }
