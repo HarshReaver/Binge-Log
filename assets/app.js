@@ -230,10 +230,16 @@ function setTab(t, focus) {
   });
   panel.setAttribute('aria-labelledby', 'tab-' + t);
 }
+// The tabs stay stuck to the top, so a tab picked far down the page opens at the start of its own list.
+function toListStart() {
+  const tabs = $('[data-tabs]'), first = $('[data-bar]:not([hidden])') || panel;
+  const y = first.getBoundingClientRect().top + window.scrollY - tabs.offsetHeight;
+  if (window.scrollY > y) window.scrollTo(0, y);
+}
 tabBtns.forEach((b, i) => {
   b.addEventListener('click', () => {
     if (state.q) { state.q = ''; $('#q').value = ''; }
-    setTab(b.dataset.tab); render();
+    setTab(b.dataset.tab); render(); toListStart();
     history.replaceState(null, '', '#' + b.dataset.tab);
   });
   b.addEventListener('keydown', e => {

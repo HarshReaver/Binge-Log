@@ -258,3 +258,7 @@ dialog::backdrop { background: var(--dim); }
 .foot-social { display: flex; flex-wrap: wrap; gap: 10px; margin: 4px 0 14px; }
 .foot-social a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line2, var(--line)); border-radius: 50%; color: var(--muted); text-decoration: none; }
 .foot-social a:hover { color: var(--accent, var(--text)); border-color: currentColor; }
+
+/* The section tabs stay on screen while the list scrolls, like the top bar on Marvel Timelines (his request, 3 Dec 2026). */
+html { scroll-padding-top: 60px; }
+.tabs { position: sticky; top: 0; z-index: 30; background: var(--bg); }
