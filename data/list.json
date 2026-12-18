@@ -5468,7 +5468,7 @@
     "name": "Annabelle",
     "year": 2014,
     "tmdb": 250546,
-    "released": "2014-01-01",
+    "released": "2014-10-09",
     "genres": [
      "Horror"
     ]
@@ -5657,7 +5657,7 @@
     "name": "Shrek",
     "year": 2001,
     "tmdb": 808,
-    "released": "2001-01-01",
+    "released": "2001-04-22",
     "genres": [
      "Animation",
      "Adventure",
@@ -5804,7 +5804,7 @@
     "name": "How to Train Your Dragon 2",
     "year": 2014,
     "tmdb": 82702,
-    "released": "2014-01-01",
+    "released": "2014-05-16",
     "genres": [
      "Animation",
      "Action",
@@ -5869,10 +5869,10 @@
     "tmdb": 420818,
     "released": "2019-07-17",
     "genres": [
+     "Animation",
      "Adventure",
      "Comedy",
-     "Family",
-     "Drama"
+     "Family"
     ]
    },
    "poster": "film-the-lion-king-2019.webp"
@@ -5890,10 +5890,10 @@
     "tmdb": 762509,
     "released": "2024-12-18",
     "genres": [
+     "Animation",
      "Adventure",
      "Family",
-     "Drama",
-     "Music"
+     "Drama"
     ]
    },
    "poster": "film-mufasa-the-lion-king.webp"
@@ -6280,7 +6280,7 @@
     "name": "Minions",
     "year": 2015,
     "tmdb": 211672,
-    "released": "2015-01-01",
+    "released": "2015-07-02",
     "genres": [
      "Animation",
      "Comedy",
@@ -6588,7 +6588,7 @@
     "name": "Monsters, Inc.",
     "year": 2001,
     "tmdb": 585,
-    "released": "2001-01-01",
+    "released": "2001-10-23",
     "genres": [
      "Animation",
      "Fantasy",
@@ -6712,7 +6712,7 @@
     "name": "Terminator 2: Judgment Day",
     "year": 1991,
     "tmdb": 280,
-    "released": "1991-01-01",
+    "released": "1991-07-03",
     "genres": [
      "Action",
      "Adventure",
@@ -6817,7 +6817,7 @@
     "name": "Evil Dead",
     "year": 2013,
     "tmdb": 109428,
-    "released": "2013-01-01",
+    "released": "2013-04-05",
     "genres": [
      "Horror"
     ]
@@ -6871,7 +6871,7 @@
     "name": "Final Destination",
     "year": 2000,
     "tmdb": 9532,
-    "released": "2000-01-01",
+    "released": "2000-03-17",
     "genres": [
      "Horror",
      "Thriller"
@@ -6908,7 +6908,7 @@
     "name": "Final Destination 3",
     "year": 2006,
     "tmdb": 9286,
-    "released": "2006-01-01",
+    "released": "2006-02-10",
     "genres": [
      "Horror"
     ]
@@ -6944,7 +6944,7 @@
     "name": "Final Destination 5",
     "year": 2011,
     "tmdb": 55779,
-    "released": "2011-01-01",
+    "released": "2011-08-12",
     "genres": [
      "Horror"
     ]
@@ -7113,35 +7113,4274 @@
     ]
    },
    "poster": "film-zootopia-2.webp"
+  },
+  {
+   "id": "film-iron-man",
+   "title": "Iron Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0371746",
+    "name": "Iron Man",
+    "year": 2008,
+    "released": "2008-04-30",
+    "tmdb": 1726,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-iron-man.webp"
+  },
+  {
+   "id": "film-the-incredible-hulk",
+   "title": "The Incredible Hulk",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0800080",
+    "name": "The Incredible Hulk",
+    "year": 2008,
+    "released": "2008-06-13",
+    "tmdb": 1724,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-incredible-hulk.webp"
+  },
+  {
+   "id": "film-iron-man-2",
+   "title": "Iron Man 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1228705",
+    "name": "Iron Man 2",
+    "year": 2010,
+    "released": "2010-04-29",
+    "tmdb": 10138,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-iron-man-2.webp"
+  },
+  {
+   "id": "film-thor",
+   "title": "Thor",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0800369",
+    "name": "Thor",
+    "year": 2011,
+    "released": "2011-04-27",
+    "tmdb": 10195,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-thor.webp"
+  },
+  {
+   "id": "film-captain-america-the-first-avenger",
+   "title": "Captain America: The First Avenger",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0458339",
+    "name": "Captain America: The First Avenger",
+    "year": 2011,
+    "released": "2011-07-22",
+    "tmdb": 1771,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-captain-america-the-first-avenger.webp"
+  },
+  {
+   "id": "film-the-avengers",
+   "title": "The Avengers",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0848228",
+    "name": "The Avengers",
+    "year": 2012,
+    "released": "2012-04-25",
+    "tmdb": 24428,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-avengers.webp"
+  },
+  {
+   "id": "film-iron-man-3",
+   "title": "Iron Man 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1300854",
+    "name": "Iron Man 3",
+    "year": 2013,
+    "released": "2013-04-24",
+    "tmdb": 68721,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-iron-man-3.webp"
+  },
+  {
+   "id": "film-thor-the-dark-world",
+   "title": "Thor: The Dark World",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1981115",
+    "name": "Thor: The Dark World",
+    "year": 2013,
+    "released": "2013-10-31",
+    "tmdb": 76338,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-thor-the-dark-world.webp"
+  },
+  {
+   "id": "film-captain-america-the-winter-soldier",
+   "title": "Captain America: The Winter Soldier",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1843866",
+    "name": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "released": "2014-03-26",
+    "tmdb": 100402,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-captain-america-the-winter-soldier.webp"
+  },
+  {
+   "id": "film-guardians-of-the-galaxy",
+   "title": "Guardians of the Galaxy",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2015381",
+    "name": "Guardians of the Galaxy",
+    "year": 2014,
+    "released": "2014-07-31",
+    "tmdb": 118340,
+    "genres": [
+     "Superhero",
+     "Sci-Fi",
+     "Comedy",
+     "Crime"
+    ]
+   },
+   "poster": "film-guardians-of-the-galaxy.webp"
+  },
+  {
+   "id": "film-avengers-age-of-ultron",
+   "title": "Avengers: Age of Ultron",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2395427",
+    "name": "Avengers: Age of Ultron",
+    "year": 2015,
+    "released": "2015-04-22",
+    "tmdb": 99861,
+    "genres": [
+     "Superhero",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-avengers-age-of-ultron.webp"
+  },
+  {
+   "id": "film-ant-man",
+   "title": "Ant-Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0478970",
+    "name": "Ant-Man",
+    "year": 2015,
+    "released": "2015-07-17",
+    "tmdb": 102899,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-ant-man.webp"
+  },
+  {
+   "id": "film-captain-america-civil-war",
+   "title": "Captain America: Civil War",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3498820",
+    "name": "Captain America: Civil War",
+    "year": 2016,
+    "released": "2016-04-27",
+    "tmdb": 271110,
+    "genres": [
+     "Superhero"
+    ]
+   },
+   "poster": "film-captain-america-civil-war.webp"
+  },
+  {
+   "id": "film-doctor-strange",
+   "title": "Doctor Strange",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1211837",
+    "name": "Doctor Strange",
+    "year": 2016,
+    "released": "2016-10-20",
+    "tmdb": 284052,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-doctor-strange.webp"
+  },
+  {
+   "id": "film-guardians-of-the-galaxy-vol-2",
+   "title": "Guardians of the Galaxy Vol. 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3896198",
+    "name": "Guardians of the Galaxy: Vol. 2",
+    "year": 2017,
+    "released": "2017-05-05",
+    "tmdb": 283995,
+    "genres": [
+     "Adventure",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-guardians-of-the-galaxy-vol-2.webp"
+  },
+  {
+   "id": "film-spider-man-homecoming",
+   "title": "Spider-Man: Homecoming",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2250912",
+    "name": "Spider-Man: Homecoming",
+    "year": 2017,
+    "released": "2017-07-07",
+    "tmdb": 315635,
+    "genres": [
+     "Superhero",
+     "Action"
+    ]
+   },
+   "poster": "film-spider-man-homecoming.webp"
+  },
+  {
+   "id": "film-thor-ragnarok",
+   "title": "Thor: Ragnarok",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3501632",
+    "name": "Thor: Ragnarok",
+    "year": 2017,
+    "released": "2017-10-25",
+    "tmdb": 284053,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-thor-ragnarok.webp"
+  },
+  {
+   "id": "film-black-panther",
+   "title": "Black Panther",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1825683",
+    "name": "Black Panther",
+    "year": 2018,
+    "released": "2018-02-14",
+    "tmdb": 284054,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-black-panther.webp"
+  },
+  {
+   "id": "film-avengers-infinity-war",
+   "title": "Avengers: Infinity War",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4154756",
+    "name": "Avengers: Infinity War",
+    "year": 2018,
+    "released": "2018-04-25",
+    "tmdb": 299536,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-avengers-infinity-war.webp"
+  },
+  {
+   "id": "film-ant-man-and-the-wasp",
+   "title": "Ant-Man and the Wasp",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5095030",
+    "name": "Ant-Man and the Wasp",
+    "year": 2018,
+    "released": "2018-07-04",
+    "tmdb": 363088,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-ant-man-and-the-wasp.webp"
+  },
+  {
+   "id": "film-captain-marvel",
+   "title": "Captain Marvel",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4154664",
+    "name": "Captain Marvel",
+    "year": 2019,
+    "released": "2019-03-06",
+    "tmdb": 299537,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-captain-marvel.webp"
+  },
+  {
+   "id": "film-avengers-endgame",
+   "title": "Avengers: Endgame",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4154796",
+    "name": "Avengers: Endgame",
+    "year": 2019,
+    "released": "2019-04-22",
+    "tmdb": 299534,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "film-avengers-endgame.webp"
+  },
+  {
+   "id": "film-spider-man-far-from-home",
+   "title": "Spider-Man: Far From Home",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6320628",
+    "name": "Spider-Man: Far from Home",
+    "year": 2019,
+    "released": "2019-06-28",
+    "tmdb": 429617,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-spider-man-far-from-home.webp"
+  },
+  {
+   "id": "film-black-widow",
+   "title": "Black Widow",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3480822",
+    "name": "Black Widow",
+    "year": 2021,
+    "released": "2021-07-07",
+    "tmdb": 497698,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-black-widow.webp"
+  },
+  {
+   "id": "film-shang-chi-and-the-legend-of-the-ten-rings",
+   "title": "Shang-Chi and the Legend of the Ten Rings",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9376612",
+    "name": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "released": "2021-09-01",
+    "tmdb": 566525,
+    "genres": [
+     "Superhero",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-shang-chi-and-the-legend-of-the-ten-rings.webp"
+  },
+  {
+   "id": "film-eternals",
+   "title": "Eternals",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9032400",
+    "name": "Eternals",
+    "year": 2021,
+    "released": "2021-11-03",
+    "tmdb": 524434,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-eternals.webp"
+  },
+  {
+   "id": "film-spider-man-no-way-home",
+   "title": "Spider-Man: No Way Home",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10872600",
+    "name": "Spider-Man: No Way Home",
+    "year": 2021,
+    "released": "2021-12-15",
+    "tmdb": 634649,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-spider-man-no-way-home.webp"
+  },
+  {
+   "id": "film-doctor-strange-in-the-multiverse-of-madness",
+   "title": "Doctor Strange in the Multiverse of Madness",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9419884",
+    "name": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "released": "2022-05-04",
+    "tmdb": 453395,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Horror"
+    ]
+   },
+   "poster": "film-doctor-strange-in-the-multiverse-of-madness.webp"
+  },
+  {
+   "id": "film-thor-love-and-thunder",
+   "title": "Thor: Love and Thunder",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10648342",
+    "name": "Thor: Love and Thunder",
+    "year": 2022,
+    "released": "2022-07-08",
+    "tmdb": 616037,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-thor-love-and-thunder.webp"
+  },
+  {
+   "id": "film-black-panther-wakanda-forever",
+   "title": "Black Panther: Wakanda Forever",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9114286",
+    "name": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "released": "2022-11-09",
+    "tmdb": 505642,
+    "genres": [
+     "Superhero",
+     "Action"
+    ]
+   },
+   "poster": "film-black-panther-wakanda-forever.webp"
+  },
+  {
+   "id": "film-ant-man-and-the-wasp-quantumania",
+   "title": "Ant-Man and the Wasp: Quantumania",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10954600",
+    "name": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "released": "2023-02-15",
+    "tmdb": 640146,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ant-man-and-the-wasp-quantumania.webp"
+  },
+  {
+   "id": "film-guardians-of-the-galaxy-vol-3",
+   "title": "Guardians of the Galaxy Vol. 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6791350",
+    "name": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "released": "2023-04-22",
+    "tmdb": 447365,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-guardians-of-the-galaxy-vol-3.webp"
+  },
+  {
+   "id": "film-the-marvels",
+   "title": "The Marvels",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10676048",
+    "name": "The Marvels",
+    "year": 2023,
+    "released": "2023-11-08",
+    "tmdb": 609681,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-marvels.webp"
+  },
+  {
+   "id": "film-deadpool-wolverine",
+   "title": "Deadpool & Wolverine",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6263850",
+    "name": "Deadpool & Wolverine",
+    "year": 2024,
+    "released": "2024-07-24",
+    "tmdb": 533535,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-deadpool-wolverine.webp"
+  },
+  {
+   "id": "web-your-friendly-neighborhood-spider-man",
+   "title": "Your Friendly Neighborhood Spider-Man",
+   "kind": "web",
+   "status": "ongoing",
+   "group": "animated",
+   "poster": "web-your-friendly-neighborhood-spider-man.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 58952,
+    "name": "Your Friendly Neighborhood Spider-Man",
+    "year": 2025,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-daredevil-born-again",
+   "title": "Daredevil: Born Again",
+   "kind": "web",
+   "status": "ongoing",
+   "group": "mcu",
+   "poster": "web-daredevil-born-again.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 63234,
+    "name": "Daredevil: Born Again",
+    "year": 2025,
+    "net": "Disney+",
+    "genres": [
+     "Drama",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "film-captain-america-brave-new-world",
+   "title": "Captain America: Brave New World",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt14513804",
+    "name": "Captain America: Brave New World",
+    "year": 2025,
+    "released": "2025-02-12",
+    "tmdb": 822119,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-captain-america-brave-new-world.webp"
+  },
+  {
+   "id": "film-thunderbolts",
+   "title": "Thunderbolts*",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt20969586",
+    "name": "Thunderbolts*",
+    "year": 2025,
+    "released": "2025-05-01",
+    "tmdb": 986056,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-thunderbolts.webp"
+  },
+  {
+   "id": "film-the-fantastic-four-first-steps",
+   "title": "The Fantastic Four: First Steps",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10676052",
+    "name": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "released": "2025-07-24",
+    "tmdb": 617126,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-fantastic-four-first-steps.webp"
+  },
+  {
+   "id": "web-eyes-of-wakanda",
+   "title": "Eyes of Wakanda",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-eyes-of-wakanda.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 73415,
+    "name": "Eyes of Wakanda",
+    "year": 2025,
+    "net": "Disney+",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-the-punisher-one-last-kill",
+   "title": "The Punisher: One Last Kill",
+   "kind": "web",
+   "status": "watched",
+   "group": "mcu",
+   "poster": "web-the-punisher-one-last-kill.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt36042156",
+    "name": "The Punisher: One Last Kill",
+    "year": 2026
+   }
+  },
+  {
+   "id": "film-spider-man-brand-new-day",
+   "title": "Spider-Man: Brand New Day",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22084616",
+    "name": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "released": "2026-07-29",
+    "tmdb": 969681,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-spider-man-brand-new-day.webp"
+  },
+  {
+   "id": "film-avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21357150",
+    "name": "Avengers: Doomsday",
+    "year": 2026,
+    "released": "2026-12-14",
+    "tmdb": 1003596,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-avengers-doomsday.webp"
+  },
+  {
+   "id": "film-x-men",
+   "title": "X-Men",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120903",
+    "name": "X-Men",
+    "year": 2000,
+    "released": "2000-07-13",
+    "tmdb": 36657,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-x-men.webp"
+  },
+  {
+   "id": "film-x2",
+   "title": "X2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0290334",
+    "name": "X2: X-Men United",
+    "year": 2003,
+    "released": "2003-05-01",
+    "tmdb": 36658,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-x2.webp"
+  },
+  {
+   "id": "film-x-men-the-last-stand",
+   "title": "X-Men: The Last Stand",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0376994",
+    "name": "X-Men: The Last Stand",
+    "year": 2006,
+    "released": "2006-05-24",
+    "tmdb": 36668,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-x-men-the-last-stand.webp"
+  },
+  {
+   "id": "film-x-men-origins-wolverine",
+   "title": "X-Men Origins: Wolverine",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0458525",
+    "name": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "released": "2009-04-29",
+    "tmdb": 2080,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-x-men-origins-wolverine.webp"
+  },
+  {
+   "id": "film-the-wolverine",
+   "title": "The Wolverine",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1430132",
+    "name": "The Wolverine",
+    "year": 2013,
+    "released": "2013-07-25",
+    "tmdb": 76170,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-the-wolverine.webp"
+  },
+  {
+   "id": "film-x-men-first-class",
+   "title": "X-Men: First Class",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1270798",
+    "name": "X-Men: First Class",
+    "year": 2011,
+    "released": "2011-05-25",
+    "tmdb": 49538,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-x-men-first-class.webp"
+  },
+  {
+   "id": "film-x-men-days-of-future-past",
+   "title": "X-Men: Days of Future Past",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1877832",
+    "name": "X-Men: Days of Future Past",
+    "year": 2014,
+    "released": "2014-05-21",
+    "tmdb": 127585,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-x-men-days-of-future-past.webp"
+  },
+  {
+   "id": "film-deadpool",
+   "title": "Deadpool",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1431045",
+    "name": "Deadpool",
+    "year": 2016,
+    "released": "2016-02-10",
+    "tmdb": 293660,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-deadpool.webp"
+  },
+  {
+   "id": "film-x-men-apocalypse",
+   "title": "X-Men: Apocalypse",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3385516",
+    "name": "X-Men: Apocalypse",
+    "year": 2016,
+    "released": "2016-05-18",
+    "tmdb": 246655,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-x-men-apocalypse.webp"
+  },
+  {
+   "id": "film-logan",
+   "title": "Logan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3315342",
+    "name": "Logan",
+    "year": 2017,
+    "released": "2017-02-17",
+    "tmdb": 263115,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-logan.webp"
+  },
+  {
+   "id": "film-deadpool-2",
+   "title": "Deadpool 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5463162",
+    "name": "Deadpool 2",
+    "year": 2018,
+    "released": "2018-05-15",
+    "tmdb": 383498,
+    "genres": [
+     "Superhero",
+     "Comedy"
+    ]
+   },
+   "poster": "film-deadpool-2.webp"
+  },
+  {
+   "id": "film-dark-phoenix",
+   "title": "Dark Phoenix",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6565702",
+    "name": "X-Men: Dark Phoenix",
+    "year": 2019,
+    "released": "2019-06-05",
+    "tmdb": 320288,
+    "genres": [
+     "Superhero",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-dark-phoenix.webp"
+  },
+  {
+   "id": "film-the-new-mutants",
+   "title": "The New Mutants",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4682266",
+    "name": "The New Mutants",
+    "year": 2020,
+    "released": "2020-08-27",
+    "tmdb": 340102,
+    "genres": [
+     "Action",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-new-mutants.webp"
+  },
+  {
+   "id": "film-spider-man",
+   "title": "Spider-Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0145487",
+    "name": "Spider-Man",
+    "year": 2002,
+    "released": "2002-05-03",
+    "tmdb": 557,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-spider-man.webp"
+  },
+  {
+   "id": "film-spider-man-2",
+   "title": "Spider-Man 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0316654",
+    "name": "Spider-Man 2",
+    "year": 2004,
+    "released": "2004-06-30",
+    "tmdb": 558,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-spider-man-2.webp"
+  },
+  {
+   "id": "film-spider-man-3",
+   "title": "Spider-Man 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0413300",
+    "name": "Spider-Man 3",
+    "year": 2007,
+    "released": "2007-05-01",
+    "tmdb": 559,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-spider-man-3.webp"
+  },
+  {
+   "id": "film-the-amazing-spider-man",
+   "title": "The Amazing Spider-Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0948470",
+    "name": "The Amazing Spider-Man",
+    "year": 2012,
+    "released": "2012-06-28",
+    "tmdb": 1930,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-amazing-spider-man.webp"
+  },
+  {
+   "id": "film-the-amazing-spider-man-2",
+   "title": "The Amazing Spider-Man 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1872181",
+    "name": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "released": "2014-04-17",
+    "tmdb": 102382,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-amazing-spider-man-2.webp"
+  },
+  {
+   "id": "film-venom",
+   "title": "Venom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1270797",
+    "name": "Venom",
+    "year": 2018,
+    "released": "2018-10-04",
+    "tmdb": 335983,
+    "genres": [
+     "Superhero",
+     "Thriller"
+    ]
+   },
+   "poster": "film-venom.webp"
+  },
+  {
+   "id": "film-venom-let-there-be-carnage",
+   "title": "Venom: Let There Be Carnage",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7097896",
+    "name": "Venom: Let There Be Carnage",
+    "year": 2021,
+    "released": "2021-09-30",
+    "tmdb": 580489,
+    "genres": [
+     "Superhero",
+     "Action"
+    ]
+   },
+   "poster": "film-venom-let-there-be-carnage.webp"
+  },
+  {
+   "id": "film-spider-man-into-the-spider-verse",
+   "title": "Spider-Man: Into the Spider-Verse",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4633694",
+    "name": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "released": "2018-12-13",
+    "tmdb": 324857,
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "film-spider-man-into-the-spider-verse.webp"
+  },
+  {
+   "id": "film-spider-man-across-the-spider-verse",
+   "title": "Spider-Man: Across the Spider-Verse",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9362722",
+    "name": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "released": "2023-06-01",
+    "tmdb": 569094,
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-spider-man-across-the-spider-verse.webp"
+  },
+  {
+   "id": "next-film-spider-man-beyond-the-spider-verse",
+   "title": "Spider-Man: Beyond the Spider-Verse",
+   "kind": "film",
+   "status": "next",
+   "info": {
+    "src": "imdb",
+    "id": "tt16360004",
+    "name": "Spider-Man: Beyond the Spider-Verse",
+    "year": 2027,
+    "released": "2027-06-18",
+    "tmdb": 911916,
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "next-film-spider-man-beyond-the-spider-verse.webp"
+  },
+  {
+   "id": "film-daredevil",
+   "title": "Daredevil",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0287978",
+    "name": "Daredevil",
+    "year": 2003,
+    "released": "2003-02-09",
+    "tmdb": 9480,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-daredevil.webp"
+  },
+  {
+   "id": "film-hulk",
+   "title": "Hulk",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0286716",
+    "name": "Hulk",
+    "year": 2003,
+    "released": "2003-06-20",
+    "tmdb": 1927,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-hulk.webp"
+  },
+  {
+   "id": "film-fantastic-four",
+   "title": "Fantastic Four",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120667",
+    "name": "Fantastic Four",
+    "year": 2005,
+    "released": "2005-07-08",
+    "tmdb": 9738,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-fantastic-four.webp"
+  },
+  {
+   "id": "film-fantastic-four-rise-of-the-silver-surfer",
+   "title": "Fantastic Four: Rise of the Silver Surfer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0486576",
+    "name": "Fantastic Four: Rise of the Silver Surfer",
+    "year": 2007,
+    "released": "2007-06-15",
+    "tmdb": 1979,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-fantastic-four-rise-of-the-silver-surfer.webp"
+  },
+  {
+   "id": "film-ghost-rider",
+   "title": "Ghost Rider",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0259324",
+    "name": "Ghost Rider",
+    "year": 2007,
+    "released": "2007-01-15",
+    "tmdb": 1250,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Horror",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ghost-rider.webp"
+  },
+  {
+   "id": "film-ghost-rider-spirit-of-vengeance",
+   "title": "Ghost Rider: Spirit of Vengeance",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1071875",
+    "name": "Ghost Rider: Spirit of Vengeance",
+    "year": 2011,
+    "released": "2012-02-17",
+    "tmdb": 71676,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Horror",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ghost-rider-spirit-of-vengeance.webp"
+  },
+  {
+   "id": "film-pocahontas",
+   "title": "Pocahontas",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0114148",
+    "name": "Pocahontas",
+    "year": 1995,
+    "released": "1995-06-23",
+    "tmdb": 10530,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pocahontas.webp"
+  },
+  {
+   "id": "film-pocahontas-ii-journey-to-a-new-world",
+   "title": "Pocahontas II: Journey to a New World",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0143808",
+    "name": "Pocahontas 2: Journey to a New World",
+    "year": 1998,
+    "released": "1998-08-04",
+    "tmdb": 13761,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Drama"
+    ]
+   },
+   "poster": "film-pocahontas-ii-journey-to-a-new-world.webp"
+  },
+  {
+   "id": "film-mulan",
+   "title": "Mulan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120762",
+    "name": "Mulan",
+    "year": 1998,
+    "released": "1998-06-19",
+    "tmdb": 10674,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-mulan.webp"
+  },
+  {
+   "id": "film-mulan-ii",
+   "title": "Mulan II",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0279967",
+    "name": "Mulan II",
+    "year": 2004,
+    "released": "2004-11-10",
+    "tmdb": 12242,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-mulan-ii.webp"
+  },
+  {
+   "id": "film-moana",
+   "title": "Moana",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3521164",
+    "name": "Moana",
+    "year": 2016,
+    "released": "2016-11-23",
+    "tmdb": 277834,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-moana.webp"
+  },
+  {
+   "id": "film-ne-zha",
+   "title": "Ne Zha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10627720",
+    "name": "Ne Zha",
+    "year": 2019,
+    "released": "2019-07-11",
+    "tmdb": 615453,
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ne-zha.webp"
+  },
+  {
+   "id": "film-ne-zha-2",
+   "title": "Ne Zha 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt34956443",
+    "name": "Ne Zha 2",
+    "year": 2025,
+    "released": "2025-01-29",
+    "tmdb": 980477,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ne-zha-2.webp"
+  },
+  {
+   "id": "film-mahavatar-narsimha",
+   "title": "Mahavatar Narsimha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt34365591",
+    "name": "Mahavatar Narsimha",
+    "year": 2024,
+    "released": "2025-07-25",
+    "tmdb": 1383072,
+    "genres": [
+     "Animation"
+    ]
+   },
+   "poster": "film-mahavatar-narsimha.webp"
+  },
+  {
+   "id": "film-journey-to-the-west-conquering-the-demons",
+   "title": "Journey to the West: Conquering the Demons",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2017561",
+    "name": "Journey to the West: Conquering the Demons",
+    "year": 2013,
+    "released": "2013-02-02",
+    "tmdb": 170657,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-journey-to-the-west-conquering-the-demons.webp"
+  },
+  {
+   "id": "film-journey-to-the-west-the-demons-strike-back",
+   "title": "Journey to the West: The Demons Strike Back",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5273624",
+    "name": "Journey to the West: The Demons Strike Back",
+    "year": 2017,
+    "released": "2017-01-28",
+    "tmdb": 435800,
+    "genres": [
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-journey-to-the-west-the-demons-strike-back.webp"
+  },
+  {
+   "id": "film-jumanji",
+   "title": "Jumanji",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0113497",
+    "name": "Jumanji",
+    "year": 1995,
+    "released": "1995-12-15",
+    "tmdb": 8844,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jumanji.webp"
+  },
+  {
+   "id": "film-zathura-a-space-adventure",
+   "title": "Zathura: A Space Adventure",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0406375",
+    "name": "Zathura: A Space Adventure",
+    "year": 2005,
+    "released": "2005-11-11",
+    "tmdb": 6795,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-zathura-a-space-adventure.webp"
+  },
+  {
+   "id": "film-jumanji-welcome-to-the-jungle",
+   "title": "Jumanji: Welcome to the Jungle",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2283362",
+    "name": "Jumanji: Welcome to the Jungle",
+    "year": 2017,
+    "released": "2017-12-20",
+    "tmdb": 353486,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jumanji-welcome-to-the-jungle.webp"
+  },
+  {
+   "id": "film-jumanji-the-next-level",
+   "title": "Jumanji: The Next Level",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7975244",
+    "name": "Jumanji: The Next Level",
+    "year": 2019,
+    "released": "2019-12-04",
+    "tmdb": 512200,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jumanji-the-next-level.webp"
+  },
+  {
+   "id": "film-mission-impossible",
+   "title": "Mission: Impossible",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0117060",
+    "name": "Mission: Impossible",
+    "year": 1996,
+    "released": "1996-05-22",
+    "tmdb": 954,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy",
+     "Crime"
+    ]
+   },
+   "poster": "film-mission-impossible.webp"
+  },
+  {
+   "id": "film-mission-impossible-2",
+   "title": "Mission: Impossible 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120755",
+    "name": "Mission: Impossible II",
+    "year": 2000,
+    "released": "2000-05-24",
+    "tmdb": 955,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-2.webp"
+  },
+  {
+   "id": "film-mission-impossible-iii",
+   "title": "Mission: Impossible III",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0317919",
+    "name": "Mission: Impossible III",
+    "year": 2006,
+    "released": "2006-04-24",
+    "tmdb": 956,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-iii.webp"
+  },
+  {
+   "id": "film-mission-impossible-ghost-protocol",
+   "title": "Mission: Impossible – Ghost Protocol",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1229238",
+    "name": "Mission: Impossible - Ghost Protocol",
+    "year": 2011,
+    "released": "2011-12-14",
+    "tmdb": 56292,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-ghost-protocol.webp"
+  },
+  {
+   "id": "film-mission-impossible-rogue-nation",
+   "title": "Mission: Impossible – Rogue Nation",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2381249",
+    "name": "Mission: Impossible - Rogue Nation",
+    "year": 2015,
+    "released": "2015-07-23",
+    "tmdb": 177677,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-mission-impossible-rogue-nation.webp"
+  },
+  {
+   "id": "film-mission-impossible-fallout",
+   "title": "Mission: Impossible – Fallout",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4912910",
+    "name": "Mission: Impossible - Fallout",
+    "year": 2018,
+    "released": "2018-07-12",
+    "tmdb": 353081,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-fallout.webp"
+  },
+  {
+   "id": "film-mission-impossible-dead-reckoning-part-one",
+   "title": "Mission: Impossible – Dead Reckoning Part One",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9603212",
+    "name": "Mission: Impossible - Dead Reckoning Part One",
+    "year": 2023,
+    "released": "2023-07-12",
+    "tmdb": 575264,
+    "genres": [
+     "Action",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-dead-reckoning-part-one.webp"
+  },
+  {
+   "id": "film-mission-impossible-the-final-reckoning",
+   "title": "Mission: Impossible – The Final Reckoning",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9603208",
+    "name": "Mission: Impossible - The Final Reckoning",
+    "year": 2025,
+    "released": "2025-05-06",
+    "tmdb": 575265,
+    "genres": [
+     "Action",
+     "Spy"
+    ]
+   },
+   "poster": "film-mission-impossible-the-final-reckoning.webp"
+  },
+  {
+   "id": "film-pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+   "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0325980",
+    "name": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "year": 2003,
+    "released": "2003-07-09",
+    "tmdb": 22,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pirates-of-the-caribbean-the-curse-of-the-black-pearl.webp"
+  },
+  {
+   "id": "film-pirates-of-the-caribbean-dead-man-s-chest",
+   "title": "Pirates of the Caribbean: Dead Man's Chest",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0383574",
+    "name": "Pirates of the Caribbean: Dead Man's Chest",
+    "year": 2006,
+    "released": "2006-07-07",
+    "tmdb": 58,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pirates-of-the-caribbean-dead-man-s-chest.webp"
+  },
+  {
+   "id": "film-pirates-of-the-caribbean-at-world-s-end",
+   "title": "Pirates of the Caribbean: At World's End",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0449088",
+    "name": "Pirates of the Caribbean: At World's End",
+    "year": 2007,
+    "released": "2007-05-23",
+    "tmdb": 285,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pirates-of-the-caribbean-at-world-s-end.webp"
+  },
+  {
+   "id": "film-pirates-of-the-caribbean-on-stranger-tides",
+   "title": "Pirates of the Caribbean: On Stranger Tides",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1298650",
+    "name": "Pirates of the Caribbean: On Stranger Tides",
+    "year": 2011,
+    "released": "2011-05-18",
+    "tmdb": 1865,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pirates-of-the-caribbean-on-stranger-tides.webp"
+  },
+  {
+   "id": "film-pirates-of-the-caribbean-dead-men-tell-no-tales",
+   "title": "Pirates of the Caribbean: Dead Men Tell No Tales",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1790809",
+    "name": "Pirates of the Caribbean: Dead Men Tell No Tales",
+    "year": 2017,
+    "released": "2017-05-24",
+    "tmdb": 166426,
+    "genres": [
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pirates-of-the-caribbean-dead-men-tell-no-tales.webp"
+  },
+  {
+   "id": "film-pacific-rim",
+   "title": "Pacific Rim",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1663662",
+    "name": "Pacific Rim",
+    "year": 2013,
+    "released": "2013-07-01",
+    "tmdb": 68726,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "film-pacific-rim.webp"
+  },
+  {
+   "id": "film-pacific-rim-uprising",
+   "title": "Pacific Rim: Uprising",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2557478",
+    "name": "Pacific Rim: Uprising",
+    "year": 2018,
+    "released": "2018-03-21",
+    "tmdb": 268896,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Monster"
+    ]
+   },
+   "poster": "film-pacific-rim-uprising.webp"
+  },
+  {
+   "id": "film-journey-to-the-center-of-the-earth",
+   "title": "Journey to the Center of the Earth",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0373051",
+    "name": "Journey to the Center of the Earth",
+    "year": 2008,
+    "released": "2008-07-10",
+    "tmdb": 88751,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-journey-to-the-center-of-the-earth.webp"
+  },
+  {
+   "id": "film-journey-2-the-mysterious-island",
+   "title": "Journey 2: The Mysterious Island",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1397514",
+    "name": "Journey 2: The Mysterious Island",
+    "year": 2012,
+    "released": "2012-01-19",
+    "tmdb": 72545,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-journey-2-the-mysterious-island.webp"
+  },
+  {
+   "id": "film-kingsman-the-secret-service",
+   "title": "Kingsman: The Secret Service",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2802144",
+    "name": "Kingsman: The Secret Service",
+    "year": 2014,
+    "released": "2014-10-16",
+    "tmdb": 207703,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Spy",
+     "Crime"
+    ]
+   },
+   "poster": "film-kingsman-the-secret-service.webp"
+  },
+  {
+   "id": "film-kingsman-the-golden-circle",
+   "title": "Kingsman: The Golden Circle",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4649466",
+    "name": "Kingsman: The Golden Circle",
+    "year": 2017,
+    "released": "2017-09-21",
+    "tmdb": 343668,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Spy",
+     "Crime"
+    ]
+   },
+   "poster": "film-kingsman-the-golden-circle.webp"
+  },
+  {
+   "id": "film-the-king-s-man",
+   "title": "The King's Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6856242",
+    "name": "The King's Man",
+    "year": 2021,
+    "released": "2021-12-22",
+    "tmdb": 476669,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Spy"
+    ]
+   },
+   "poster": "film-the-king-s-man.webp"
+  },
+  {
+   "id": "film-ek-tha-tiger",
+   "title": "Ek Tha Tiger",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2016894",
+    "name": "Ek Tha Tiger",
+    "year": 2012,
+    "tmdb": 85985,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-ek-tha-tiger.webp"
+  },
+  {
+   "id": "film-tiger-zinda-hai",
+   "title": "Tiger Zinda Hai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5956100",
+    "name": "Tiger Zinda Hai",
+    "year": 2017,
+    "released": "2017-12-21",
+    "tmdb": 441909,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-tiger-zinda-hai.webp"
+  },
+  {
+   "id": "film-war",
+   "title": "War",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7430722",
+    "name": "War",
+    "year": 2019,
+    "released": "2019-10-02",
+    "tmdb": 585268,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-war.webp"
+  },
+  {
+   "id": "film-pathaan",
+   "title": "Pathaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12844910",
+    "name": "Pathaan",
+    "year": 2023,
+    "released": "2023-01-25",
+    "tmdb": 864692,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-pathaan.webp"
+  },
+  {
+   "id": "film-war-2",
+   "title": "War 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27425164",
+    "name": "War 2",
+    "year": 2025,
+    "released": "2025-08-14",
+    "tmdb": 1109086,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-war-2.webp"
+  },
+  {
+   "id": "film-stree",
+   "title": "Stree",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8108202",
+    "name": "Stree",
+    "year": 2018,
+    "tmdb": 533991,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-stree.webp"
+  },
+  {
+   "id": "film-munjya",
+   "title": "Munjya",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27995594",
+    "name": "Munjya",
+    "year": 2024,
+    "released": "2024-06-07",
+    "tmdb": 1187058
+   },
+   "poster": "film-munjya.webp"
+  },
+  {
+   "id": "film-stree-2",
+   "title": "Stree 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27510174",
+    "name": "Stree 2",
+    "year": 2024,
+    "released": "2024-08-15",
+    "tmdb": 1112426,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-stree-2.webp"
+  },
+  {
+   "id": "film-roohi",
+   "title": "Roohi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10098288",
+    "name": "Roohi",
+    "year": 2021,
+    "tmdb": 694103,
+    "genres": [
+     "Horror",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-roohi.webp"
+  },
+  {
+   "id": "film-kaithi",
+   "title": "Kaithi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9900782",
+    "name": "Kaithi",
+    "year": 2019,
+    "released": "2019-10-25",
+    "tmdb": 587030,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-kaithi.webp"
+  },
+  {
+   "id": "film-vikram",
+   "title": "Vikram",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9179430",
+    "name": "Vikram",
+    "year": 2022,
+    "tmdb": 743563,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-vikram.webp"
+  },
+  {
+   "id": "film-leo",
+   "title": "Leo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15654328",
+    "name": "Leo",
+    "year": 2023,
+    "released": "2023-10-18",
+    "tmdb": 949229,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-leo.webp"
+  },
+  {
+   "id": "film-singham",
+   "title": "Singham",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1948150",
+    "name": "Singham",
+    "year": 2011,
+    "tmdb": 70590,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-singham.webp"
+  },
+  {
+   "id": "film-singham-returns",
+   "title": "Singham Returns",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2309764",
+    "name": "Singham Returns",
+    "year": 2014,
+    "released": "2014-08-15",
+    "tmdb": 285803,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-singham-returns.webp"
+  },
+  {
+   "id": "film-simmba",
+   "title": "Simmba",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7212726",
+    "name": "Simmba",
+    "year": 2018,
+    "tmdb": 496524,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-simmba.webp"
+  },
+  {
+   "id": "film-sooryavanshi",
+   "title": "Sooryavanshi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9531772",
+    "name": "Sooryavanshi",
+    "year": 2021,
+    "released": "2021-11-04",
+    "tmdb": 592508,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-sooryavanshi.webp"
+  },
+  {
+   "id": "film-golmaal-fun-unlimited",
+   "title": "Golmaal: Fun Unlimited",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0495034",
+    "name": "Golmaal: Fun Unlimited",
+    "year": 2006,
+    "tmdb": 19670,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-golmaal-fun-unlimited.webp"
+  },
+  {
+   "id": "film-golmaal-returns",
+   "title": "Golmaal Returns",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1092005",
+    "name": "Golmaal Returns",
+    "year": 2008,
+    "tmdb": 14546,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-golmaal-returns.webp"
+  },
+  {
+   "id": "film-golmaal-3",
+   "title": "Golmaal 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1562859",
+    "name": "Golmaal 3",
+    "year": 2010,
+    "tmdb": 44978,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-golmaal-3.webp"
+  },
+  {
+   "id": "film-golmaal-again",
+   "title": "Golmaal Again",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1806913",
+    "name": "Golmaal Again",
+    "year": 2017,
+    "released": "2017-10-20",
+    "tmdb": 472123,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-golmaal-again.webp"
+  },
+  {
+   "id": "film-hera-pheri",
+   "title": "Hera Pheri",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0242519",
+    "name": "Hera Pheri",
+    "year": 2000,
+    "tmdb": 21614,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-hera-pheri.webp"
+  },
+  {
+   "id": "film-phir-hera-pheri",
+   "title": "Phir Hera Pheri",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0419058",
+    "name": "Phir Hera Pheri",
+    "year": 2006,
+    "tmdb": 20359,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-phir-hera-pheri.webp"
+  },
+  {
+   "id": "film-dhurandhar",
+   "title": "Dhurandhar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33014583",
+    "name": "Dhurandhar",
+    "year": 2025,
+    "released": "2025-12-05",
+    "tmdb": 1291608,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-dhurandhar.webp"
+  },
+  {
+   "id": "film-dhurandhar-the-revenge",
+   "title": "Dhurandhar: The Revenge",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt39139925",
+    "name": "Dhurandhar: The Revenge",
+    "year": 2026,
+    "released": "2026-03-19",
+    "tmdb": 1582770,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-dhurandhar-the-revenge.webp"
+  },
+  {
+   "id": "film-pushpa-the-rise",
+   "title": "Pushpa: The Rise",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9389998",
+    "name": "Pushpa: The Rise - Part 1",
+    "year": 2021,
+    "released": "2021-12-17",
+    "tmdb": 690957,
+    "genres": [
+     "Thriller"
+    ]
+   },
+   "poster": "film-pushpa-the-rise.webp"
+  },
+  {
+   "id": "film-pushpa-2-the-rule",
+   "title": "Pushpa 2: The Rule",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt16539454",
+    "name": "Pushpa: The Rule - Part 2",
+    "year": 2024,
+    "released": "2024-12-05",
+    "tmdb": 857598,
+    "genres": [
+     "Thriller"
+    ]
+   },
+   "poster": "film-pushpa-2-the-rule.webp"
+  },
+  {
+   "id": "film-k-g-f-chapter-1",
+   "title": "K.G.F: Chapter 1",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7838252",
+    "name": "K.G.F: Chapter 1",
+    "year": 2018,
+    "tmdb": 564147,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-k-g-f-chapter-1.webp"
+  },
+  {
+   "id": "film-k-g-f-chapter-2",
+   "title": "K.G.F: Chapter 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10698680",
+    "name": "K.G.F: Chapter 2",
+    "year": 2022,
+    "released": "2022-04-14",
+    "tmdb": 587412,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-k-g-f-chapter-2.webp"
+  },
+  {
+   "id": "film-drishyam",
+   "title": "Drishyam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4430212",
+    "name": "Drishyam",
+    "year": 2015,
+    "released": "2015-07-31",
+    "tmdb": 352173,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-drishyam.webp"
+  },
+  {
+   "id": "film-drishyam-2",
+   "title": "Drishyam 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15501640",
+    "name": "Drishyam 2",
+    "year": 2022,
+    "released": "2022-11-18",
+    "tmdb": 1029827
+   },
+   "poster": "film-drishyam-2.webp"
+  },
+  {
+   "id": "film-dhamaal",
+   "title": "Dhamaal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0845448",
+    "name": "Dhamaal",
+    "year": 2007,
+    "tmdb": 20413,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-dhamaal.webp"
+  },
+  {
+   "id": "film-double-dhamaal",
+   "title": "Double Dhamaal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1728239",
+    "name": "Double Dhamaal",
+    "year": 2011,
+    "tmdb": 68029,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-double-dhamaal.webp"
+  },
+  {
+   "id": "film-total-dhamaal",
+   "title": "Total Dhamaal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7639372",
+    "name": "Total Dhamaal",
+    "year": 2019,
+    "released": "2018-12-07",
+    "tmdb": 576121,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-total-dhamaal.webp"
+  },
+  {
+   "id": "film-dhoom",
+   "title": "Dhoom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0422091",
+    "name": "Dhoom",
+    "year": 2004,
+    "released": "2004-08-27",
+    "tmdb": 17478,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Family",
+     "Thriller"
+    ]
+   },
+   "poster": "film-dhoom.webp"
+  },
+  {
+   "id": "film-dhoom-2",
+   "title": "Dhoom 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0441048",
+    "name": "Dhoom 2",
+    "year": 2006,
+    "released": "2006-11-24",
+    "tmdb": 14194,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Family",
+     "Crime"
+    ]
+   },
+   "poster": "film-dhoom-2.webp"
+  },
+  {
+   "id": "film-dhoom-3",
+   "title": "Dhoom 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1833673",
+    "name": "Dhoom 3",
+    "year": 2013,
+    "released": "2013-12-20",
+    "tmdb": 44977,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-dhoom-3.webp"
+  },
+  {
+   "id": "film-koi-mil-gaya",
+   "title": "Koi... Mil Gaya",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0254481",
+    "name": "Koi... Mil Gaya",
+    "year": 2003,
+    "released": "2003-08-08",
+    "tmdb": 25516,
+    "genres": [
+     "Sci-Fi",
+     "Comedy",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-koi-mil-gaya.webp"
+  },
+  {
+   "id": "film-krrish",
+   "title": "Krrish",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0432637",
+    "name": "Krrish",
+    "year": 2006,
+    "released": "2006-06-23",
+    "tmdb": 32740,
+    "genres": [
+     "Superhero",
+     "Sci-Fi",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-krrish.webp"
+  },
+  {
+   "id": "film-krrish-3",
+   "title": "Krrish 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1029231",
+    "name": "Krrish 3",
+    "year": 2013,
+    "tmdb": 204435,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-krrish-3.webp"
+  },
+  {
+   "id": "film-kantara",
+   "title": "Kantara",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15327088",
+    "name": "Kantara",
+    "year": 2022,
+    "tmdb": 858485
+   },
+   "poster": "film-kantara.webp"
+  },
+  {
+   "id": "film-kantara-chapter-1",
+   "title": "Kantara: Chapter 1",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26439764",
+    "name": "Kantara: A Legend - Chapter 1",
+    "year": 2025,
+    "tmdb": 1083637
+   },
+   "poster": "film-kantara-chapter-1.webp"
+  },
+  {
+   "id": "film-don",
+   "title": "Don",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0461936",
+    "name": "Don",
+    "year": 2006,
+    "tmdb": 17501,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-don.webp"
+  },
+  {
+   "id": "film-don-2",
+   "title": "Don 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1285241",
+    "name": "Don 2",
+    "year": 2011,
+    "released": "2012-02-16",
+    "tmdb": 41109,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
+   },
+   "poster": "film-don-2.webp"
+  },
+  {
+   "id": "film-race",
+   "title": "Race",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1017456",
+    "name": "Race",
+    "year": 2008,
+    "tmdb": 19658,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-race.webp"
+  },
+  {
+   "id": "film-race-2",
+   "title": "Race 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1375789",
+    "name": "Race 2",
+    "year": 2013,
+    "tmdb": 44749,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-race-2.webp"
+  },
+  {
+   "id": "film-race-3",
+   "title": "Race 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7431594",
+    "name": "Race 3",
+    "year": 2018,
+    "released": "2018-06-15",
+    "tmdb": 496320,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-race-3.webp"
+  },
+  {
+   "id": "film-baaghi",
+   "title": "Baaghi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4864932",
+    "name": "Baaghi",
+    "year": 2016,
+    "tmdb": 391629,
+    "genres": [
+     "Action",
+     "Romance"
+    ]
+   },
+   "poster": "film-baaghi.webp"
+  },
+  {
+   "id": "film-baaghi-2",
+   "title": "Baaghi 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6843812",
+    "name": "Baaghi 2",
+    "year": 2018,
+    "released": "2018-03-30",
+    "tmdb": 496316,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-baaghi-2.webp"
+  },
+  {
+   "id": "film-baaghi-3",
+   "title": "Baaghi 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8366590",
+    "name": "Baaghi 3",
+    "year": 2020,
+    "released": "2020-03-06",
+    "tmdb": 594669,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-baaghi-3.webp"
+  },
+  {
+   "id": "film-munna-bhai-m-b-b-s",
+   "title": "Munna Bhai M.B.B.S.",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0374887",
+    "name": "Munna Bhai M.B.B.S.",
+    "year": 2003,
+    "tmdb": 19625,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-munna-bhai-m-b-b-s.webp"
+  },
+  {
+   "id": "film-lage-raho-munna-bhai",
+   "title": "Lage Raho Munna Bhai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0456144",
+    "name": "Lage Raho Munna Bhai",
+    "year": 2006,
+    "released": "2006-09-01",
+    "tmdb": 21461,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-lage-raho-munna-bhai.webp"
+  },
+  {
+   "id": "film-housefull",
+   "title": "Housefull",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1573072",
+    "name": "Housefull",
+    "year": 2010,
+    "tmdb": 58051,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-housefull.webp"
+  },
+  {
+   "id": "film-housefull-2",
+   "title": "Housefull 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1980986",
+    "name": "Housefull 2",
+    "year": 2012,
+    "tmdb": 85052,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-housefull-2.webp"
+  },
+  {
+   "id": "film-housefull-3",
+   "title": "Housefull 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4559046",
+    "name": "Housefull 3",
+    "year": 2016,
+    "tmdb": 391779,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-housefull-3.webp"
+  },
+  {
+   "id": "film-housefull-4",
+   "title": "Housefull 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7721946",
+    "name": "Housefull 4",
+    "year": 2019,
+    "released": "2019-10-26",
+    "tmdb": 611748,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-housefull-4.webp"
+  },
+  {
+   "id": "film-bhool-bhulaiyaa",
+   "title": "Bhool Bhulaiyaa",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0995031",
+    "name": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "released": "2007-10-12",
+    "tmdb": 19025,
+    "genres": [
+     "Horror",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-bhool-bhulaiyaa.webp"
+  },
+  {
+   "id": "film-bhool-bhulaiyaa-2",
+   "title": "Bhool Bhulaiyaa 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6455162",
+    "name": "Bhool Bhulaiyaa 2",
+    "year": 2022,
+    "released": "2022-05-20",
+    "tmdb": 695962,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-bhool-bhulaiyaa-2.webp"
+  },
+  {
+   "id": "film-bhool-bhulaiyaa-3",
+   "title": "Bhool Bhulaiyaa 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26932223",
+    "name": "Bhool Bhulaiyaa 3",
+    "year": 2024,
+    "released": "2024-11-01",
+    "tmdb": 980599,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-bhool-bhulaiyaa-3.webp"
+  },
+  {
+   "id": "film-jailer",
+   "title": "Jailer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11663228",
+    "name": "Jailer",
+    "year": 2023,
+    "released": "2023-08-10",
+    "tmdb": 937020,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jailer.webp"
+  },
+  {
+   "id": "film-jailer-2",
+   "title": "Jailer 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33318732",
+    "name": "Jailer 2",
+    "year": 2026,
+    "released": "2026-10-15",
+    "tmdb": 1234139,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jailer-2.webp"
+  },
+  {
+   "id": "film-robot",
+   "title": "Robot",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1305797",
+    "name": "Enthiran",
+    "year": 2010,
+    "released": "2010-09-30",
+    "tmdb": 148284,
+    "genres": [
+     "Superhero",
+     "Comedy"
+    ]
+   },
+   "poster": "film-robot.webp"
+  },
+  {
+   "id": "film-2-0",
+   "title": "2.0",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5080556",
+    "name": "2.0",
+    "year": 2018,
+    "tmdb": 373449,
+    "genres": [
+     "Superhero",
+     "Thriller"
+    ]
+   },
+   "poster": "film-2-0.webp"
+  },
+  {
+   "id": "film-dabangg",
+   "title": "Dabangg",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1620719",
+    "name": "Dabangg",
+    "year": 2010,
+    "tmdb": 44425,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-dabangg.webp"
+  },
+  {
+   "id": "film-dabangg-2",
+   "title": "Dabangg 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2112131",
+    "name": "Dabangg 2",
+    "year": 2012,
+    "tmdb": 147405,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-dabangg-2.webp"
+  },
+  {
+   "id": "film-dabangg-3",
+   "title": "Dabangg 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7059844",
+    "name": "Dabangg 3",
+    "year": 2019,
+    "released": "2019-12-20",
+    "tmdb": 496339,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-dabangg-3.webp"
+  },
+  {
+   "id": "film-jolly-llb",
+   "title": "Jolly LLB",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2621000",
+    "name": "Jolly LLB",
+    "year": 2013,
+    "released": "2013-03-14",
+    "tmdb": 177358,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-jolly-llb.webp"
+  },
+  {
+   "id": "film-jolly-llb-2",
+   "title": "Jolly LLB 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5982852",
+    "name": "Jolly LLB 2",
+    "year": 2017,
+    "released": "2017-02-10",
+    "tmdb": 412090,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-jolly-llb-2.webp"
+  },
+  {
+   "id": "film-gangs-of-wasseypur-part-1",
+   "title": "Gangs of Wasseypur – Part 1",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1954470",
+    "name": "Gangs of Wasseypur",
+    "year": 2012,
+    "released": "2012-05-22",
+    "tmdb": 117691,
+    "genres": [
+     "Thriller",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-gangs-of-wasseypur-part-1.webp"
+  },
+  {
+   "id": "film-gangs-of-wasseypur-part-2",
+   "title": "Gangs of Wasseypur – Part 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "wikipedia",
+    "name": "Gangs of Wasseypur 2",
+    "page": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur_2",
+    "year": 2012,
+    "released": "2012-05-22",
+    "tmdb": 126400
+   },
+   "poster": "film-gangs-of-wasseypur-part-2.webp"
+  },
+  {
+   "id": "web-the-great-indian-kapil-show",
+   "title": "The Great Indian Kapil Show",
+   "kind": "web",
+   "status": "ongoing",
+   "group": "indian",
+   "poster": "web-the-great-indian-kapil-show.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 75082,
+    "name": "The Great Indian Kapil Show",
+    "year": 2024,
+    "net": "Netflix",
+    "genres": []
+   }
+  },
+  {
+   "id": "film-insidious",
+   "title": "Insidious",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1591095",
+    "name": "Insidious",
+    "year": 2010,
+    "released": "2010-09-14",
+    "tmdb": 49018,
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Mystery",
+     "Drama"
+    ]
+   },
+   "poster": "film-insidious.webp"
+  },
+  {
+   "id": "film-insidious-chapter-2",
+   "title": "Insidious: Chapter 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2226417",
+    "name": "Insidious: Chapter 2",
+    "year": 2013,
+    "released": "2013-09-13",
+    "tmdb": 91586,
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-insidious-chapter-2.webp"
+  },
+  {
+   "id": "film-insidious-chapter-3",
+   "title": "Insidious: Chapter 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3195644",
+    "name": "Insidious: Chapter 3",
+    "year": 2015,
+    "released": "2015-06-18",
+    "tmdb": 280092,
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-insidious-chapter-3.webp"
+  },
+  {
+   "id": "film-insidious-the-last-key",
+   "title": "Insidious: The Last Key",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5726086",
+    "name": "Insidious: The Last Key",
+    "year": 2018,
+    "released": "2018-01-04",
+    "tmdb": 406563,
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-insidious-the-last-key.webp"
+  },
+  {
+   "id": "film-insidious-the-red-door",
+   "title": "Insidious: The Red Door",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13405778",
+    "name": "Insidious: The Red Door",
+    "year": 2023,
+    "released": "2023-06-27",
+    "tmdb": 614479,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-insidious-the-red-door.webp"
+  },
+  {
+   "id": "film-it",
+   "title": "It",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1396484",
+    "name": "It",
+    "year": 2017,
+    "released": "2017-09-07",
+    "tmdb": 346364,
+    "genres": [
+     "Horror",
+     "Fantasy",
+     "Thriller",
+     "Mystery"
+    ]
+   },
+   "poster": "film-it.webp"
+  },
+  {
+   "id": "film-it-chapter-two",
+   "title": "It Chapter Two",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7349950",
+    "name": "It: Chapter Two",
+    "year": 2019,
+    "released": "2019-09-05",
+    "tmdb": 474350,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-it-chapter-two.webp"
+  },
+  {
+   "id": "film-a-quiet-place",
+   "title": "A Quiet Place",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6644200",
+    "name": "A Quiet Place",
+    "year": 2018,
+    "released": "2018-04-05",
+    "tmdb": 447332,
+    "genres": [
+     "Horror",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-a-quiet-place.webp"
+  },
+  {
+   "id": "film-a-quiet-place-part-ii",
+   "title": "A Quiet Place Part II",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8332922",
+    "name": "A Quiet Place Part II",
+    "year": 2020,
+    "released": "2020-03-08",
+    "tmdb": 520763,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-a-quiet-place-part-ii.webp"
   }
  ],
  "franchises": [
   {
-   "id": "dc",
-   "name": "DC",
+   "id": "baaghi",
+   "name": "Baaghi",
+   "group": "indian",
    "sections": [
     {
-     "name": "Batman",
+     "name": "",
+     "items": [
+      "film-baaghi",
+      "film-baaghi-2",
+      "film-baaghi-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bhool-bhulaiyaa",
+   "name": "Bhool Bhulaiyaa",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-bhool-bhulaiyaa",
+      "film-bhool-bhulaiyaa-2",
+      "film-bhool-bhulaiyaa-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dabangg",
+   "name": "Dabangg",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dabangg",
+      "film-dabangg-2",
+      "film-dabangg-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dhamaal",
+   "name": "Dhamaal",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dhamaal",
+      "film-double-dhamaal",
+      "film-total-dhamaal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dhoom",
+   "name": "Dhoom",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dhoom",
+      "film-dhoom-2",
+      "film-dhoom-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dhurandhar",
+   "name": "Dhurandhar",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dhurandhar",
+      "film-dhurandhar-the-revenge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "don",
+   "name": "Don",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-don",
+      "film-don-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drishyam",
+   "name": "Drishyam",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-drishyam",
+      "film-drishyam-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gangs-of-wasseypur",
+   "name": "Gangs of Wasseypur",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-gangs-of-wasseypur-part-1",
+      "film-gangs-of-wasseypur-part-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "golmaal",
+   "name": "Golmaal",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-golmaal-fun-unlimited",
+      "film-golmaal-returns",
+      "film-golmaal-3",
+      "film-golmaal-again"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hera-pheri",
+   "name": "Hera Pheri",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-hera-pheri",
+      "film-phir-hera-pheri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "housefull",
+   "name": "Housefull",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-housefull",
+      "film-housefull-2",
+      "film-housefull-3",
+      "film-housefull-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jailer",
+   "name": "Jailer",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-jailer",
+      "film-jailer-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jolly-llb",
+   "name": "Jolly LLB",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-jolly-llb",
+      "film-jolly-llb-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kantara",
+   "name": "Kantara",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-kantara",
+      "film-kantara-chapter-1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kgf",
+   "name": "K.G.F",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-k-g-f-chapter-1",
+      "film-k-g-f-chapter-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krrish",
+   "name": "Krrish",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-koi-mil-gaya",
+      "film-krrish",
+      "film-krrish-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lokesh-cinematic-universe",
+   "name": "Lokesh Cinematic Universe",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-kaithi",
+      "film-vikram",
+      "film-leo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "maddock-horror",
+   "name": "Maddock horror films",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "Horror Comedy Universe",
+     "items": [
+      "film-stree",
+      "film-munjya",
+      "film-stree-2"
+     ]
+    },
+    {
+     "name": "Standalone",
+     "items": [
+      "film-roohi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "munna-bhai",
+   "name": "Munna Bhai",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-munna-bhai-m-b-b-s",
+      "film-lage-raho-munna-bhai"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pushpa",
+   "name": "Pushpa",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-pushpa-the-rise",
+      "film-pushpa-2-the-rule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "race",
+   "name": "Race",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-race",
+      "film-race-2",
+      "film-race-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "name": "Robot",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-robot",
+      "film-2-0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cop-universe",
+   "name": "Rohit Shetty's Cop Universe",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-singham",
+      "film-singham-returns",
+      "film-simmba",
+      "film-sooryavanshi"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yrf-spy-universe",
+   "name": "YRF Spy Universe",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-ek-tha-tiger",
+      "film-tiger-zinda-hai",
+      "film-war",
+      "film-pathaan",
+      "film-war-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2000s-marvel",
+   "name": "2000s Marvel",
+   "group": "marvel",
+   "sections": [
+    {
+     "name": "Daredevil",
+     "items": [
+      "film-daredevil"
+     ]
+    },
+    {
+     "name": "Hulk",
+     "items": [
+      "film-hulk"
+     ]
+    },
+    {
+     "name": "Fantastic Four",
+     "items": [
+      "film-fantastic-four",
+      "film-fantastic-four-rise-of-the-silver-surfer"
+     ]
+    },
+    {
+     "name": "Ghost Rider",
+     "items": [
+      "film-ghost-rider",
+      "film-ghost-rider-spirit-of-vengeance"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mcu",
+   "name": "Marvel Cinematic Universe",
+   "group": "marvel",
+   "sections": [
+    {
+     "name": "The Infinity Saga",
      "items": [],
      "sections": [
       {
-       "name": "The Dark Knight trilogy",
+       "name": "Phase 1",
        "items": [
-        "film-batman-begins",
-        "film-the-dark-knight",
-        "film-the-dark-knight-rises"
+        "film-iron-man",
+        "film-the-incredible-hulk",
+        "film-iron-man-2",
+        "film-thor",
+        "film-captain-america-the-first-avenger",
+        "film-the-avengers"
        ]
       },
       {
-       "name": "The Batman",
+       "name": "Phase 2",
        "items": [
-        "film-the-batman"
+        "film-iron-man-3",
+        "film-thor-the-dark-world",
+        "film-captain-america-the-winter-soldier",
+        "film-guardians-of-the-galaxy",
+        "film-avengers-age-of-ultron",
+        "film-ant-man"
+       ]
+      },
+      {
+       "name": "Phase 3",
+       "items": [
+        "film-captain-america-civil-war",
+        "film-doctor-strange",
+        "film-guardians-of-the-galaxy-vol-2",
+        "film-spider-man-homecoming",
+        "film-thor-ragnarok",
+        "film-black-panther",
+        "film-avengers-infinity-war",
+        "film-ant-man-and-the-wasp",
+        "film-captain-marvel",
+        "film-avengers-endgame",
+        "film-spider-man-far-from-home"
        ]
       }
      ]
     },
     {
-     "name": "DCEU",
+     "name": "The Multiverse Saga",
+     "items": [],
+     "sections": [
+      {
+       "name": "Phase 4",
+       "items": [
+        "web-wandavision",
+        "web-the-falcon-and-the-winter-soldier",
+        "web-loki",
+        "film-black-widow",
+        "web-what-if",
+        "film-shang-chi-and-the-legend-of-the-ten-rings",
+        "film-eternals",
+        "web-hawkeye",
+        "film-spider-man-no-way-home",
+        "web-moon-knight",
+        "film-doctor-strange-in-the-multiverse-of-madness",
+        "web-ms-marvel",
+        "film-thor-love-and-thunder",
+        "web-i-am-groot",
+        "web-she-hulk",
+        "web-werewolf-by-night",
+        "film-black-panther-wakanda-forever",
+        "web-the-guardians-of-the-galaxy-holiday-special"
+       ]
+      },
+      {
+       "name": "Phase 5",
+       "items": [
+        "film-ant-man-and-the-wasp-quantumania",
+        "film-guardians-of-the-galaxy-vol-3",
+        "web-secret-invasion",
+        "film-the-marvels",
+        "web-echo",
+        "film-deadpool-wolverine",
+        "web-your-friendly-neighborhood-spider-man",
+        "film-captain-america-brave-new-world",
+        "web-daredevil-born-again",
+        "film-thunderbolts"
+       ]
+      },
+      {
+       "name": "Phase 6",
+       "items": [
+        "film-the-fantastic-four-first-steps",
+        "web-eyes-of-wakanda",
+        "web-marvel-zombies",
+        "web-the-punisher-one-last-kill",
+        "film-spider-man-brand-new-day",
+        "web-visionquest",
+        "film-avengers-doomsday"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spider-man",
+   "name": "Spider-Man",
+   "group": "marvel",
+   "sections": [
+    {
+     "name": "Four separate Spider-worlds",
+     "items": [],
+     "sections": [
+      {
+       "name": "Raimi trilogy",
+       "items": [
+        "film-spider-man",
+        "film-spider-man-2",
+        "film-spider-man-3"
+       ]
+      },
+      {
+       "name": "The Amazing Spider-Man",
+       "items": [
+        "film-the-amazing-spider-man",
+        "film-the-amazing-spider-man-2"
+       ]
+      },
+      {
+       "name": "Tom Holland (MCU)",
+       "items": [
+        "film-spider-man-homecoming",
+        "film-spider-man-far-from-home"
+       ]
+      },
+      {
+       "name": "Venom",
+       "items": [
+        "film-venom",
+        "film-venom-let-there-be-carnage"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "2021: The worlds collide",
+     "items": [
+      "film-spider-man-no-way-home"
+     ]
+    },
+    {
+     "name": "After No Way Home",
+     "items": [
+      "film-spider-man-brand-new-day"
+     ]
+    },
+    {
+     "name": "Spider-Verse trilogy",
+     "items": [
+      "film-spider-man-into-the-spider-verse",
+      "film-spider-man-across-the-spider-verse",
+      "next-film-spider-man-beyond-the-spider-verse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x-men",
+   "name": "X-Men",
+   "group": "marvel",
+   "sections": [
+    {
+     "name": "Original timeline",
+     "items": [
+      "film-x-men",
+      "film-x2",
+      "film-x-men-the-last-stand",
+      "film-x-men-origins-wolverine",
+      "film-the-wolverine"
+     ]
+    },
+    {
+     "name": "Shared history",
+     "items": [
+      "film-x-men-first-class",
+      "film-x-men-days-of-future-past"
+     ]
+    },
+    {
+     "name": "Revised timeline",
+     "items": [
+      "film-deadpool",
+      "film-x-men-apocalypse",
+      "film-logan",
+      "film-deadpool-2",
+      "film-dark-phoenix",
+      "film-the-new-mutants"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "batman",
+   "name": "Batman",
+   "group": "dc",
+   "sections": [
+    {
+     "name": "The Dark Knight trilogy",
+     "items": [
+      "film-batman-begins",
+      "film-the-dark-knight",
+      "film-the-dark-knight-rises"
+     ]
+    },
+    {
+     "name": "The Batman",
+     "items": [
+      "film-the-batman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dceu",
+   "name": "DC Extended Universe",
+   "group": "dc",
+   "sections": [
+    {
+     "name": "",
      "items": [
       "film-man-of-steel",
       "film-batman-v-superman-dawn-of-justice",
@@ -7152,15 +11391,16 @@
       "film-aquaman",
       "film-wonder-woman-1984"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "dcu",
+   "name": "DC Universe",
+   "group": "dc",
+   "sections": [
     {
-     "name": "Joker",
-     "items": [
-      "film-joker"
-     ]
-    },
-    {
-     "name": "DCU",
+     "name": "",
      "items": [
       "film-superman"
      ]
@@ -7168,10 +11408,378 @@
    ]
   },
   {
-   "id": "marvel",
-   "name": "Marvel",
-   "link": "https://marvel.harver.in",
-   "note": "MCU and X-Men, in watch order, on marvel.harver.in"
+   "id": "joker",
+   "name": "Joker",
+   "group": "dc",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-joker"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cars",
+   "name": "Cars",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-cars",
+      "film-cars-2",
+      "film-cars-3"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "despicable-me",
+   "name": "Despicable Me",
+   "sections": [
+    {
+     "name": "Despicable Me",
+     "items": [
+      "film-despicable-me",
+      "film-despicable-me-2",
+      "film-despicable-me-3",
+      "film-despicable-me-4"
+     ]
+    },
+    {
+     "name": "Minions",
+     "items": [
+      "film-minions",
+      "film-minions-the-rise-of-gru"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "finding-nemo",
+   "name": "Finding Nemo",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-finding-nemo",
+      "film-finding-dory"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "frozen",
+   "name": "Frozen",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-frozen",
+      "film-frozen-ii"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "how-to-train-your-dragon",
+   "name": "How to Train Your Dragon",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-how-to-train-your-dragon",
+      "film-how-to-train-your-dragon-2",
+      "film-how-to-train-your-dragon-the-hidden-world"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "ice-age",
+   "name": "Ice Age",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-ice-age",
+      "film-ice-age-the-meltdown",
+      "film-ice-age-dawn-of-the-dinosaurs",
+      "film-ice-age-continental-drift",
+      "film-ice-age-collision-course"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "the-incredibles",
+   "name": "The Incredibles",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-incredibles",
+      "film-incredibles-2"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "inside-out",
+   "name": "Inside Out",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-inside-out",
+      "film-inside-out-2"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "kung-fu-panda",
+   "name": "Kung Fu Panda",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-kung-fu-panda",
+      "film-kung-fu-panda-2",
+      "film-kung-fu-panda-3",
+      "film-kung-fu-panda-4"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "the-lion-king",
+   "name": "The Lion King",
+   "sections": [
+    {
+     "name": "Animated",
+     "items": [
+      "film-the-lion-king"
+     ]
+    },
+    {
+     "name": "Photoreal",
+     "items": [
+      "film-the-lion-king-2019",
+      "film-mufasa-the-lion-king"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "sections": [
+    {
+     "name": "Madagascar",
+     "items": [
+      "film-madagascar",
+      "film-madagascar-escape-2-africa",
+      "film-madagascar-3-europe-s-most-wanted"
+     ]
+    },
+    {
+     "name": "Penguins",
+     "items": [
+      "film-penguins-of-madagascar"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "mahavatar",
+   "name": "Mahavatar Cinematic Universe",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-mahavatar-narsimha"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moana",
+   "name": "Moana",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-moana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monsters-inc",
+   "name": "Monsters, Inc.",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-monsters-university",
+      "film-monsters-inc"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "mulan",
+   "name": "Mulan",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-mulan",
+      "film-mulan-ii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ne-zha",
+   "name": "Ne Zha",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-ne-zha",
+      "film-ne-zha-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pocahontas",
+   "name": "Pocahontas",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-pocahontas",
+      "film-pocahontas-ii-journey-to-a-new-world"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-secret-life-of-pets",
+   "name": "The Secret Life of Pets",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-secret-life-of-pets",
+      "film-the-secret-life-of-pets-2"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "shrek",
+   "name": "Shrek",
+   "sections": [
+    {
+     "name": "Shrek",
+     "items": [
+      "film-shrek",
+      "film-shrek-2",
+      "film-shrek-the-third",
+      "film-shrek-forever-after"
+     ]
+    },
+    {
+     "name": "Puss in Boots",
+     "items": [
+      "film-puss-in-boots",
+      "film-puss-in-boots-the-last-wish"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "toy-story",
+   "name": "Toy Story",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-toy-story",
+      "film-toy-story-2",
+      "film-toy-story-3",
+      "film-toy-story-4",
+      "film-toy-story-5"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "wreck-it-ralph",
+   "name": "Wreck-It Ralph",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-wreck-it-ralph",
+      "film-ralph-breaks-the-internet"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "zootopia",
+   "name": "Zootopia",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-zootopia",
+      "film-zootopia-2"
+     ]
+    }
+   ],
+   "group": "animated"
+  },
+  {
+   "id": "journey-to-the-west",
+   "name": "Journey to the West",
+   "group": "asian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-journey-to-the-west-conquering-the-demons",
+      "film-journey-to-the-west-the-demons-strike-back"
+     ]
+    }
+   ]
   },
   {
    "id": "the-conjuring-universe",
@@ -7207,7 +11815,63 @@
       "film-the-curse-of-la-llorona"
      ]
     }
-   ]
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "evil-dead",
+   "name": "Evil Dead",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-evil-dead",
+      "film-evil-dead-rise",
+      "film-evil-dead-burn"
+     ]
+    }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "fast-furious",
+   "name": "Fast & Furious",
+   "sections": [
+    {
+     "name": "The Fast saga",
+     "items": [
+      "film-furious-7",
+      "film-the-fate-of-the-furious",
+      "film-f9",
+      "film-fast-x"
+     ]
+    },
+    {
+     "name": "Spin-off",
+     "items": [
+      "film-fast-furious-presents-hobbs-shaw"
+     ]
+    }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "final-destination",
+   "name": "Final Destination",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-final-destination",
+      "film-final-destination-2",
+      "film-final-destination-3",
+      "film-the-final-destination",
+      "film-final-destination-5",
+      "film-final-destination-bloodlines"
+     ]
+    }
+   ],
+   "group": "hollywood"
   },
   {
    "id": "godzilla-and-kong",
@@ -7230,7 +11894,213 @@
       "film-godzilla-minus-one"
      ]
     }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "insidious",
+   "name": "Insidious",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-insidious",
+      "film-insidious-chapter-2",
+      "film-insidious-chapter-3",
+      "film-insidious-the-last-key",
+      "film-insidious-the-red-door"
+     ]
+    }
    ]
+  },
+  {
+   "id": "it",
+   "name": "It",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-it",
+      "film-it-chapter-two"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james-bond",
+   "name": "James Bond",
+   "sections": [
+    {
+     "name": "Daniel Craig",
+     "items": [
+      "film-casino-royale",
+      "film-quantum-of-solace",
+      "film-skyfall",
+      "film-spectre",
+      "film-no-time-to-die"
+     ]
+    }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "journey",
+   "name": "Journey",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-journey-to-the-center-of-the-earth",
+      "film-journey-2-the-mysterious-island"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jumanji",
+   "name": "Jumanji",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-jumanji",
+      "film-zathura-a-space-adventure",
+      "film-jumanji-welcome-to-the-jungle",
+      "film-jumanji-the-next-level"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-karate-kid",
+   "name": "The Karate Kid",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-karate-kid",
+      "film-karate-kid-legends"
+     ]
+    }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "kingsman",
+   "name": "Kingsman",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-kingsman-the-secret-service",
+      "film-kingsman-the-golden-circle",
+      "film-the-king-s-man"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middle-earth",
+   "name": "Middle-earth",
+   "sections": [
+    {
+     "name": "The Lord of the Rings",
+     "items": [
+      "film-the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "film-the-lord-of-the-rings-the-two-towers",
+      "film-the-lord-of-the-rings-the-return-of-the-king"
+     ]
+    }
+   ],
+   "group": "hollywood"
+  },
+  {
+   "id": "mission-impossible",
+   "name": "Mission: Impossible",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-mission-impossible",
+      "film-mission-impossible-2",
+      "film-mission-impossible-iii",
+      "film-mission-impossible-ghost-protocol",
+      "film-mission-impossible-rogue-nation",
+      "film-mission-impossible-fallout",
+      "film-mission-impossible-dead-reckoning-part-one",
+      "film-mission-impossible-the-final-reckoning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pacific-rim",
+   "name": "Pacific Rim",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-pacific-rim",
+      "film-pacific-rim-uprising"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pirates-of-the-caribbean",
+   "name": "Pirates of the Caribbean",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-pirates-of-the-caribbean-the-curse-of-the-black-pearl",
+      "film-pirates-of-the-caribbean-dead-man-s-chest",
+      "film-pirates-of-the-caribbean-at-world-s-end",
+      "film-pirates-of-the-caribbean-on-stranger-tides",
+      "film-pirates-of-the-caribbean-dead-men-tell-no-tales"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-quiet-place",
+   "name": "A Quiet Place",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-a-quiet-place",
+      "film-a-quiet-place-part-ii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terminator",
+   "name": "Terminator",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-terminator",
+      "film-terminator-2-judgment-day",
+      "film-terminator-3-rise-of-the-machines",
+      "film-terminator-salvation",
+      "film-terminator-genisys",
+      "film-terminator-dark-fate"
+     ]
+    }
+   ],
+   "group": "hollywood"
   },
   {
    "id": "transformers",
@@ -7253,381 +12123,8 @@
       "film-transformers-rise-of-the-beasts"
      ]
     }
-   ]
-  },
-  {
-   "id": "fast-furious",
-   "name": "Fast & Furious",
-   "sections": [
-    {
-     "name": "The Fast saga",
-     "items": [
-      "film-furious-7",
-      "film-the-fate-of-the-furious",
-      "film-f9",
-      "film-fast-x"
-     ]
-    },
-    {
-     "name": "Spin-off",
-     "items": [
-      "film-fast-furious-presents-hobbs-shaw"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "james-bond",
-   "name": "James Bond",
-   "sections": [
-    {
-     "name": "Daniel Craig",
-     "items": [
-      "film-casino-royale",
-      "film-quantum-of-solace",
-      "film-skyfall",
-      "film-spectre",
-      "film-no-time-to-die"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "middle-earth",
-   "name": "Middle-earth",
-   "sections": [
-    {
-     "name": "The Lord of the Rings",
-     "items": [
-      "film-the-lord-of-the-rings-the-fellowship-of-the-ring",
-      "film-the-lord-of-the-rings-the-two-towers",
-      "film-the-lord-of-the-rings-the-return-of-the-king"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "terminator",
-   "name": "Terminator",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-the-terminator",
-      "film-terminator-2-judgment-day",
-      "film-terminator-3-rise-of-the-machines",
-      "film-terminator-salvation",
-      "film-terminator-genisys",
-      "film-terminator-dark-fate"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "evil-dead",
-   "name": "Evil Dead",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-evil-dead",
-      "film-evil-dead-rise",
-      "film-evil-dead-burn"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "final-destination",
-   "name": "Final Destination",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-final-destination",
-      "film-final-destination-2",
-      "film-final-destination-3",
-      "film-the-final-destination",
-      "film-final-destination-5",
-      "film-final-destination-bloodlines"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "the-karate-kid",
-   "name": "The Karate Kid",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-the-karate-kid",
-      "film-karate-kid-legends"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "shrek",
-   "name": "Shrek",
-   "sections": [
-    {
-     "name": "Shrek",
-     "items": [
-      "film-shrek",
-      "film-shrek-2",
-      "film-shrek-the-third",
-      "film-shrek-forever-after"
-     ]
-    },
-    {
-     "name": "Puss in Boots",
-     "items": [
-      "film-puss-in-boots",
-      "film-puss-in-boots-the-last-wish"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "how-to-train-your-dragon",
-   "name": "How to Train Your Dragon",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-how-to-train-your-dragon",
-      "film-how-to-train-your-dragon-2",
-      "film-how-to-train-your-dragon-the-hidden-world"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "the-lion-king",
-   "name": "The Lion King",
-   "sections": [
-    {
-     "name": "Animated",
-     "items": [
-      "film-the-lion-king"
-     ]
-    },
-    {
-     "name": "Photoreal",
-     "items": [
-      "film-the-lion-king-2019",
-      "film-mufasa-the-lion-king"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "frozen",
-   "name": "Frozen",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-frozen",
-      "film-frozen-ii"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "wreck-it-ralph",
-   "name": "Wreck-It Ralph",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-wreck-it-ralph",
-      "film-ralph-breaks-the-internet"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "toy-story",
-   "name": "Toy Story",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-toy-story",
-      "film-toy-story-2",
-      "film-toy-story-3",
-      "film-toy-story-4",
-      "film-toy-story-5"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ice-age",
-   "name": "Ice Age",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-ice-age",
-      "film-ice-age-the-meltdown",
-      "film-ice-age-dawn-of-the-dinosaurs",
-      "film-ice-age-continental-drift",
-      "film-ice-age-collision-course"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "despicable-me",
-   "name": "Despicable Me",
-   "sections": [
-    {
-     "name": "Despicable Me",
-     "items": [
-      "film-despicable-me",
-      "film-despicable-me-2",
-      "film-despicable-me-3",
-      "film-despicable-me-4"
-     ]
-    },
-    {
-     "name": "Minions",
-     "items": [
-      "film-minions",
-      "film-minions-the-rise-of-gru"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "inside-out",
-   "name": "Inside Out",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-inside-out",
-      "film-inside-out-2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "the-incredibles",
-   "name": "The Incredibles",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-the-incredibles",
-      "film-incredibles-2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "kung-fu-panda",
-   "name": "Kung Fu Panda",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-kung-fu-panda",
-      "film-kung-fu-panda-2",
-      "film-kung-fu-panda-3",
-      "film-kung-fu-panda-4"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "madagascar",
-   "name": "Madagascar",
-   "sections": [
-    {
-     "name": "Madagascar",
-     "items": [
-      "film-madagascar",
-      "film-madagascar-escape-2-africa",
-      "film-madagascar-3-europe-s-most-wanted"
-     ]
-    },
-    {
-     "name": "Penguins",
-     "items": [
-      "film-penguins-of-madagascar"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "monsters-inc",
-   "name": "Monsters, Inc.",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-monsters-university",
-      "film-monsters-inc"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "the-secret-life-of-pets",
-   "name": "The Secret Life of Pets",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-the-secret-life-of-pets",
-      "film-the-secret-life-of-pets-2"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "finding-nemo",
-   "name": "Finding Nemo",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-finding-nemo",
-      "film-finding-dory"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cars",
-   "name": "Cars",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-cars",
-      "film-cars-2",
-      "film-cars-3"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "zootopia",
-   "name": "Zootopia",
-   "sections": [
-    {
-     "name": "Films",
-     "items": [
-      "film-zootopia",
-      "film-zootopia-2"
-     ]
-    }
-   ]
+   ],
+   "group": "hollywood"
   }
  ]
 }
