@@ -95,3 +95,12 @@ export function genPoster(it, cls) {
 // Harsh's green in the original doc (1 Dec 2026): shows from his childhood, watched an episode here and there.
 export const MARK_TIP = 'A childhood show';
 export const MARK_KEY = 'Green: childhood shows, mostly watched an episode here and there rather than start to finish.';
+
+// Franchise groups (Harsh, 19 Dec 2026: "subsections just like the web series page does"), in this order, A to Z inside each.
+export const FR_GROUPS = { indian: 'Indian', marvel: 'Marvel', dc: 'DC', animated: 'Animated', asian: 'Asian', hollywood: 'Hollywood' };
+export const frGroup = f => (FR_GROUPS[f.group] ? f.group : 'hollywood');
+// Today as YYYY-MM-DD on the visitor's own clock.
+export function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
+// A title whose release day is still ahead stays off the site until that day, then shows up by itself
+// (Harsh, 19 Dec 2026, of Beyond the Spider-Verse: "add it in my list as soon as it's released automatically").
+export function upcoming(it, day = today()) { const r = (it.info || {}).released; return !!r && r > day; }

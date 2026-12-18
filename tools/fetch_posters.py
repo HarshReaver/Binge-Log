@@ -280,14 +280,21 @@ GENRE_ORDER = ['Animation', 'Superhero', 'Action', 'Adventure', 'Horror', 'Sci-F
 
 def film_facts(tt):
     """First release day, TMDB id (for the Letterboxd link) and genres from Wikidata, for an IMDb id."""
-    q = ('SELECT (MIN(?d) AS ?released) (SAMPLE(?t) AS ?tmdb) (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) WHERE { ?item wdt:P345 "%s" . '
-         'OPTIONAL { ?item wdt:P577 ?d } OPTIONAL { ?item wdt:P4947 ?t } OPTIONAL { ?item wdt:P136 ?g . ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en") } }' % tt)
+    # Best-ranked release dates (as wdt: gives them), day-exact only: a year-only value comes back as 1 January
+    # (19 Dec 2026: Shrek and nine more showed "Released 1 Jan"). With none, the film keeps just its year.
+    q = ('SELECT (GROUP_CONCAT(DISTINCT STR(?d); separator="|") AS ?released) (SAMPLE(?t) AS ?tmdb) (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) WHERE { ?item wdt:P345 "%s" . '
+         'OPTIONAL { ?item p:P577 ?st . ?st a wikibase:BestRank ; psv:P577 ?tv . ?tv wikibase:timeValue ?d ; wikibase:timePrecision ?pr . FILTER(?pr >= 11) } '
+         'OPTIONAL { ?item wdt:P4947 ?t } OPTIONAL { ?item wdt:P136 ?g . ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en") } }' % tt)
     raw = http('https://query.wikidata.org/sparql', urllib.parse.urlencode({'query': q, 'format': 'json'}).encode(),
                {'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/sparql-results+json'})
     rows = json.loads(raw)['results']['bindings'] if raw else []
     b, out = (rows[0] if rows else {}), {}
-    if b.get('released'):
-        out['released'] = b['released']['value'][:10]
+    days = sorted({x[:10] for x in (b.get('released') or {}).get('value', '').split('|') if x})
+    # A day-exact 1 January next to another day in the same year is a year typed as a day (Ne Zha 2: 2025-01-01 beside 2025-01-29).
+    if len(days) > 1 and days[0].endswith('-01-01') and any(d[:4] == days[0][:4] for d in days[1:]):
+        days = days[1:]
+    if days:
+        out['released'] = days[0]
     if (b.get('tmdb') or {}).get('value', '').isdigit():
         out['tmdb'] = int(b['tmdb']['value'])
     labels = [l for l in (b.get('genres') or {}).get('value', '').lower().split('|') if l]
@@ -373,11 +380,32 @@ def ci_run():
             it['posterTried'] = datetime.date.today().isoformat()
             print(f'no poster found: {it["title"]} (shows its first letter; pick one in the admin page)')
         changed += 1
+    changed += refresh_upcoming(data, datetime.date.today().isoformat())
     if changed:
         with open(LIST, 'w', encoding='utf-8', newline='\n') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
             fh.write('\n')
     print(f'{changed} titles updated')
+
+
+def refresh_upcoming(data, today):
+    """A film not out yet stays off the site until its release day (upcoming() in assets/shared.js), then shows up by
+    itself. Studios move those days, so ask Wikidata again every day (the schedule in .github/workflows/posters.yml)."""
+    n = 0
+    for it in data['items']:
+        info = it.get('info') or {}
+        if it['kind'] != 'film' or str(info.get('released') or '') <= today or not re.fullmatch(r'tt\d+', str(info.get('id') or '')):
+            continue
+        try:
+            new = film_facts(info['id']).get('released')
+        except Exception as e:  # Wikidata busy: tomorrow's run tries again
+            print(f'date check failed for {it["title"]}: {e}')
+            continue
+        if new and new != info['released']:
+            print(f'release day of {it["title"]} moved: {info["released"]} -> {new}')
+            info['released'] = new
+            n += 1
+    return n
 
 
 if __name__ == '__main__':

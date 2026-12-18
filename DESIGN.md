@@ -16,13 +16,15 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Still one person's site: no accounts, no AI chatbot, no uploads from strangers, no backend.
 - Franchises are the feature to get right, and they are shelves, not courses: "this is not a website where you have to finish chapters in a course". No progress counts or bars; they look and work like the year lists.
 - Franchises are free-form: he makes his own and puts titles "wherever and however" he wants. Nothing is a ready-made list to pick from and complete.
-- MCU and X-Men stay on marvel.harver.in; Binge Log links there with one Marvel card.
+- 19 Dec, later: no Movies tab. Movies live only inside franchises; he does not log standalone films ("i watch movies almost every day"). Franchises sit in groups like the Web series page ("there should be a criteria"), A to Z inside each.
+- Marvel is franchises here too (MCU, X-Men, Spider-Man, 2000s Marvel). marvel.harver.in keeps its own job, the timelines: "the purpose is different totally". The Marvel link card is gone.
+- A film he plans to watch that is not out yet goes in now and shows up by itself on its release day (Beyond the Spider-Verse, 18 Jun 2027).
 - Export is public and doubles as "copy Harsh's list". Import is admin only and runs in his browser.
 - Nothing he has not confirmed goes on the site as watched.
 
 ## Dials
 - ENERGY 2: the posters bring the colour and the energy; the interface around them stays quiet so the artwork leads.
-- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Web series is grouped by origin, Movies runs in decades, Franchises in his own sections, To watch adds the random pick.
+- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Web series is grouped by origin, Franchises are grouped the same way with his own sections inside, To watch adds the random pick.
 - MOTION 2: posters fade in as they load, rows and poster cards react to the pointer, dialogs rise in, and "Pick one for me" shuffles through posters for about a second before it settles. Reduced motion turns all of it off.
 
 ## Decisions, one line each
@@ -45,15 +47,16 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Radius: 8 px on posters, inputs and dialogs, 6 px on rows and buttons. No pills.
 - Icons: only the theme switch and the List / Posters switch, drawn as inline SVG next to text labels. No icon library.
 - Social links (Harsh, 2 Dec 2026: every site of his carries them, as Marvel Timelines does): a row of round 44 px icon links in the footer for the GitHub source, LinkedIn, Instagram and email. The email address is assembled in app.js and page.js.
-- Movies (19 Dec 2026): live-action and non-anime animated films (kind `film`), in decades by release, newest first. Anime films stay in Anime movies.
-- Franchises (19 Dec 2026): one row per franchise that opens and closes like a year, with Posters and List. Inside, his sections (h3) and subsections (h4) in his order. Watch order is his order; Release order sorts each section by date. The row says only how many titles it holds.
+- Movies (kind `film`: live-action and non-anime animated films): no tab of their own since 19 Dec 2026; they show inside franchises and in search. Anime films stay in Anime movies. The admin page saves a new movie only with a franchise.
+- Franchises (19 Dec 2026): groups as on Web series (Indian, Marvel, DC, Animated, Asian, Hollywood; empty ones hidden), the first open. Inside a group, one row per franchise, A to Z, that opens and closes like a year, with Posters and List. Inside that, his sections (h4) and subsections (h5) in his order. Watch order is his order; Release order sorts each section by date. The row says only how many titles it holds.
 - A title is stored once and franchises point at its id, so it can sit in several franchises and sections without a copy.
-- A link franchise (Marvel) is a row that opens another site instead of holding titles.
+- A link franchise (a row that opens another site) still works, inside its group; none is in use.
+- Not out yet (19 Dec 2026): a film whose release day is ahead is left out everywhere on the site (tabs, counts, search, export) until that day on the visitor's clock. The admin list shows it with "hidden on the site until that day". The poster job asks Wikidata for a moved day once a day.
 - A To-watch title inside a franchise says "To watch" in both views, so a shelf never passes an unwatched title off as watched.
 - Missing poster: a generated title card (his pick P1, 19 Dec 2026): the title in white on a colour taken from the title, kind and year above it, an amber rule at the foot. A poster file that fails to load falls back to the same card, so rows never jump.
-- Export (public, 19 Dec 2026): any tab, everything, or one franchise, as Letterboxd CSV (movies), MyAnimeList XML (anime; MyAnimeList, AniList, Kitsu and Simkl read it), Simkl CSV, a spreadsheet CSV or Binge Log JSON. Made in the visitor's browser; nothing is sent. A format that takes only watched titles leaves the rest out and says how many; if the chosen format holds nothing for that choice, it switches to one that does.
+- Export (public, 19 Dec 2026): everything, a tab, or franchises and single titles ticked from a list grouped like the tab (a franchise half-ticks when some of its titles are), as Letterboxd CSV (movies), MyAnimeList XML (anime; MyAnimeList, AniList, Kitsu and Simkl read it), Simkl CSV, a spreadsheet CSV or Binge Log JSON. Made in the visitor's browser; nothing is sent. A format that takes only watched titles leaves the rest out and says how many; if the chosen format holds nothing for that choice, it switches to one that does.
 - Import (admin only, 19 Dec 2026): Binge Log JSON, MyAnimeList XML (the .xml.gz as downloaded), AniList by user name, Letterboxd ZIP or CSV, IMDb CSV, or any CSV with a title column. Read in the browser, shown as a ticked list with a status per row and Set all, titles already on the list shown apart, then one commit. Dropped titles are left out (there is no dropped list). IMDb's rating date is not used as a watch date: the day he rated a film is not the day he watched it.
-- Adding a movie: suggestions from Wikipedia's film pages; the IMDb id, TMDB id, release date and genres come from Wikidata, best-ranked values only, so withdrawn release dates are skipped. GitHub fetches the IMDb poster after the save.
+- Adding a movie: suggestions from Wikipedia's film pages; the IMDb id, TMDB id, release date and genres come from Wikidata, best-ranked values only, so withdrawn release dates are skipped, and day-exact dates only: a year-only value had become "1 January" (Shrek and nine more, fixed 19 Dec 2026). GitHub fetches the IMDb poster after the save.
 - States: loading line, error with Try again, empty search, empty To watch, image errors fall back to the letter tile.
 - Copy: plain, no persona. No em dashes, no hype words. Every count is computed from the list.
 

@@ -201,7 +201,11 @@ export async function filmFacts(qid) {
   const vals = p => best(p).map(c => (c.mainsnak.datavalue || {}).value).filter(Boolean);
   const imdb = vals('P345').find(v => /^tt\d+$/.test(v));
   if (!imdb) return null;
-  const dates = vals('P577').map(v => String(v.time).slice(1, 11).replace(/-00/g, '-01')).sort();
+  // Day-exact dates only: a year-only value reads as 1 January (19 Dec 2026: Shrek and nine more showed "Released 1 Jan").
+  // With none, the film keeps just its year.
+  let dates = [...new Set(vals('P577').filter(v => v.precision >= 11).map(v => String(v.time).slice(1, 11)))].sort();
+  // A day-exact 1 January next to another day in the same year is a year typed as a day (Ne Zha 2: 2025-01-01 beside 2025-01-29).
+  if (dates.length > 1 && dates[0].endsWith('-01-01') && dates.some(d => d !== dates[0] && d.startsWith(dates[0].slice(0, 4)))) dates = dates.slice(1);
   const gids = vals('P136').map(v => v.id).slice(0, 12);
   let labels = [];
   if (gids.length) {

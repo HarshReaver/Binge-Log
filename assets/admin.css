@@ -103,9 +103,7 @@
 .adm-fr-pick { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 14px; }
 .adm-fr-pick select { max-width: 100%; }
 .adm-fr-ed { border-top: 1px solid var(--line); padding-top: 14px; }
-.fe-pos { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
-.fe-pos span { margin-right: 4px; }
-.fe-pos .btn, .fe-acts .btn, .fe-add { min-height: 36px; padding: 0 10px; font-size: 13.5px; }
+.fe-acts .btn, .fe-add { min-height: 36px; padding: 0 10px; font-size: 13.5px; }
 .fe-sec { border: 1px solid var(--line2); border-radius: 8px; padding: 10px; margin: 0 0 10px; }
 .fe-sub { margin: 10px 0 0; border-style: dashed; }
 .fe-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -141,7 +139,6 @@
 @media (max-width: 600px) {
   .fe-item { grid-template-columns: 32px minmax(0, 1fr); }
   .fe-item .fe-acts { grid-column: 2 / -1; justify-content: flex-start; }
-  .fe-pos span { flex-basis: 100%; }
   .fe-head .fe-acts { justify-content: flex-start; }
   .im-row { grid-template-columns: minmax(0, 1fr); }
   .im-sel { justify-content: flex-start; padding-left: 30px; }

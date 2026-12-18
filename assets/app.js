@@ -1,6 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug } from './shared.js?v=5';
-import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=1';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup, today, upcoming } from './shared.js?v=6';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=2';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -44,11 +44,10 @@ document.addEventListener('error', e => {
 const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
   movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
-  // Movies: live-action and non-anime animated films (kind "film", 19 Dec 2026), in decades by release.
-  films: { has: it => it.kind === 'film' && it.status !== 'next', unit: 'movies', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z']] },
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
-  // Franchises: his titles grouped by universe, in watch order. No progress counts: it is a list, not a course (Harsh, 19 Dec 2026).
-  franchises: { has: it => frOf.has(it.id), unit: 'titles', sorts: [['watch', 'Watch order'], ['release', 'Release order'], ['az', 'A to Z']] },
+  // Franchises: shelves in groups like Web series, A to Z inside each group, titles in watch order. Movies live only here:
+  // no Movies tab, since he does not log standalone films (Harsh, 19 Dec 2026). No progress counts: a list, not a course.
+  franchises: { has: it => frOf.has(it.id), unit: 'titles', sorts: [['watch', 'Watch order'], ['release', 'Release order']] },
   // Ongoing: Harsh has watched what is out and more is coming (his idea, 2 Dec 2026). These also stay in their own tab.
   ongoing: { has: it => it.status === 'ongoing', unit: 'series', sorts: [['recent', 'Last watched first'], ['az', 'A to Z']] },
   next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
@@ -58,8 +57,8 @@ let items = [], byId = new Map(), current = [], franchises = [], frOf = new Map(
 const panel = $('#panel');
 const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
 const genreOk = it => !state.genre || ((it.info && it.info.genres) || []).includes(state.genre);
-const sortVal = () => state.sort[state.tab] || TABS[state.tab].sorts[0][0];
-const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : it.kind === 'film' ? 'films' : 'web';
+const sortVal = () => { const v = state.sort[state.tab], all = TABS[state.tab].sorts; return all.some(([k]) => k === v) ? v : all[0][0]; }; // a sort the tab no longer has (Franchises A to Z) falls back
+const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : it.kind === 'film' ? 'franchises' : 'web';
 
 /* ---------- markup ---------- */
 function hi(text) { // highlight the search words inside a title, accent-insensitive
@@ -141,9 +140,9 @@ function fillBar() {
 }
 sortSel.addEventListener('change', () => { state.sort[state.tab] = sortSel.value; render(); });
 genreSel.addEventListener('change', () => { state.genre = genreSel.value; render(); });
-$('[data-openall]').addEventListener('click', () => $$('details.sec', panel).forEach(d => { d.open = true; }));
-$('[data-closeall]').addEventListener('click', () => $$('details.sec', panel).forEach(d => { d.open = false; }));
-panel.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sec')) state.open[state.tab + ':' + d.dataset.key] = d.open; }, true);
+$('[data-openall]').addEventListener('click', () => $$('details.sec, details.fr', panel).forEach(d => { d.open = true; }));
+$('[data-closeall]').addEventListener('click', () => $$('details.sec, details.fr', panel).forEach(d => { d.open = false; }));
+panel.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sec, details.fr')) state.open[state.tab + ':' + d.dataset.key] = d.open; }, true);
 
 /* ---------- render ---------- */
 function render() {
@@ -168,30 +167,23 @@ function render() {
       const key = list.some(x => x.mark) ? `<p class="key"><span class="mark"></span>${MARK_KEY}</p>` : '';
       html += section(k, k, list, { open: n === 0, unit, key });
     });
-  } else if (t === 'films' && (s === 'new' || s === 'old')) {
-    grouped = true; current = [];
-    const by = new Map();
-    arr.forEach(it => { const y = +released(it).slice(0, 4), g = y < 9999 ? Math.floor(y / 10) * 10 + 's' : 'Unknown year'; if (!by.has(g)) by.set(g, []); by.get(g).push(it); });
-    const keys = [...by.keys()].sort((a, b) => (s === 'new' ? -1 : 1) * a.localeCompare(b));
-    keys.forEach((k, n) => {
-      const list = by.get(k).slice().sort((a, b) => (s === 'new' ? -1 : 1) * (released(a).localeCompare(released(b)) || a.i - b.i));
-      current.push(...list);
-      html += section(k, k, list, { open: n === 0, unit });
-    });
   } else if (t === 'franchises') {
+    // Groups like the Web series tab, each franchise a row of its own, A to Z inside a group so it is quick to find.
     grouped = true; current = [];
-    const list = s === 'az' ? franchises.slice().sort((a, b) => sortKey(a.name).localeCompare(sortKey(b.name))) : franchises;
     let first = true;
-    list.forEach(f => {
-      if (f.link) { // a universe that lives on another of Harsh's sites: one row that links there
-        html += `<div class="sec sec-link"><a href="${esc(f.link)}" target="_blank" rel="noopener"><h2>${esc(f.name)}</h2><span class="c">${esc(f.note || '')}</span><span class="sr"> (opens in a new tab)</span></a></div>`;
-        return;
-      }
-      const body = frBody(f, s);
-      if (!body.arr.length) return;
-      current.push(...body.arr);
-      const tools = `<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p>`;
-      html += section('fr-' + f.id, f.name, body.arr, { open: first, unit: unitOf(body.arr), body: body.html + tools, id: 'fr-' + f.id });
+    Object.keys(FR_GROUPS).forEach(g => {
+      const shelves = franchises.filter(f => frGroup(f) === g).sort((x, y) => sortKey(x.name).localeCompare(sortKey(y.name)));
+      let body = '';
+      const shown = shelves.filter(f => {
+        if (f.link) { body += `<div class="fr fr-link"><a href="${esc(f.link)}" target="_blank" rel="noopener"><h3>${esc(f.name)}</h3><span class="c">${esc(f.note || '')}</span><span class="sr"> (opens in a new tab)</span></a></div>`; return true; }
+        const fb = frBody(f, s);
+        if (!fb.arr.length) return false;
+        current.push(...fb.arr);
+        body += frBlock(f, fb);
+        return true;
+      });
+      if (!shown.length) return;
+      html += section('g-' + g, FR_GROUPS[g], shown, { open: first, unit: 'franchises', body, small: true });
       first = false;
     });
     arr = current;
@@ -241,11 +233,35 @@ function frBody(f, s) {
     arr.push(...list);
     const inner = walk(sec.sections || [], depth + 1);
     if (!list.length && !inner) return '';
-    const h = depth ? 'h4' : 'h3';
+    const h = depth ? 'h5' : 'h4';
     return `<div class="fr-sec${depth ? ' fr-sub' : ''}">${one ? '' : `<${h} class="fr-h">${esc(sec.name)}</${h}>`}${list.length ? listOf(list) : ''}${inner}</div>`;
   }).join('');
   const html = walk(f.sections, 0);
   return { arr, html };
+}
+// Where the details and the poster came from. A poster Harsh uploaded himself, or none, is credited to nobody.
+function srcLine(it, info) {
+  const S = SOURCE_NAME[info.src];
+  if (!S) return '';
+  const P = it.poster && it.posterFrom !== 'own' ? (SOURCE_NAME[it.posterFrom] || S) : '';
+  let t;
+  if (it.kind === 'film') { // a film: IMDb (or Wikipedia) gives the match and the poster, Wikidata the facts it has
+    const wd = [info.released && 'release date', (info.genres || []).length && 'genres'].filter(Boolean).join(' and ');
+    t = [P && `poster from ${esc(P)}`, wd && `${wd} from Wikidata`].filter(Boolean).join('; ');
+    if (!t) return '';
+    t = t[0].toUpperCase() + t.slice(1);
+  } else {
+    const alias = info.name && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : '';
+    t = P === S ? `Poster and details from ${esc(S)}${alias}` : `Details from ${esc(S)}${alias}` + (P ? `; poster from ${esc(P)}` : '');
+  }
+  return `<p class="d-src">${t}.</p>`;
+}
+// One franchise inside its group: a row that opens like a year, with its own sections inside.
+function frBlock(f, fb) {
+  const key = 'fr-' + f.id, open = !!state.open['franchises:' + key];
+  const n = fb.arr.length, u = unitOf(fb.arr), unit = n === 1 ? u.replace(/s$/, '').replace(/^serie$/, 'series') : u;
+  return `<details class="fr" data-key="${esc(key)}" id="${esc(key)}"${open ? ' open' : ''}><summary><h3>${esc(f.name)}</h3><span class="c">${n} ${unit}</span></summary>`
+    + `<div class="fr-in">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
 }
 function unitOf(arr) {
   const films = arr.every(it => it.kind === 'film' || it.kind === 'movie'), series = arr.every(it => it.kind === 'anime' || it.kind === 'web');
@@ -342,8 +358,7 @@ function fillDetail(it) {
   if (it.mark) facts.push(['From', 'Harsh\'s childhood (green in his list)']);
   const links = infoLinks(info);
   const kind = it.status === 'next' ? 'To watch: ' + KIND[it.kind].toLowerCase() : KIND[it.kind];
-  const src = info.src && SOURCE_NAME[info.src]
-    ? `<p class="d-src">Poster${info.released ? '' : ' and details'} from ${esc(SOURCE_NAME[it.posterFrom] || SOURCE_NAME[info.src])}${info.name && !it.posterFrom && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : ''}${info.released ? '; release date and genres from Wikidata' : ''}.</p>` : '';
+  const src = srcLine(it, info);
   dBody.innerHTML = `<div class="d-head">${it.poster
     ? `<img class="d-poster" src="${esc(posterSrc(it))}" width="220" height="330" alt="Poster of ${esc(it.title)}" data-letter="${esc(letter(it.title))}" data-for="${esc(it.id)}">`
     : genPoster(it, 'd-poster')}<div class="d-titles"><h2 id="d-title" tabindex="-1">${esc(it.title)}</h2><p class="d-kind">${esc(kind)}</p></div></div>`
@@ -415,7 +430,7 @@ function showFranchise(id) {
   const f = franchises.find(x => x.id === id);
   if (!f) return;
   if (state.q) { state.q = ''; q.value = ''; }
-  setTab('franchises'); state.open['franchises:fr-' + id] = true; render();
+  setTab('franchises'); state.open['franchises:fr-' + id] = true; state.open['franchises:g-' + frGroup(f)] = true; render();
   const sec = document.getElementById('fr-' + id);
   if (sec) { const top = sec.getBoundingClientRect().top + window.scrollY - $('[data-tabs]').offsetHeight - 8; window.scrollTo(0, top); $('summary', sec).focus({ preventScroll: true }); }
 }
@@ -482,7 +497,8 @@ async function load() {
     const r = await fetch('/data/list.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error(r.status);
     const data = await r.json();
-    items = data.items.map((it, i) => Object.assign({ i }, it));
+    const day = today();
+    items = data.items.map((it, i) => Object.assign({ i }, it)).filter(it => !upcoming(it, day)); // an unreleased film waits for its release day
     byId = new Map(items.map(it => [it.id, it]));
     franchises = data.franchises || []; frOf = new Map();
     franchises.forEach(f => frIds(f).forEach(id => { if (!frOf.has(id)) frOf.set(id, []); frOf.get(id).push(f); }));
@@ -491,12 +507,13 @@ async function load() {
     panel.innerHTML = '<div class="state"><p>The list did not load. Check your connection and try again.</p><button class="btn" type="button" data-retry>Try again</button></div>';
     return;
   }
-  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = t === 'franchises' ? franchises.length : items.filter(TABS[t].has).length; });
+  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = t === 'franchises' ? franchises.filter(f => f.link || frIds(f).some(id => byId.has(id))).length : items.filter(TABS[t].has).length; });
   q.placeholder = `Search ${items.length} titles`;
   paintNow();
   const m = /^#t\/(.+)$/.exec(location.hash), h = location.hash.slice(1);
   if (m && byId.has(decodeURIComponent(m[1]))) setTab(tabOf(byId.get(decodeURIComponent(m[1]))));
   else if (TABS[h]) setTab(h);
+  else if (h === 'films') setTab('franchises'); // the Movies tab (19 Dec 2026 only) became part of Franchises
   const fm = /^#f\/(.+)$/.exec(location.hash);
   if (fm) { showFranchise(decodeURIComponent(fm[1])); return; }
   render();
@@ -506,24 +523,72 @@ load();
 
 /* ---------- export: copy the list into another site (formats in exporters.js) ---------- */
 const xp = $('[data-xp]'), xf = $('[data-xp-form]'), xsum = $('[data-xp-sum]'), xgo = $('[data-xp-go]');
-const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', films: 'Movies', web: 'Web series', franchises: 'Franchises', ongoing: 'Ongoing', next: 'To watch' };
+const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', web: 'Web series', franchises: 'Franchises', ongoing: 'Ongoing', next: 'To watch' };
 $('[data-xp-fmts]').innerHTML = Object.entries(XFORMATS).map(([k, f], n) => `<label class="xp-opt"><input type="radio" name="fmt" value="${k}"${n ? '' : ' checked'}><span><b>${esc(f.label)}</b><small>${esc(f.where)}</small></span></label>`).join('');
+// "Pick franchises or titles" (Harsh, 19 Dec 2026): tick whole franchises, or open one and tick single titles.
+const picked = new Set(), xpPick = $('[data-xp-pick]'), xpTree = $('[data-xp-tree]');
+function shelves() { // franchises with titles on the site, as the tab shows them: by group, A to Z
+  return Object.keys(FR_GROUPS).flatMap(g => franchises.filter(f => !f.link && frGroup(f) === g).sort((x, y) => sortKey(x.name).localeCompare(sortKey(y.name))))
+    .map(f => [f, frIds(f).filter(id => byId.has(id))]).filter(([, ids]) => ids.length);
+}
 function scopeList(v) {
   if (v === 'all') return items;
   if (v === 'tab') return items.filter(TABS[state.tab].has);
-  const f = franchises.find(x => 'fr:' + x.id === v);
-  return f ? frIds(f).map(id => byId.get(id)).filter(Boolean) : [];
+  return v === 'pick' ? items.filter(it => picked.has(it.id)) : [];
 }
 function fillScope(pre) {
   const opts = [['all', `Everything (${items.length} titles)`]];
   if (state.tab !== 'franchises') opts.push(['tab', `This tab: ${TAB_NAME[state.tab]} (${items.filter(TABS[state.tab].has).length})`]);
-  franchises.filter(f => !f.link).forEach(f => opts.push(['fr:' + f.id, `Franchise: ${f.name} (${frIds(f).filter(id => byId.has(id)).length})`]));
+  opts.push(['pick', 'Pick franchises or titles']);
   const sel = xf.elements.scope;
   sel.innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
-  sel.value = opts.some(o => o[0] === pre) ? pre : state.tab !== 'franchises' ? 'tab' : 'all';
+  picked.clear();
+  const f = /^fr:/.test(pre || '') && franchises.find(x => x.id === pre.slice(3));
+  if (f) frIds(f).forEach(id => { if (byId.has(id)) picked.add(id); });
+  sel.value = f || state.tab === 'franchises' ? 'pick' : 'tab';
+  drawPick(f ? f.id : null);
+}
+function drawPick(openId) {
+  xpPick.hidden = xf.elements.scope.value !== 'pick';
+  if (xpPick.hidden) return;
+  let html = '', g0 = null;
+  shelves().forEach(([f, ids]) => {
+    const g = frGroup(f), open = f.id === openId, n = ids.length;
+    if (g !== g0) { html += (g0 ? '</ul>' : '') + `<h3 class="xp-gh">${esc(FR_GROUPS[g])}</h3><ul class="xp-fs">`; g0 = g; }
+    html += `<li class="xp-f"><span class="xp-frow"><label><input type="checkbox" data-xf="${esc(f.id)}"><span>${esc(f.name)}</span></label>`
+      + `<button class="btn xp-more" type="button" aria-expanded="${open}" aria-controls="xpt-${esc(f.id)}" aria-label="Pick single titles from ${esc(f.name)} (${n})">${n} ${n === 1 ? 'title' : 'titles'}</button></span>`
+      + `<ul class="xp-ts" id="xpt-${esc(f.id)}"${open ? '' : ' hidden'}>` + ids.map(id => { const it = byId.get(id), y = released(it).slice(0, 4); return `<li><label><input type="checkbox" data-xt value="${esc(id)}"><span>${esc(it.title)}</span>${y < '9999' ? `<small>${y}</small>` : ''}</label></li>`; }).join('') + '</ul></li>';
+  });
+  xpTree.innerHTML = html + (g0 ? '</ul>' : '');
+  syncPick();
+}
+function syncPick() { // a franchise is ticked when all its titles are, half-ticked when some are; a title in two franchises counts in both
+  $$('input[data-xt]', xpTree).forEach(c => { c.checked = picked.has(c.value); });
+  $$('input[data-xf]', xpTree).forEach(c => {
+    const ids = $$('input[data-xt]', c.closest('.xp-f')).map(x => x.value), n = ids.filter(id => picked.has(id)).length;
+    c.checked = n > 0 && n === ids.length; c.indeterminate = n > 0 && n < ids.length;
+  });
+}
+xpTree.addEventListener('change', e => {
+  const c = e.target;
+  if (c.matches('[data-xf]')) $$('input[data-xt]', c.closest('.xp-f')).forEach(x => { if (c.checked) picked.add(x.value); else picked.delete(x.value); });
+  else if (c.matches('[data-xt]')) { if (c.checked) picked.add(c.value); else picked.delete(c.value); }
+  syncPick(); fitFormat(); xpBuild();
+});
+xpTree.addEventListener('click', e => {
+  const b = e.target.closest('.xp-more'); if (!b) return;
+  const open = b.getAttribute('aria-expanded') !== 'true';
+  b.setAttribute('aria-expanded', String(open)); document.getElementById(b.getAttribute('aria-controls')).hidden = !open;
+});
+$('[data-xp-all]').addEventListener('click', () => { shelves().forEach(([, ids]) => ids.forEach(id => picked.add(id))); syncPick(); fitFormat(); xpBuild(); });
+$('[data-xp-none]').addEventListener('click', () => { picked.clear(); syncPick(); xpBuild(); });
+function pickName() { // one whole franchise names the file after itself
+  const one = shelves().find(([, ids]) => ids.length === picked.size && ids.every(id => picked.has(id)));
+  return one ? one[0].id : 'picked';
 }
 function xpBuild() {
   const v = xf.elements.scope.value;
+  if (v === 'pick' && !picked.size) { xsum.textContent = 'Tick a franchise, or press its title count and tick single titles.'; xgo.disabled = true; return { count: 0 }; }
   const frNames = new Map([...frOf].map(([id, fs]) => [id, fs.map(f => f.name)]));
   const r = buildExport(xf.elements.fmt.value, scopeList(v), { plan: xf.elements.as.value === 'plan', franchises, frNames, all: v === 'all' });
   xsum.textContent = r.count ? `${r.count} ${r.count === 1 ? 'title' : 'titles'} in the file.` + (r.left.length ? ' Left out: ' + r.left.join('; ') + '.' : '')
@@ -535,15 +600,19 @@ function xpBuild() {
 function fitFormat() {
   const v = xf.elements.scope.value, list = scopeList(v), plan = xf.elements.as.value === 'plan';
   const count = k => buildExport(k, list, { plan, franchises, frNames: new Map(), all: v === 'all' }).count;
-  if (count(xf.elements.fmt.value)) return;
+  if (!list.length || count(xf.elements.fmt.value)) return;
   const k = Object.keys(XFORMATS).find(count);
   if (k) xf.elements.fmt.value = k;
 }
-xf.addEventListener('change', e => { if (e.target.name === 'scope') fitFormat(); xpBuild(); });
+xf.addEventListener('change', e => {
+  if (xpTree.contains(e.target)) return; // the pick list has its own handler
+  if (e.target.name === 'scope') { drawPick(null); fitFormat(); }
+  xpBuild();
+});
 xf.addEventListener('submit', e => {
   e.preventDefault();
   const r = xpBuild(); if (!r.count) return;
-  const v = xf.elements.scope.value, name = v === 'all' ? 'everything' : v === 'tab' ? slug(TAB_NAME[state.tab]) : v.slice(3);
+  const v = xf.elements.scope.value, name = v === 'all' ? 'everything' : v === 'tab' ? slug(TAB_NAME[state.tab]) : pickName();
   download(`binge-log-${name}-${xf.elements.fmt.value}.${r.ext}`, r.type, r.text);
   xsum.textContent = 'Downloaded. ' + xsum.textContent;
 });

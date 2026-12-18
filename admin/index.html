@@ -12,9 +12,9 @@
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="stylesheet" href="/assets/style.css?v=5">
-<link rel="stylesheet" href="/assets/admin.css?v=5">
-<script type="module" src="/assets/admin.js?v=7"></script>
+<link rel="stylesheet" href="/assets/style.css?v=6">
+<link rel="stylesheet" href="/assets/admin.css?v=6">
+<script type="module" src="/assets/admin.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -88,20 +88,20 @@
         <p class="err" id="f-to-err" hidden>The finish date is before the start date.</p></div>
     </div>
     <div class="field"><label for="f-note">Note <span class="opt">(optional, for example Season 1 or 12 episodes)</span></label><input id="f-note" name="note" maxlength="120" autocomplete="off"></div>
-    <div class="field"><label for="f-fr">Franchise <span class="opt">(optional)</span></label><select id="f-fr" name="fr" aria-describedby="f-fr-help"><option value="">None</option></select>
+    <div class="field"><label for="f-fr">Franchise <span class="opt">(a movie needs one)</span></label><select id="f-fr" name="fr" aria-describedby="f-fr-help"><option value="">None</option></select>
       <p class="help" id="f-fr-help" data-fr-help></p></div>
     <div class="fb-actions"><button class="btn btn-main" type="submit" data-save>Add to Binge Log</button><button class="btn" type="button" data-clear>Clear</button><p class="form-status" role="status" aria-live="polite" data-status></p></div>
   </form>
 
   <section class="adm-card adm-fr" aria-labelledby="fr-h">
     <h2 id="fr-h">Franchises</h2>
-    <p class="help">Your own shelves. Name them, split them into sections, and put in any titles from any tab, in the order you want them watched. A title can sit in several. On the site, Watch order follows the order here and Release order sorts each section by date.</p>
+    <p class="help">Your own shelves. Each sits in a group (Marvel, DC, Animated, Hollywood and so on, like the Web series groups); on the site every group lists its franchises A to Z. Split a franchise into sections and put in any titles from any tab, in the order you want them watched. A title can sit in several. Watch order follows the order here; Release order sorts each section by date. Movies show on the site only inside a franchise.</p>
     <div class="adm-fr-pick"><label class="sel"><span>Edit</span><select data-fr-pick aria-label="Franchise to edit"></select></label><button class="btn" type="button" data-fr-new>New franchise</button></div>
     <div class="adm-fr-ed" data-fr-ed hidden>
       <div class="field"><label for="fr-name">Name</label><input id="fr-name" data-fr-name maxlength="80" autocomplete="off" aria-describedby="fr-name-err"><p class="err" id="fr-name-err" hidden>Name the franchise.</p></div>
       <div class="field"><label for="fr-link">Link <span class="opt">(optional)</span></label><input id="fr-link" data-fr-link type="url" inputmode="url" placeholder="https://" autocomplete="off" spellcheck="false" aria-describedby="fr-link-help"><p class="help" id="fr-link-help">With a link, the franchise is a card that opens that site, like Marvel, and holds no titles.</p></div>
       <div class="field" data-fr-notebox hidden><label for="fr-note">Line under the name <span class="opt">(optional)</span></label><input id="fr-note" data-fr-note maxlength="160" autocomplete="off"></div>
-      <p class="fe-pos"><span data-fr-pos></span><button class="btn" type="button" data-fr-up>Move up</button><button class="btn" type="button" data-fr-down>Move down</button></p>
+      <div class="field"><label for="fr-group">Group</label><select id="fr-group" data-fr-group aria-describedby="fr-group-err"></select><p class="err" id="fr-group-err" hidden>Pick a group.</p></div>
       <div class="fe-secs" data-fr-secs></div>
       <p><button class="btn" type="button" data-fr-addsec>Add a section</button></p>
       <div class="fb-actions"><button class="btn btn-main" type="button" data-fr-save>Save franchise</button><button class="btn" type="button" data-fr-reset>Undo changes</button><button class="btn" type="button" data-fr-del>Delete franchise</button><p class="form-status" role="status" aria-live="polite" data-fr-status></p></div>

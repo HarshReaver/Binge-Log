@@ -2,8 +2,8 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds } from './shared.js?v=5';
-import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=1';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup, upcoming, parts, fmt } from './shared.js?v=6';
+import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=2';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -537,6 +537,9 @@ form.addEventListener('submit', async e => {
   if (was && was.mark) it.mark = was.mark;
 
   const frTarget = F.fr.value; // "franchise-id|section path", or empty
+  if (kind === 'film' && !frTarget && !(was && frPlaces(was.id).length)) { // no Movies tab: a film shows only inside a franchise (Harsh, 19 Dec 2026)
+    say(fstatus, 'A movie shows on the site only inside a franchise. Pick one under Franchise, or make the franchise first under Franchises.', 'bad'); F.fr.focus(); return;
+  }
   saveBtn.disabled = true;
   let files = [], later = false;
   try {
@@ -559,7 +562,7 @@ form.addEventListener('submit', async e => {
       const f = $('[data-file]').files[0];
       if (!f) throw new Error('Choose an image file first, or pick another option.');
       say(fstatus, 'Making the poster...');
-      const p = await makePoster(it.id, f); it.poster = p.name; files = p.files;
+      const p = await makePoster(it.id, f); it.poster = p.name; files = p.files; it.posterFrom = 'own'; // his own image: the site credits no source for it
       if (was && was.info) it.info = was.info;
     }
     say(fstatus, 'Saving to GitHub...');
@@ -589,7 +592,8 @@ function rowHTML(it) {
   const src = made.get(it.id) || posterSrc(it, true);
   const pic = it.poster ? `<img class="thumb" src="${esc(src)}" width="40" height="60" alt="" loading="lazy" data-letter="${esc(letter(it.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(it.title))}</span>`;
   const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
-    !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null].filter(Boolean).join(' · ');
+    !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null,
+    upcoming(it) ? `out ${fmt(parts(it.info.released))}: hidden on the site until that day` : null].filter(Boolean).join(' · ');
   const acts = [`<button class="btn" type="button" data-act="edit">Edit</button>`];
   if (it.status === 'next') acts.push(`<button class="btn" type="button" data-act="start">Start watching</button>`);
   if (it.status === 'ongoing') acts.push(`<button class="btn" type="button" data-act="done">Mark finished</button>`);
@@ -682,7 +686,7 @@ function eachSec(secs, fn, depth = 0) { (secs || []).forEach(s => { fn(s, depth)
 function secOptions(f) {
   const out = [];
   const walk = (secs, path, names) => (secs || []).forEach((s, i) => {
-    const p = path.concat(i), n = names.concat(s.name || 'Untitled section');
+    const p = path.concat(i), n = names.concat(s.name || (secs.length === 1 && !path.length ? f.name : 'Untitled section')); // a plain list is just the franchise
     out.push([p.join('.'), n.join(' › ')]);
     walk(s.sections, p, n);
   });
@@ -709,8 +713,8 @@ function frHelp(id) {
 }
 function fillFrSelect() {
   const sel = F.fr, keep = sel.value;
-  sel.innerHTML = '<option value="">None</option>' + (data.franchises || []).filter(f => !f.link && (f.sections || []).length).map(f =>
-    `<optgroup label="${esc(f.name)}">${secOptions(f).map(([p, n]) => `<option value="${esc(f.id + '|' + p)}">${esc(n)}</option>`).join('')}</optgroup>`).join('');
+  sel.innerHTML = '<option value="">None</option>' + inGroups((data.franchises || []).filter(f => !f.link && (f.sections || []).length)).flatMap(([g, fs]) => fs.map(f =>
+    `<optgroup label="${esc(FR_GROUPS[g] + ': ' + f.name)}">${secOptions(f).map(([p, n]) => `<option value="${esc(f.id + '|' + p)}">${esc(n)}</option>`).join('')}</optgroup>`)).join('');
   sel.value = keep;
   if (sel.value !== keep) sel.value = '';
 }
@@ -722,10 +726,12 @@ function refreshAll() {
 const frPick = $('[data-fr-pick]'), frEd = $('[data-fr-ed]'), frSecs = $('[data-fr-secs]'), frStatus = $('[data-fr-status]');
 let fe = null, feDirty = false; // a working copy of the franchise being edited, and whether it has unsaved changes
 const itemById = id => data.items.find(x => x.id === id);
+const byName = (a, b) => sortKey(a.name).localeCompare(sortKey(b.name));
+const inGroups = list => Object.keys(FR_GROUPS).map(g => [g, list.filter(f => frGroup(f) === g).sort(byName)]).filter(([, fs]) => fs.length);
 function renderFrPick() {
   const list = data.franchises || [];
   frPick.innerHTML = (fe && fe.isNew ? `<option value="">${esc(fe.name.trim() || 'New franchise')} (not saved yet)</option>` : '')
-    + list.map(f => `<option value="${esc(f.id)}">${esc(f.name)} ${f.link ? '(link)' : `(${frIds(f).length})`}</option>`).join('');
+    + inGroups(list).map(([g, fs]) => `<optgroup label="${esc(FR_GROUPS[g])}">${fs.map(f => `<option value="${esc(f.id)}">${esc(f.name)} ${f.link ? '(link)' : `(${frIds(f).length})`}</option>`).join('')}</optgroup>`).join('');
   frPick.value = fe ? (fe.isNew ? '' : fe.id) : '';
   frPick.disabled = !list.length && !fe;
 }
@@ -739,7 +745,8 @@ function openFr(id) { // the franchise with this id, else the first one
 }
 function fillFeTop() {
   $('[data-fr-name]').value = fe.name || ''; $('[data-fr-link]').value = fe.link || ''; $('[data-fr-note]').value = fe.note || '';
-  $('#fr-name-err').hidden = true; $('[data-fr-name]').setAttribute('aria-invalid', 'false');
+  $('[data-fr-group]').value = FR_GROUPS[fe.group] ? fe.group : '';
+  $('#fr-name-err').hidden = $('#fr-group-err').hidden = true; $('[data-fr-name]').setAttribute('aria-invalid', 'false'); $('[data-fr-group]').setAttribute('aria-invalid', 'false');
 }
 function feRow(id, path, i) {
   const x = itemById(id);
@@ -762,12 +769,10 @@ function feSec(s, path, depth, siblings) {
     + '</div>';
 }
 function renderSecs(focus) {
-  const link = !!(fe.link || '').trim(), n = (data.franchises || []).length + (fe.isNew ? 1 : 0);
+  const link = !!(fe.link || '').trim();
   frSecs.innerHTML = link ? '<p class="help">A link card holds no titles. Clear the link to give it sections.</p>' : (fe.sections || []).map((s, i) => feSec(s, String(i), 0, fe.sections.length)).join('');
   $('[data-fr-addsec]').hidden = link;
   $('[data-fr-notebox]').hidden = !link;
-  $('[data-fr-pos]').textContent = `Place on the Franchises tab: ${fe.pos + 1} of ${n}`;
-  $('[data-fr-up]').disabled = fe.pos <= 0; $('[data-fr-down]').disabled = fe.pos >= n - 1;
   $('[data-fr-del]').hidden = !!fe.isNew;
   if (focus) { const el = frSecs.querySelector(focus); if (el) el.focus(); }
 }
@@ -818,8 +823,8 @@ frSecs.addEventListener('click', async e => {
 $('[data-fr-name]').addEventListener('input', e => { fe.name = e.target.value; dirty(); if (fe.isNew) renderFrPick(); });
 $('[data-fr-note]').addEventListener('input', e => { fe.note = e.target.value; dirty(); });
 $('[data-fr-link]').addEventListener('input', e => { const had = !!(fe.link || '').trim(); fe.link = e.target.value; dirty(); if (had !== !!fe.link.trim()) renderSecs(); });
-$('[data-fr-up]').addEventListener('click', () => { fe.pos--; dirty(); renderSecs(); if ($('[data-fr-up]').disabled) $('[data-fr-down]').focus(); });
-$('[data-fr-down]').addEventListener('click', () => { fe.pos++; dirty(); renderSecs(); if ($('[data-fr-down]').disabled) $('[data-fr-up]').focus(); });
+$('[data-fr-group]').innerHTML = '<option value="">Pick a group</option>' + Object.entries(FR_GROUPS).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
+$('[data-fr-group]').addEventListener('change', e => { fe.group = e.target.value; dirty(); });
 $('[data-fr-addsec]').addEventListener('click', () => { fe.sections = fe.sections || []; fe.sections.push({ name: '', items: [] }); dirty(); renderSecs(`.fe-sec[data-path="${fe.sections.length - 1}"] .fe-name`); });
 async function leaveFe() {
   if (!fe || !feDirty) return true;
@@ -832,7 +837,7 @@ frPick.addEventListener('change', async () => {
 });
 $('[data-fr-new]').addEventListener('click', async () => {
   if (!(await leaveFe())) return;
-  fe = { id: '', name: '', sections: [{ name: '', items: [] }], isNew: true, pos: (data.franchises || []).length };
+  fe = { id: '', name: '', group: '', sections: [{ name: '', items: [] }], isNew: true, pos: (data.franchises || []).length };
   feDirty = false; frEd.hidden = false; fillFeTop(); renderSecs(); renderFrPick(); say(frStatus, '');
   $('[data-fr-name]').focus();
 });
@@ -840,7 +845,8 @@ $('[data-fr-reset]').addEventListener('click', () => { openFr(fe.isNew ? null : 
 function cleanFr() {
   const name = (fe.name || '').trim(), link = (fe.link || '').trim();
   if (!name) return { err: 'Name the franchise first.', field: 'name' };
-  const f = { id: fe.id, name };
+  if (!FR_GROUPS[fe.group]) return { err: 'Pick a group for it: the site lists franchises by group.', field: 'group' };
+  const f = { id: fe.id, name, group: fe.group };
   if (link) {
     if (!/^https:\/\/[^\s"<>]+$/.test(link)) return { err: 'The link must be a full address that starts with https://.', field: 'link' };
     f.link = link;
@@ -859,7 +865,8 @@ function cleanFr() {
 $('[data-fr-save]').addEventListener('click', async () => {
   const r = cleanFr(), nameEl = $('[data-fr-name]'), btn = $('[data-fr-save]');
   nameEl.setAttribute('aria-invalid', String(r.field === 'name')); $('#fr-name-err').hidden = r.field !== 'name';
-  if (r.err) { say(frStatus, r.err, 'bad'); if (r.field) $(r.field === 'name' ? '[data-fr-name]' : '[data-fr-link]').focus(); return; }
+  $('[data-fr-group]').setAttribute('aria-invalid', String(r.field === 'group')); $('#fr-group-err').hidden = r.field !== 'group';
+  if (r.err) { say(frStatus, r.err, 'bad'); if (r.field) $({ name: '[data-fr-name]', group: '[data-fr-group]', link: '[data-fr-link]' }[r.field]).focus(); return; }
   const f = r.f, wasNew = fe.isNew, pos = fe.pos;
   if (wasNew) { const base = slug(f.name) || 'franchise'; let id = base, n = 2; while ((data.franchises || []).some(x => x.id === id)) id = `${base}-${n++}`; f.id = id; }
   btn.disabled = true; say(frStatus, 'Saving to GitHub...');
@@ -1013,7 +1020,9 @@ function showImport(cands, frs) {
   $('[data-im-frtext]').textContent = `Also add its ${imFrs.length} franchise${imFrs.length > 1 ? 's' : ''}, with the titles that end up on Binge Log (a name you already use is skipped)`;
   $('[data-im-setall]').value = '';
   imOut.hidden = false; imCount();
-  say(imStatus, `Read ${cands.length} title${cands.length === 1 ? '' : 's'} from ${imFrom}` + (dropped ? `. ${dropped} dropped title${dropped > 1 ? 's were' : ' was'} left out: Binge Log has no dropped list.` : '.'), 'good');
+  const inFr = new Set(imFrs.flatMap(f => (f && f.sections ? frIds(f) : []))), loose = imCands.filter(c => !c.match && c.kind === 'film' && !inFr.has(c.id)).length;
+  say(imStatus, `Read ${cands.length} title${cands.length === 1 ? '' : 's'} from ${imFrom}` + (dropped ? `. ${dropped} dropped title${dropped > 1 ? 's were' : ' was'} left out: Binge Log has no dropped list.` : '.')
+    + (loose ? ` ${loose} new ${loose > 1 ? 'movies are' : 'movie is'} in no franchise: the site shows ${loose > 1 ? 'them' : 'it'} only in search until you put ${loose > 1 ? 'them' : 'it'} in one.` : ''), 'good');
 }
 $('[data-im-read]').addEventListener('click', async () => {
   const s = imSrc(), file = imFile.files[0], user = $('[data-im-user]').value.trim(), btn = $('[data-im-read]');
@@ -1088,6 +1097,7 @@ $('[data-im-add]').addEventListener('click', async () => {
           const base = slug(f.id || f.name) || 'franchise'; let id = base, n = 2;
           while (list.franchises.some(x => x.id === id)) id = `${base}-${n++}`;
           const nf = { id, name: f.name.trim().slice(0, 80) };
+          if (FR_GROUPS[f.group]) nf.group = f.group;
           if (f.link) { if (typeof f.link !== 'string' || !/^https:\/\/[^\s"<>]+$/.test(f.link)) return; nf.link = f.link; if (typeof f.note === 'string' && f.note) nf.note = f.note.slice(0, 160); }
           else { nf.sections = map(f.sections); if (!frIds(nf).length) return; }
           list.franchises.push(nf); addedFr++;
