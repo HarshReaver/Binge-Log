@@ -4627,6 +4627,3007 @@
     ]
    },
    "poster": "next-anime-mushi-shi.webp"
+  },
+  {
+   "id": "film-transformers",
+   "title": "Transformers",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0418279",
+    "name": "Transformers",
+    "year": 2007,
+    "tmdb": 1858,
+    "released": "2007-06-12",
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-transformers.webp"
+  },
+  {
+   "id": "film-transformers-revenge-of-the-fallen",
+   "title": "Transformers: Revenge of the Fallen",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1055369",
+    "name": "Transformers: Revenge of the Fallen",
+    "year": 2009,
+    "tmdb": 8373,
+    "released": "2009-06-19",
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-transformers-revenge-of-the-fallen.webp"
+  },
+  {
+   "id": "film-transformers-dark-of-the-moon",
+   "title": "Transformers: Dark of the Moon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1399103",
+    "name": "Transformers: Dark of the Moon",
+    "year": 2011,
+    "tmdb": 38356,
+    "released": "2011-06-23",
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-transformers-dark-of-the-moon.webp"
+  },
+  {
+   "id": "film-transformers-age-of-extinction",
+   "title": "Transformers: Age of Extinction",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2109248",
+    "name": "Transformers: Age of Extinction",
+    "year": 2014,
+    "tmdb": 91314,
+    "released": "2014-06-19",
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-transformers-age-of-extinction.webp"
+  },
+  {
+   "id": "film-transformers-the-last-knight",
+   "title": "Transformers: The Last Knight",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3371366",
+    "name": "Transformers: The Last Knight",
+    "year": 2017,
+    "tmdb": 335988,
+    "released": "2017-06-21",
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-transformers-the-last-knight.webp"
+  },
+  {
+   "id": "film-bumblebee",
+   "title": "Bumblebee",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4701182",
+    "name": "Bumblebee",
+    "year": 2018,
+    "tmdb": 424783,
+    "released": "2018-12-20",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-bumblebee.webp"
+  },
+  {
+   "id": "film-transformers-rise-of-the-beasts",
+   "title": "Transformers: Rise of the Beasts",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5090568",
+    "name": "Transformers: Rise of the Beasts",
+    "year": 2023,
+    "tmdb": 667538,
+    "released": "2023-06-07",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-transformers-rise-of-the-beasts.webp"
+  },
+  {
+   "id": "film-the-lord-of-the-rings-the-fellowship-of-the-ring",
+   "title": "The Lord of the Rings: The Fellowship of the Ring",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120737",
+    "name": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "tmdb": 120,
+    "released": "2001-12-19",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-the-lord-of-the-rings-the-fellowship-of-the-ring.webp"
+  },
+  {
+   "id": "film-the-lord-of-the-rings-the-two-towers",
+   "title": "The Lord of the Rings: The Two Towers",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0167261",
+    "name": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "tmdb": 121,
+    "released": "2002-12-05",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-the-lord-of-the-rings-the-two-towers.webp"
+  },
+  {
+   "id": "film-the-lord-of-the-rings-the-return-of-the-king",
+   "title": "The Lord of the Rings: The Return of the King",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0167260",
+    "name": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "tmdb": 122,
+    "released": "2003-12-01",
+    "genres": [
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-the-lord-of-the-rings-the-return-of-the-king.webp"
+  },
+  {
+   "id": "film-batman-begins",
+   "title": "Batman Begins",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0372784",
+    "name": "Batman Begins",
+    "year": 2005,
+    "tmdb": 272,
+    "released": "2005-06-15",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Thriller"
+    ]
+   },
+   "poster": "film-batman-begins.webp"
+  },
+  {
+   "id": "film-the-dark-knight",
+   "title": "The Dark Knight",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0468569",
+    "name": "The Dark Knight",
+    "year": 2008,
+    "tmdb": 155,
+    "released": "2008-07-18",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-the-dark-knight.webp"
+  },
+  {
+   "id": "film-the-dark-knight-rises",
+   "title": "The Dark Knight Rises",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1345836",
+    "name": "The Dark Knight Rises",
+    "year": 2012,
+    "tmdb": 49026,
+    "released": "2012-07-20",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-the-dark-knight-rises.webp"
+  },
+  {
+   "id": "film-the-batman",
+   "title": "The Batman",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1877830",
+    "name": "The Batman",
+    "year": 2022,
+    "tmdb": 414906,
+    "released": "2022-02-23",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-the-batman.webp"
+  },
+  {
+   "id": "film-man-of-steel",
+   "title": "Man of Steel",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0770828",
+    "name": "Man of Steel",
+    "year": 2013,
+    "tmdb": 49521,
+    "released": "2013-06-10",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-man-of-steel.webp"
+  },
+  {
+   "id": "film-batman-v-superman-dawn-of-justice",
+   "title": "Batman v Superman: Dawn of Justice",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2975590",
+    "name": "Batman v Superman: Dawn of Justice",
+    "year": 2016,
+    "tmdb": 209112,
+    "released": "2016-03-23",
+    "genres": [
+     "Superhero"
+    ]
+   },
+   "poster": "film-batman-v-superman-dawn-of-justice.webp"
+  },
+  {
+   "id": "film-suicide-squad",
+   "title": "Suicide Squad",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1386697",
+    "name": "Suicide Squad",
+    "year": 2016,
+    "tmdb": 297761,
+    "released": "2016-08-03",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-suicide-squad.webp"
+  },
+  {
+   "id": "film-wonder-woman",
+   "title": "Wonder Woman",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0451279",
+    "name": "Wonder Woman",
+    "year": 2017,
+    "tmdb": 297762,
+    "released": "2017-06-01",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-wonder-woman.webp"
+  },
+  {
+   "id": "film-justice-league",
+   "title": "Justice League",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0974015",
+    "name": "Justice League",
+    "year": 2017,
+    "tmdb": 141052,
+    "released": "2017-11-15",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-justice-league.webp"
+  },
+  {
+   "id": "film-zack-snyder-s-justice-league",
+   "title": "Zack Snyder's Justice League",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12361974",
+    "name": "Zack Snyder's Justice League",
+    "year": 2021,
+    "tmdb": 791373,
+    "released": "2021-03-18",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-zack-snyder-s-justice-league.webp"
+  },
+  {
+   "id": "film-aquaman",
+   "title": "Aquaman",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1477834",
+    "name": "Aquaman",
+    "year": 2018,
+    "tmdb": 297802,
+    "released": "2018-11-26",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-aquaman.webp"
+  },
+  {
+   "id": "film-wonder-woman-1984",
+   "title": "Wonder Woman 1984",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7126948",
+    "name": "Wonder Woman 1984",
+    "year": 2020,
+    "tmdb": 464052,
+    "released": "2020-12-25",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-wonder-woman-1984.webp"
+  },
+  {
+   "id": "film-joker",
+   "title": "Joker",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7286456",
+    "name": "Joker",
+    "year": 2019,
+    "tmdb": 475557,
+    "released": "2019-08-31",
+    "genres": [
+     "Thriller",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-joker.webp"
+  },
+  {
+   "id": "film-superman",
+   "title": "Superman",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5950044",
+    "name": "Superman",
+    "year": 2025,
+    "tmdb": 1061474,
+    "released": "2025-07-09",
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-superman.webp"
+  },
+  {
+   "id": "film-casino-royale",
+   "title": "Casino Royale",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0381061",
+    "name": "Casino Royale",
+    "year": 2006,
+    "tmdb": 36557,
+    "released": "2006-11-14",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-casino-royale.webp"
+  },
+  {
+   "id": "film-quantum-of-solace",
+   "title": "Quantum of Solace",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0830515",
+    "name": "Quantum of Solace",
+    "year": 2008,
+    "tmdb": 10764,
+    "released": "2008-10-29",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Spy"
+    ]
+   },
+   "poster": "film-quantum-of-solace.webp"
+  },
+  {
+   "id": "film-skyfall",
+   "title": "Skyfall",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1074638",
+    "name": "Skyfall",
+    "year": 2012,
+    "tmdb": 37724,
+    "released": "2012-10-23",
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-skyfall.webp"
+  },
+  {
+   "id": "film-spectre",
+   "title": "Spectre",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2379713",
+    "name": "Spectre",
+    "year": 2015,
+    "tmdb": 206647,
+    "released": "2015-10-26",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-spectre.webp"
+  },
+  {
+   "id": "film-no-time-to-die",
+   "title": "No Time to Die",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2382320",
+    "name": "No Time to Die",
+    "year": 2021,
+    "tmdb": 370172,
+    "released": "2021-09-28",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-no-time-to-die.webp"
+  },
+  {
+   "id": "film-kong-skull-island",
+   "title": "Kong: Skull Island",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3731562",
+    "name": "Kong: Skull Island",
+    "year": 2017,
+    "tmdb": 293167,
+    "released": "2017-03-09",
+    "genres": [
+     "Action",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-kong-skull-island.webp"
+  },
+  {
+   "id": "film-godzilla",
+   "title": "Godzilla",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0831387",
+    "name": "Godzilla",
+    "year": 2014,
+    "tmdb": 124905,
+    "released": "2014-05-14",
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Monster"
+    ]
+   },
+   "poster": "film-godzilla.webp"
+  },
+  {
+   "id": "film-godzilla-king-of-the-monsters",
+   "title": "Godzilla: King of the Monsters",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3741700",
+    "name": "Godzilla: King of the Monsters",
+    "year": 2019,
+    "tmdb": 373571,
+    "released": "2019-05-13",
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Monster"
+    ]
+   },
+   "poster": "film-godzilla-king-of-the-monsters.webp"
+  },
+  {
+   "id": "film-godzilla-vs-kong",
+   "title": "Godzilla vs. Kong",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5034838",
+    "name": "Godzilla vs. Kong",
+    "year": 2021,
+    "tmdb": 399566,
+    "released": "2021-03-31",
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Thriller",
+     "Monster"
+    ]
+   },
+   "poster": "film-godzilla-vs-kong.webp"
+  },
+  {
+   "id": "film-godzilla-x-kong-the-new-empire",
+   "title": "Godzilla x Kong: The New Empire",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt14539740",
+    "name": "Godzilla X Kong: The New Empire",
+    "year": 2024,
+    "tmdb": 823464,
+    "released": "2024-03-27",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-godzilla-x-kong-the-new-empire.webp",
+   "posterFrom": "wikipedia"
+  },
+  {
+   "id": "film-king-kong",
+   "title": "King Kong",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0360717",
+    "name": "King Kong",
+    "year": 2005,
+    "tmdb": 254,
+    "released": "2005-12-14",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-king-kong.webp"
+  },
+  {
+   "id": "film-godzilla-minus-one",
+   "title": "Godzilla Minus One",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt23289160",
+    "name": "Godzilla Minus One",
+    "year": 2023,
+    "tmdb": 940721,
+    "released": "2023-11-01",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-godzilla-minus-one.webp"
+  },
+  {
+   "id": "film-the-conjuring",
+   "title": "The Conjuring",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1457767",
+    "name": "The Conjuring",
+    "year": 2013,
+    "tmdb": 138843,
+    "released": "2013-06-08",
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-conjuring.webp"
+  },
+  {
+   "id": "film-the-conjuring-2",
+   "title": "The Conjuring 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3065204",
+    "name": "The Conjuring 2",
+    "year": 2016,
+    "tmdb": 259693,
+    "released": "2016-06-09",
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-conjuring-2.webp"
+  },
+  {
+   "id": "film-the-conjuring-the-devil-made-me-do-it",
+   "title": "The Conjuring: The Devil Made Me Do It",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7069210",
+    "name": "The Conjuring: The Devil Made Me Do It",
+    "year": 2021,
+    "tmdb": 423108,
+    "released": "2021-06-01",
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Mystery"
+    ]
+   },
+   "poster": "film-the-conjuring-the-devil-made-me-do-it.webp"
+  },
+  {
+   "id": "film-the-conjuring-last-rites",
+   "title": "The Conjuring: Last Rites",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22898462",
+    "name": "The Conjuring: Last Rites",
+    "year": 2025,
+    "tmdb": 1038392,
+    "released": "2025-09-04",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-the-conjuring-last-rites.webp"
+  },
+  {
+   "id": "film-annabelle-creation",
+   "title": "Annabelle: Creation",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5140878",
+    "name": "Annabelle: Creation",
+    "year": 2017,
+    "tmdb": 396422,
+    "released": "2017-08-10",
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Mystery",
+     "Drama"
+    ]
+   },
+   "poster": "film-annabelle-creation.webp"
+  },
+  {
+   "id": "film-annabelle",
+   "title": "Annabelle",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3322940",
+    "name": "Annabelle",
+    "year": 2014,
+    "tmdb": 250546,
+    "released": "2014-01-01",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-annabelle.webp"
+  },
+  {
+   "id": "film-annabelle-comes-home",
+   "title": "Annabelle Comes Home",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8350360",
+    "name": "Annabelle Comes Home",
+    "year": 2019,
+    "tmdb": 521029,
+    "released": "2019-06-26",
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Mystery",
+     "Drama"
+    ]
+   },
+   "poster": "film-annabelle-comes-home.webp"
+  },
+  {
+   "id": "film-the-nun",
+   "title": "The Nun",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5814060",
+    "name": "The Nun",
+    "year": 2018,
+    "tmdb": 439079,
+    "released": "2018-09-06",
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-nun.webp"
+  },
+  {
+   "id": "film-the-nun-ii",
+   "title": "The Nun II",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10160976",
+    "name": "The Nun II",
+    "year": 2023,
+    "tmdb": 968051,
+    "released": "2023-09-07",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-the-nun-ii.webp"
+  },
+  {
+   "id": "film-the-curse-of-la-llorona",
+   "title": "The Curse of La Llorona",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4913966",
+    "name": "The Curse of La Llorona",
+    "year": 2019,
+    "tmdb": 480414,
+    "released": "2019-04-18",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-the-curse-of-la-llorona.webp"
+  },
+  {
+   "id": "film-furious-7",
+   "title": "Furious 7",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2820852",
+    "name": "Furious 7",
+    "year": 2015,
+    "tmdb": 168259,
+    "released": "2015-03-26",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-furious-7.webp"
+  },
+  {
+   "id": "film-the-fate-of-the-furious",
+   "title": "The Fate of the Furious",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4630562",
+    "name": "The Fate of the Furious",
+    "year": 2017,
+    "tmdb": 337339,
+    "released": "2017-04-14",
+    "genres": [
+     "Action",
+     "Crime"
+    ]
+   },
+   "poster": "film-the-fate-of-the-furious.webp"
+  },
+  {
+   "id": "film-f9",
+   "title": "F9",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5433138",
+    "name": "F9: The Fast Saga",
+    "year": 2021,
+    "tmdb": 385128,
+    "released": "2021-06-24",
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-f9.webp"
+  },
+  {
+   "id": "film-fast-x",
+   "title": "Fast X",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5433140",
+    "name": "Fast X",
+    "year": 2023,
+    "tmdb": 385687,
+    "released": "2023-05-17",
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-fast-x.webp"
+  },
+  {
+   "id": "film-fast-furious-presents-hobbs-shaw",
+   "title": "Fast & Furious Presents: Hobbs & Shaw",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6806448",
+    "name": "Fast & Furious Presents: Hobbs & Shaw",
+    "year": 2019,
+    "tmdb": 384018,
+    "released": "2019-08-01",
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-fast-furious-presents-hobbs-shaw.webp"
+  },
+  {
+   "id": "film-shrek",
+   "title": "Shrek",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0126029",
+    "name": "Shrek",
+    "year": 2001,
+    "tmdb": 808,
+    "released": "2001-01-01",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-shrek.webp"
+  },
+  {
+   "id": "film-shrek-2",
+   "title": "Shrek 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0298148",
+    "name": "Shrek 2",
+    "year": 2004,
+    "tmdb": 809,
+    "released": "2004-05-15",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-shrek-2.webp"
+  },
+  {
+   "id": "film-shrek-the-third",
+   "title": "Shrek the Third",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0413267",
+    "name": "Shrek the Third",
+    "year": 2007,
+    "tmdb": 810,
+    "released": "2007-05-06",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-shrek-the-third.webp"
+  },
+  {
+   "id": "film-shrek-forever-after",
+   "title": "Shrek Forever After",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0892791",
+    "name": "Shrek Forever After",
+    "year": 2010,
+    "tmdb": 10192,
+    "released": "2010-04-21",
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-shrek-forever-after.webp"
+  },
+  {
+   "id": "film-puss-in-boots",
+   "title": "Puss in Boots",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0448694",
+    "name": "Puss in Boots",
+    "year": 2011,
+    "tmdb": 417859,
+    "released": "2011-10-23",
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-puss-in-boots.webp"
+  },
+  {
+   "id": "film-puss-in-boots-the-last-wish",
+   "title": "Puss in Boots: The Last Wish",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3915174",
+    "name": "Puss in Boots: The Last Wish",
+    "year": 2022,
+    "tmdb": 315162,
+    "released": "2022-12-07",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-puss-in-boots-the-last-wish.webp"
+  },
+  {
+   "id": "film-how-to-train-your-dragon",
+   "title": "How to Train Your Dragon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0892769",
+    "name": "How to Train Your Dragon",
+    "year": 2010,
+    "tmdb": 10191,
+    "released": "2010-03-18",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-how-to-train-your-dragon.webp"
+  },
+  {
+   "id": "film-how-to-train-your-dragon-2",
+   "title": "How to Train Your Dragon 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1646971",
+    "name": "How to Train Your Dragon 2",
+    "year": 2014,
+    "tmdb": 82702,
+    "released": "2014-01-01",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-how-to-train-your-dragon-2.webp"
+  },
+  {
+   "id": "film-how-to-train-your-dragon-the-hidden-world",
+   "title": "How to Train Your Dragon: The Hidden World",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2386490",
+    "name": "How to Train Your Dragon: The Hidden World",
+    "year": 2019,
+    "tmdb": 166428,
+    "released": "2019-02-01",
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Family",
+     "Monster"
+    ]
+   },
+   "poster": "film-how-to-train-your-dragon-the-hidden-world.webp"
+  },
+  {
+   "id": "film-the-lion-king",
+   "title": "The Lion King",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0110357",
+    "name": "The Lion King",
+    "year": 1994,
+    "tmdb": 8587,
+    "released": "1994-06-15",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Family",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-lion-king.webp"
+  },
+  {
+   "id": "film-the-lion-king-2019",
+   "title": "The Lion King",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6105098",
+    "name": "The Lion King",
+    "year": 2019,
+    "tmdb": 420818,
+    "released": "2019-07-17",
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Family",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-lion-king-2019.webp"
+  },
+  {
+   "id": "film-mufasa-the-lion-king",
+   "title": "Mufasa: The Lion King",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13186482",
+    "name": "Mufasa: The Lion King",
+    "year": 2024,
+    "tmdb": 762509,
+    "released": "2024-12-18",
+    "genres": [
+     "Adventure",
+     "Family",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-mufasa-the-lion-king.webp"
+  },
+  {
+   "id": "film-frozen",
+   "title": "Frozen",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2294629",
+    "name": "Frozen",
+    "year": 2013,
+    "tmdb": 109445,
+    "released": "2013-11-10",
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-frozen.webp"
+  },
+  {
+   "id": "film-frozen-ii",
+   "title": "Frozen II",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4520988",
+    "name": "Frozen II",
+    "year": 2019,
+    "tmdb": 330457,
+    "released": "2019-11-20",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Family"
+    ]
+   },
+   "poster": "film-frozen-ii.webp"
+  },
+  {
+   "id": "film-wreck-it-ralph",
+   "title": "Wreck-It Ralph",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1772341",
+    "name": "Wreck-It Ralph",
+    "year": 2012,
+    "tmdb": 82690,
+    "released": "2012-10-29",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-wreck-it-ralph.webp"
+  },
+  {
+   "id": "film-ralph-breaks-the-internet",
+   "title": "Ralph Breaks the Internet",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5848272",
+    "name": "Ralph Breaks the Internet",
+    "year": 2018,
+    "tmdb": 404368,
+    "released": "2018-11-05",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ralph-breaks-the-internet.webp"
+  },
+  {
+   "id": "film-toy-story",
+   "title": "Toy Story",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0114709",
+    "name": "Toy Story",
+    "year": 1995,
+    "tmdb": 862,
+    "released": "1995-11-22",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-toy-story.webp"
+  },
+  {
+   "id": "film-toy-story-2",
+   "title": "Toy Story 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120363",
+    "name": "Toy Story 2",
+    "year": 1999,
+    "tmdb": 863,
+    "released": "1999-11-24",
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-toy-story-2.webp"
+  },
+  {
+   "id": "film-toy-story-3",
+   "title": "Toy Story 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0435761",
+    "name": "Toy Story 3",
+    "year": 2010,
+    "tmdb": 10193,
+    "released": "2010-06-12",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-toy-story-3.webp"
+  },
+  {
+   "id": "film-toy-story-4",
+   "title": "Toy Story 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1979376",
+    "name": "Toy Story 4",
+    "year": 2019,
+    "tmdb": 301528,
+    "released": "2019-06-21",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-toy-story-4.webp"
+  },
+  {
+   "id": "film-toy-story-5",
+   "title": "Toy Story 5",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt29355505",
+    "name": "Toy Story 5",
+    "year": 2026,
+    "tmdb": 1084244,
+    "released": "2026-06-09",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-toy-story-5.webp"
+  },
+  {
+   "id": "film-ice-age",
+   "title": "Ice Age",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0268380",
+    "name": "Ice Age",
+    "year": 2002,
+    "tmdb": 425,
+    "released": "2002-03-15",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ice-age.webp"
+  },
+  {
+   "id": "film-ice-age-the-meltdown",
+   "title": "Ice Age: The Meltdown",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0438097",
+    "name": "Ice Age: The Meltdown",
+    "year": 2006,
+    "tmdb": 950,
+    "released": "2006-03-31",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ice-age-the-meltdown.webp"
+  },
+  {
+   "id": "film-ice-age-dawn-of-the-dinosaurs",
+   "title": "Ice Age: Dawn of the Dinosaurs",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1080016",
+    "name": "Ice Age: Dawn of the Dinosaurs",
+    "year": 2009,
+    "tmdb": 8355,
+    "released": "2009-07-01",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ice-age-dawn-of-the-dinosaurs.webp"
+  },
+  {
+   "id": "film-ice-age-continental-drift",
+   "title": "Ice Age: Continental Drift",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1667889",
+    "name": "Ice Age: Continental Drift",
+    "year": 2012,
+    "tmdb": 57800,
+    "released": "2012-06-26",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ice-age-continental-drift.webp"
+  },
+  {
+   "id": "film-ice-age-collision-course",
+   "title": "Ice Age: Collision Course",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3416828",
+    "name": "Ice Age: Collision Course",
+    "year": 2016,
+    "tmdb": 278154,
+    "released": "2016-06-30",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ice-age-collision-course.webp"
+  },
+  {
+   "id": "film-despicable-me",
+   "title": "Despicable Me",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1323594",
+    "name": "Despicable Me",
+    "year": 2010,
+    "tmdb": 20352,
+    "released": "2010-06-20",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-despicable-me.webp"
+  },
+  {
+   "id": "film-despicable-me-2",
+   "title": "Despicable Me 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1690953",
+    "name": "Despicable Me 2",
+    "year": 2013,
+    "tmdb": 93456,
+    "released": "2013-06-05",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-despicable-me-2.webp"
+  },
+  {
+   "id": "film-despicable-me-3",
+   "title": "Despicable Me 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3469046",
+    "name": "Despicable Me 3",
+    "year": 2017,
+    "tmdb": 324852,
+    "released": "2017-06-29",
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-despicable-me-3.webp"
+  },
+  {
+   "id": "film-despicable-me-4",
+   "title": "Despicable Me 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7510222",
+    "name": "Despicable Me 4",
+    "year": 2024,
+    "tmdb": 519182,
+    "released": "2024-07-03",
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-despicable-me-4.webp"
+  },
+  {
+   "id": "film-minions",
+   "title": "Minions",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2293640",
+    "name": "Minions",
+    "year": 2015,
+    "tmdb": 211672,
+    "released": "2015-01-01",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family",
+     "Crime"
+    ]
+   },
+   "poster": "film-minions.webp"
+  },
+  {
+   "id": "film-minions-the-rise-of-gru",
+   "title": "Minions: The Rise of Gru",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5113044",
+    "name": "Minions: The Rise of Gru",
+    "year": 2022,
+    "tmdb": 438148,
+    "released": "2022-06-30",
+    "genres": [
+     "Animation",
+     "Action",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-minions-the-rise-of-gru.webp"
+  },
+  {
+   "id": "film-inside-out",
+   "title": "Inside Out",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2096673",
+    "name": "Inside Out",
+    "year": 2015,
+    "tmdb": 150540,
+    "released": "2015-05-18",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-inside-out.webp"
+  },
+  {
+   "id": "film-inside-out-2",
+   "title": "Inside Out 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22022452",
+    "name": "Inside Out 2",
+    "year": 2024,
+    "tmdb": 1022789,
+    "released": "2024-06-13",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-inside-out-2.webp"
+  },
+  {
+   "id": "film-the-incredibles",
+   "title": "The Incredibles",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0317705",
+    "name": "The Incredibles",
+    "year": 2004,
+    "tmdb": 9806,
+    "released": "2004-10-27",
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-incredibles.webp"
+  },
+  {
+   "id": "film-incredibles-2",
+   "title": "Incredibles 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3606756",
+    "name": "Incredibles 2",
+    "year": 2018,
+    "tmdb": 260513,
+    "released": "2018-06-05",
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "film-incredibles-2.webp"
+  },
+  {
+   "id": "film-kung-fu-panda",
+   "title": "Kung Fu Panda",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0441773",
+    "name": "Kung Fu Panda",
+    "year": 2008,
+    "tmdb": 9502,
+    "released": "2008-05-15",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-kung-fu-panda.webp"
+  },
+  {
+   "id": "film-kung-fu-panda-2",
+   "title": "Kung Fu Panda 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1302011",
+    "name": "Kung Fu Panda 2",
+    "year": 2011,
+    "tmdb": 49444,
+    "released": "2011-05-22",
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-kung-fu-panda-2.webp"
+  },
+  {
+   "id": "film-kung-fu-panda-3",
+   "title": "Kung Fu Panda 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2267968",
+    "name": "Kung Fu Panda 3",
+    "year": 2016,
+    "tmdb": 140300,
+    "released": "2016-01-29",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-kung-fu-panda-3.webp"
+  },
+  {
+   "id": "film-kung-fu-panda-4",
+   "title": "Kung Fu Panda 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21692408",
+    "name": "Kung Fu Panda 4",
+    "year": 2024,
+    "tmdb": 1011985,
+    "released": "2024-03-08",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-kung-fu-panda-4.webp"
+  },
+  {
+   "id": "film-madagascar",
+   "title": "Madagascar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0351283",
+    "name": "Madagascar",
+    "year": 2005,
+    "tmdb": 953,
+    "released": "2005-05-27",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-madagascar.webp"
+  },
+  {
+   "id": "film-madagascar-escape-2-africa",
+   "title": "Madagascar: Escape 2 Africa",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0479952",
+    "name": "Madagascar: Escape 2 Africa",
+    "year": 2008,
+    "tmdb": 10527,
+    "released": "2008-10-30",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-madagascar-escape-2-africa.webp"
+  },
+  {
+   "id": "film-madagascar-3-europe-s-most-wanted",
+   "title": "Madagascar 3: Europe's Most Wanted",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1277953",
+    "name": "Madagascar 3: Europe's Most Wanted",
+    "year": 2012,
+    "tmdb": 80321,
+    "released": "2012-06-06",
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-madagascar-3-europe-s-most-wanted.webp"
+  },
+  {
+   "id": "film-penguins-of-madagascar",
+   "title": "Penguins of Madagascar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1911658",
+    "name": "Penguins of Madagascar",
+    "year": 2014,
+    "tmdb": 270946,
+    "released": "2014-11-26",
+    "genres": [
+     "Animation",
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-penguins-of-madagascar.webp"
+  },
+  {
+   "id": "film-monsters-university",
+   "title": "Monsters University",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1453405",
+    "name": "Monsters University",
+    "year": 2013,
+    "tmdb": 62211,
+    "released": "2013-06-08",
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-monsters-university.webp"
+  },
+  {
+   "id": "film-monsters-inc",
+   "title": "Monsters, Inc.",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0198781",
+    "name": "Monsters, Inc.",
+    "year": 2001,
+    "tmdb": 585,
+    "released": "2001-01-01",
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-monsters-inc.webp"
+  },
+  {
+   "id": "film-the-secret-life-of-pets",
+   "title": "The Secret Life of Pets",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2709768",
+    "name": "The Secret Life of Pets",
+    "year": 2016,
+    "tmdb": 328111,
+    "released": "2016-06-16",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-the-secret-life-of-pets.webp"
+  },
+  {
+   "id": "film-the-secret-life-of-pets-2",
+   "title": "The Secret Life of Pets 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5113040",
+    "name": "The Secret Life of Pets 2",
+    "year": 2019,
+    "tmdb": 412117,
+    "released": "2019-05-24",
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-secret-life-of-pets-2.webp"
+  },
+  {
+   "id": "film-the-karate-kid",
+   "title": "The Karate Kid",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1155076",
+    "name": "The Karate Kid",
+    "year": 2010,
+    "tmdb": 38575,
+    "released": "2010-06-11",
+    "genres": [
+     "Comedy",
+     "Family",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-karate-kid.webp"
+  },
+  {
+   "id": "film-karate-kid-legends",
+   "title": "Karate Kid: Legends",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1674782",
+    "name": "Karate Kid: Legends",
+    "year": 2025,
+    "tmdb": 1011477,
+    "released": "2025-05-28",
+    "genres": [
+     "Action",
+     "Comedy",
+     "Family",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-karate-kid-legends.webp"
+  },
+  {
+   "id": "film-the-terminator",
+   "title": "The Terminator",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0088247",
+    "name": "The Terminator",
+    "year": 1984,
+    "tmdb": 218,
+    "released": "1984-10-26",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-terminator.webp"
+  },
+  {
+   "id": "film-terminator-2-judgment-day",
+   "title": "Terminator 2: Judgment Day",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0103064",
+    "name": "Terminator 2: Judgment Day",
+    "year": 1991,
+    "tmdb": 280,
+    "released": "1991-01-01",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-terminator-2-judgment-day.webp"
+  },
+  {
+   "id": "film-terminator-3-rise-of-the-machines",
+   "title": "Terminator 3: Rise of the Machines",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0181852",
+    "name": "Terminator 3: Rise of the Machines",
+    "year": 2003,
+    "tmdb": 296,
+    "released": "2003-07-02",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-terminator-3-rise-of-the-machines.webp"
+  },
+  {
+   "id": "film-terminator-salvation",
+   "title": "Terminator Salvation",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0438488",
+    "name": "Terminator Salvation",
+    "year": 2009,
+    "tmdb": 534,
+    "released": "2009-05-21",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-terminator-salvation.webp"
+  },
+  {
+   "id": "film-terminator-genisys",
+   "title": "Terminator Genisys",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1340138",
+    "name": "Terminator Genisys",
+    "year": 2015,
+    "tmdb": 87101,
+    "released": "2015-06-25",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-terminator-genisys.webp"
+  },
+  {
+   "id": "film-terminator-dark-fate",
+   "title": "Terminator: Dark Fate",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6450804",
+    "name": "Terminator: Dark Fate",
+    "year": 2019,
+    "tmdb": 290859,
+    "released": "2019-10-23",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-terminator-dark-fate.webp"
+  },
+  {
+   "id": "film-evil-dead",
+   "title": "Evil Dead",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1288558",
+    "name": "Evil Dead",
+    "year": 2013,
+    "tmdb": 109428,
+    "released": "2013-01-01",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-evil-dead.webp"
+  },
+  {
+   "id": "film-evil-dead-rise",
+   "title": "Evil Dead Rise",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13345606",
+    "name": "Evil Dead Rise",
+    "year": 2023,
+    "tmdb": 713704,
+    "released": "2023-03-15",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-evil-dead-rise.webp"
+  },
+  {
+   "id": "film-evil-dead-burn",
+   "title": "Evil Dead Burn",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt31170389",
+    "name": "Evil Dead Burn",
+    "year": 2026,
+    "tmdb": 1212763,
+    "released": "2026-07-09",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-evil-dead-burn.webp"
+  },
+  {
+   "id": "film-final-destination",
+   "title": "Final Destination",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0195714",
+    "name": "Final Destination",
+    "year": 2000,
+    "tmdb": 9532,
+    "released": "2000-01-01",
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-final-destination.webp"
+  },
+  {
+   "id": "film-final-destination-2",
+   "title": "Final Destination 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0309593",
+    "name": "Final Destination 2",
+    "year": 2003,
+    "tmdb": 9358,
+    "released": "2003-01-31",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-final-destination-2.webp"
+  },
+  {
+   "id": "film-final-destination-3",
+   "title": "Final Destination 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0414982",
+    "name": "Final Destination 3",
+    "year": 2006,
+    "tmdb": 9286,
+    "released": "2006-01-01",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-final-destination-3.webp"
+  },
+  {
+   "id": "film-the-final-destination",
+   "title": "The Final Destination",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1144884",
+    "name": "The Final Destination",
+    "year": 2009,
+    "tmdb": 19912,
+    "released": "2009-08-26",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-the-final-destination.webp"
+  },
+  {
+   "id": "film-final-destination-5",
+   "title": "Final Destination 5",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1622979",
+    "name": "Final Destination 5",
+    "year": 2011,
+    "tmdb": 55779,
+    "released": "2011-01-01",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-final-destination-5.webp"
+  },
+  {
+   "id": "film-final-destination-bloodlines",
+   "title": "Final Destination Bloodlines",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9619824",
+    "name": "Final Destination: Bloodlines",
+    "year": 2025,
+    "tmdb": 574475,
+    "released": "2025-05-14",
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-final-destination-bloodlines.webp"
+  },
+  {
+   "id": "film-finding-nemo",
+   "title": "Finding Nemo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0266543",
+    "name": "Finding Nemo",
+    "year": 2003,
+    "tmdb": 12,
+    "released": "2003-05-20",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-finding-nemo.webp"
+  },
+  {
+   "id": "film-finding-dory",
+   "title": "Finding Dory",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2277860",
+    "name": "Finding Dory",
+    "year": 2016,
+    "tmdb": 127380,
+    "released": "2016-06-16",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-finding-dory.webp"
+  },
+  {
+   "id": "film-cars",
+   "title": "Cars",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0317219",
+    "name": "Cars",
+    "year": 2006,
+    "tmdb": 920,
+    "released": "2006-05-26",
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-cars.webp"
+  },
+  {
+   "id": "film-cars-2",
+   "title": "Cars 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1216475",
+    "name": "Cars 2",
+    "year": 2011,
+    "tmdb": 49013,
+    "released": "2011-06-18",
+    "genres": [
+     "Animation",
+     "Action",
+     "Spy",
+     "Crime"
+    ]
+   },
+   "poster": "film-cars-2.webp"
+  },
+  {
+   "id": "film-cars-3",
+   "title": "Cars 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3606752",
+    "name": "Cars 3",
+    "year": 2017,
+    "tmdb": 260514,
+    "released": "2017-06-15",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-cars-3.webp"
+  },
+  {
+   "id": "film-zootopia",
+   "title": "Zootopia",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2948356",
+    "name": "Zootopia",
+    "year": 2016,
+    "tmdb": 269149,
+    "released": "2016-02-17",
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-zootopia.webp"
+  },
+  {
+   "id": "film-zootopia-2",
+   "title": "Zootopia 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26443597",
+    "name": "Zootopia 2",
+    "year": 2025,
+    "tmdb": 1084242,
+    "released": "2025-11-13",
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-zootopia-2.webp"
+  }
+ ],
+ "franchises": [
+  {
+   "id": "dc",
+   "name": "DC",
+   "sections": [
+    {
+     "name": "Batman",
+     "items": [],
+     "sections": [
+      {
+       "name": "The Dark Knight trilogy",
+       "items": [
+        "film-batman-begins",
+        "film-the-dark-knight",
+        "film-the-dark-knight-rises"
+       ]
+      },
+      {
+       "name": "The Batman",
+       "items": [
+        "film-the-batman"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "DCEU",
+     "items": [
+      "film-man-of-steel",
+      "film-batman-v-superman-dawn-of-justice",
+      "film-suicide-squad",
+      "film-wonder-woman",
+      "film-justice-league",
+      "film-zack-snyder-s-justice-league",
+      "film-aquaman",
+      "film-wonder-woman-1984"
+     ]
+    },
+    {
+     "name": "Joker",
+     "items": [
+      "film-joker"
+     ]
+    },
+    {
+     "name": "DCU",
+     "items": [
+      "film-superman"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "marvel",
+   "name": "Marvel",
+   "link": "https://marvel.harver.in",
+   "note": "MCU and X-Men, in watch order, on marvel.harver.in"
+  },
+  {
+   "id": "the-conjuring-universe",
+   "name": "The Conjuring Universe",
+   "sections": [
+    {
+     "name": "The Conjuring",
+     "items": [
+      "film-the-conjuring",
+      "film-the-conjuring-2",
+      "film-the-conjuring-the-devil-made-me-do-it",
+      "film-the-conjuring-last-rites"
+     ]
+    },
+    {
+     "name": "Annabelle",
+     "items": [
+      "film-annabelle-creation",
+      "film-annabelle",
+      "film-annabelle-comes-home"
+     ]
+    },
+    {
+     "name": "The Nun",
+     "items": [
+      "film-the-nun",
+      "film-the-nun-ii"
+     ]
+    },
+    {
+     "name": "Connected",
+     "items": [
+      "film-the-curse-of-la-llorona"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "godzilla-and-kong",
+   "name": "Godzilla and Kong",
+   "sections": [
+    {
+     "name": "MonsterVerse",
+     "items": [
+      "film-kong-skull-island",
+      "film-godzilla",
+      "film-godzilla-king-of-the-monsters",
+      "film-godzilla-vs-kong",
+      "film-godzilla-x-kong-the-new-empire"
+     ]
+    },
+    {
+     "name": "Standalone films",
+     "items": [
+      "film-king-kong",
+      "film-godzilla-minus-one"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "transformers",
+   "name": "Transformers",
+   "sections": [
+    {
+     "name": "Michael Bay films",
+     "items": [
+      "film-transformers",
+      "film-transformers-revenge-of-the-fallen",
+      "film-transformers-dark-of-the-moon",
+      "film-transformers-age-of-extinction",
+      "film-transformers-the-last-knight"
+     ]
+    },
+    {
+     "name": "Bumblebee and Rise of the Beasts",
+     "items": [
+      "film-bumblebee",
+      "film-transformers-rise-of-the-beasts"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fast-furious",
+   "name": "Fast & Furious",
+   "sections": [
+    {
+     "name": "The Fast saga",
+     "items": [
+      "film-furious-7",
+      "film-the-fate-of-the-furious",
+      "film-f9",
+      "film-fast-x"
+     ]
+    },
+    {
+     "name": "Spin-off",
+     "items": [
+      "film-fast-furious-presents-hobbs-shaw"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "james-bond",
+   "name": "James Bond",
+   "sections": [
+    {
+     "name": "Daniel Craig",
+     "items": [
+      "film-casino-royale",
+      "film-quantum-of-solace",
+      "film-skyfall",
+      "film-spectre",
+      "film-no-time-to-die"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "middle-earth",
+   "name": "Middle-earth",
+   "sections": [
+    {
+     "name": "The Lord of the Rings",
+     "items": [
+      "film-the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "film-the-lord-of-the-rings-the-two-towers",
+      "film-the-lord-of-the-rings-the-return-of-the-king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terminator",
+   "name": "Terminator",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-terminator",
+      "film-terminator-2-judgment-day",
+      "film-terminator-3-rise-of-the-machines",
+      "film-terminator-salvation",
+      "film-terminator-genisys",
+      "film-terminator-dark-fate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evil-dead",
+   "name": "Evil Dead",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-evil-dead",
+      "film-evil-dead-rise",
+      "film-evil-dead-burn"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-destination",
+   "name": "Final Destination",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-final-destination",
+      "film-final-destination-2",
+      "film-final-destination-3",
+      "film-the-final-destination",
+      "film-final-destination-5",
+      "film-final-destination-bloodlines"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-karate-kid",
+   "name": "The Karate Kid",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-karate-kid",
+      "film-karate-kid-legends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shrek",
+   "name": "Shrek",
+   "sections": [
+    {
+     "name": "Shrek",
+     "items": [
+      "film-shrek",
+      "film-shrek-2",
+      "film-shrek-the-third",
+      "film-shrek-forever-after"
+     ]
+    },
+    {
+     "name": "Puss in Boots",
+     "items": [
+      "film-puss-in-boots",
+      "film-puss-in-boots-the-last-wish"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "how-to-train-your-dragon",
+   "name": "How to Train Your Dragon",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-how-to-train-your-dragon",
+      "film-how-to-train-your-dragon-2",
+      "film-how-to-train-your-dragon-the-hidden-world"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-lion-king",
+   "name": "The Lion King",
+   "sections": [
+    {
+     "name": "Animated",
+     "items": [
+      "film-the-lion-king"
+     ]
+    },
+    {
+     "name": "Photoreal",
+     "items": [
+      "film-the-lion-king-2019",
+      "film-mufasa-the-lion-king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frozen",
+   "name": "Frozen",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-frozen",
+      "film-frozen-ii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wreck-it-ralph",
+   "name": "Wreck-It Ralph",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-wreck-it-ralph",
+      "film-ralph-breaks-the-internet"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "toy-story",
+   "name": "Toy Story",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-toy-story",
+      "film-toy-story-2",
+      "film-toy-story-3",
+      "film-toy-story-4",
+      "film-toy-story-5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ice-age",
+   "name": "Ice Age",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-ice-age",
+      "film-ice-age-the-meltdown",
+      "film-ice-age-dawn-of-the-dinosaurs",
+      "film-ice-age-continental-drift",
+      "film-ice-age-collision-course"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "despicable-me",
+   "name": "Despicable Me",
+   "sections": [
+    {
+     "name": "Despicable Me",
+     "items": [
+      "film-despicable-me",
+      "film-despicable-me-2",
+      "film-despicable-me-3",
+      "film-despicable-me-4"
+     ]
+    },
+    {
+     "name": "Minions",
+     "items": [
+      "film-minions",
+      "film-minions-the-rise-of-gru"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inside-out",
+   "name": "Inside Out",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-inside-out",
+      "film-inside-out-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-incredibles",
+   "name": "The Incredibles",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-incredibles",
+      "film-incredibles-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kung-fu-panda",
+   "name": "Kung Fu Panda",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-kung-fu-panda",
+      "film-kung-fu-panda-2",
+      "film-kung-fu-panda-3",
+      "film-kung-fu-panda-4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madagascar",
+   "name": "Madagascar",
+   "sections": [
+    {
+     "name": "Madagascar",
+     "items": [
+      "film-madagascar",
+      "film-madagascar-escape-2-africa",
+      "film-madagascar-3-europe-s-most-wanted"
+     ]
+    },
+    {
+     "name": "Penguins",
+     "items": [
+      "film-penguins-of-madagascar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "monsters-inc",
+   "name": "Monsters, Inc.",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-monsters-university",
+      "film-monsters-inc"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-secret-life-of-pets",
+   "name": "The Secret Life of Pets",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-the-secret-life-of-pets",
+      "film-the-secret-life-of-pets-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finding-nemo",
+   "name": "Finding Nemo",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-finding-nemo",
+      "film-finding-dory"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cars",
+   "name": "Cars",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-cars",
+      "film-cars-2",
+      "film-cars-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "zootopia",
+   "name": "Zootopia",
+   "sections": [
+    {
+     "name": "Films",
+     "items": [
+      "film-zootopia",
+      "film-zootopia-2"
+     ]
+    }
+   ]
   }
  ]
 }
