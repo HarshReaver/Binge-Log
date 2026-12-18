@@ -1,5 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY } from './shared.js?v=4';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug } from './shared.js?v=5';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=1';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -30,6 +31,8 @@ document.addEventListener('load', e => { if (e.target.tagName === 'IMG') e.targe
 document.addEventListener('error', e => {
   const img = e.target;
   if (img.tagName !== 'IMG' || !img.dataset.letter) return;
+  const host = img.closest('[data-id]'), it = byId.get(img.dataset.for || (host && host.dataset.id));
+  if (it) { img.insertAdjacentHTML('afterend', genPoster(it, img.className.replace(/\bok\b/, '').trim())); img.remove(); return; }
   const s = document.createElement('span');
   s.className = img.className.replace(/\bok\b/, '').trim() + ' ph';
   s.setAttribute('aria-hidden', 'true');
@@ -41,18 +44,22 @@ document.addEventListener('error', e => {
 const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
   movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
+  // Movies: live-action and non-anime animated films (kind "film", 19 Dec 2026), in decades by release.
+  films: { has: it => it.kind === 'film' && it.status !== 'next', unit: 'movies', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z']] },
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
+  // Franchises: his titles grouped by universe, in watch order. No progress counts: it is a list, not a course (Harsh, 19 Dec 2026).
+  franchises: { has: it => frOf.has(it.id), unit: 'titles', sorts: [['watch', 'Watch order'], ['release', 'Release order'], ['az', 'A to Z']] },
   // Ongoing: Harsh has watched what is out and more is coming (his idea, 2 Dec 2026). These also stay in their own tab.
   ongoing: { has: it => it.status === 'ongoing', unit: 'series', sorts: [['recent', 'Last watched first'], ['az', 'A to Z']] },
   next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
 };
 const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view2') === 'list' ? 'list' : 'grid', open: {} };
-let items = [], byId = new Map(), current = [];
+let items = [], byId = new Map(), current = [], franchises = [], frOf = new Map();
 const panel = $('#panel');
 const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
 const genreOk = it => !state.genre || ((it.info && it.info.genres) || []).includes(state.genre);
 const sortVal = () => state.sort[state.tab] || TABS[state.tab].sorts[0][0];
-const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : 'web';
+const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : it.kind === 'film' ? 'films' : 'web';
 
 /* ---------- markup ---------- */
 function hi(text) { // highlight the search words inside a title, accent-insensitive
@@ -72,7 +79,7 @@ function hi(text) { // highlight the search words inside a title, accent-insensi
 }
 function pic(it, cls, w, h, small) {
   const L = esc(letter(it.title));
-  if (!it.poster) return `<span class="${cls} ph" aria-hidden="true">${L}</span>`;
+  if (!it.poster) return genPoster(it, cls);
   return `<img class="${cls}" src="${esc(posterSrc(it, small))}" width="${w}" height="${h}" alt="" loading="lazy" decoding="async" data-letter="${L}">`;
 }
 function stub(it) {
@@ -90,7 +97,7 @@ function sub(it) {
   if (it.note) b.push(`<span class="note">${hi(it.note)}</span>`);
   if (it.kind === 'web' && (state.q || sortVal() === 'az')) b.push(esc(GROUPS[it.group] || ''));
   if (it.kind === 'web' && info.net) b.push(esc(info.net));
-  if ((it.kind === 'movie' || it.kind === 'web') && info.year) b.push(info.year);
+  if ((it.kind === 'movie' || it.kind === 'film' || it.kind === 'web') && info.year) b.push(info.year);
   if (it.status === 'next' && it.kind === 'anime' && !/episode/i.test(it.note || '') && info.eps) b.push(info.eps + ' episodes');
   const g = (info.genres || []).slice(0, 3).join(', ');
   if (g) b.push(esc(g));
@@ -102,11 +109,12 @@ function row(it) {
   if (it.status === 'watching') aside = `<span class="when"><span class="live">Watching now</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
   else if (it.status === 'ongoing') aside = `<span class="when"><span class="live">Ongoing</span>${w ? `<small>${esc(w)}</small>` : ''}</span>`;
   else if (w) aside = `<span class="when">${esc(w)}${sp ? `<small>${sp}</small>` : ''}</span>`;
+  else if (it.status === 'next' && state.tab !== 'next' && !state.q) aside = '<span class="when">To watch</span>'; // a franchise shelf mixes statuses: never let an unwatched title pass as watched
   return `<li><a class="row${d ? '' : ' nodate'}" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'thumb', 48, 72, true)}${d ? stub(it) : ''}<span><span class="t">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="sub">${sub(it)}</span></span>${aside}</a></li>`;
 }
 function card(it) {
   const info = it.info || {};
-  const w = it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
+  const w = it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : it.status === 'next' && state.tab !== 'next' ? 'To watch' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
   return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
 }
 const listOf = arr => state.view === 'grid' ? `<ul class="grid">${arr.map(card).join('')}</ul>` : `<ul class="list">${arr.map(row).join('')}</ul>`;
@@ -114,12 +122,13 @@ function section(key, title, arr, opts = {}) {
   const saved = state.open[state.tab + ':' + key];
   const open = saved === undefined ? !!opts.open : saved;
   const n = arr.length, unit = n === 1 ? opts.unit.replace(/s$/, '').replace(/^serie$/, 'series') : opts.unit;
-  return `<details class="sec" data-key="${esc(key)}"${open ? ' open' : ''}><summary><h2${opts.small ? ' class="small"' : ''}>${esc(title)}</h2><span class="c">${n} ${unit}</span></summary>${opts.key || ''}${listOf(arr)}</details>`;
+  return `<details class="sec" data-key="${esc(key)}"${opts.id ? ` id="${esc(opts.id)}"` : ''}${open ? ' open' : ''}><summary><h2${opts.small ? ' class="small"' : ''}>${esc(title)}</h2><span class="c">${n} ${unit}</span></summary>${opts.key || ''}${opts.body || listOf(arr)}</details>`;
 }
 
 /* ---------- toolbar ---------- */
 const bar = $('[data-bar]'), sortSel = $('[data-sort]'), genreSel = $('[data-genre]');
 function fillBar() {
+  if (state.tab === 'franchises') state.genre = ''; // no genre filter there
   sortSel.innerHTML = TABS[state.tab].sorts.map(([v, l]) => `<option value="${v}"${v === sortVal() ? ' selected' : ''}>${l}</option>`).join('');
   const counts = new Map();
   items.filter(TABS[state.tab].has).forEach(it => ((it.info && it.info.genres) || []).forEach(g => counts.set(g, (counts.get(g) || 0) + 1)));
@@ -127,6 +136,7 @@ function fillBar() {
   genreSel.innerHTML = '<option value="">All genres</option>' + [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
     .map(([g, n]) => `<option value="${esc(g)}"${g === state.genre ? ' selected' : ''}>${esc(g)} (${n})</option>`).join('');
   $('[data-pickbtn]').hidden = state.tab !== 'next';
+  genreSel.closest('label').hidden = state.tab === 'franchises';
   bar.hidden = false;
 }
 sortSel.addEventListener('change', () => { state.sort[state.tab] = sortSel.value; render(); });
@@ -158,6 +168,33 @@ function render() {
       const key = list.some(x => x.mark) ? `<p class="key"><span class="mark"></span>${MARK_KEY}</p>` : '';
       html += section(k, k, list, { open: n === 0, unit, key });
     });
+  } else if (t === 'films' && (s === 'new' || s === 'old')) {
+    grouped = true; current = [];
+    const by = new Map();
+    arr.forEach(it => { const y = +released(it).slice(0, 4), g = y < 9999 ? Math.floor(y / 10) * 10 + 's' : 'Unknown year'; if (!by.has(g)) by.set(g, []); by.get(g).push(it); });
+    const keys = [...by.keys()].sort((a, b) => (s === 'new' ? -1 : 1) * a.localeCompare(b));
+    keys.forEach((k, n) => {
+      const list = by.get(k).slice().sort((a, b) => (s === 'new' ? -1 : 1) * (released(a).localeCompare(released(b)) || a.i - b.i));
+      current.push(...list);
+      html += section(k, k, list, { open: n === 0, unit });
+    });
+  } else if (t === 'franchises') {
+    grouped = true; current = [];
+    const list = s === 'az' ? franchises.slice().sort((a, b) => sortKey(a.name).localeCompare(sortKey(b.name))) : franchises;
+    let first = true;
+    list.forEach(f => {
+      if (f.link) { // a universe that lives on another of Harsh's sites: one row that links there
+        html += `<div class="sec sec-link"><a href="${esc(f.link)}" target="_blank" rel="noopener"><h2>${esc(f.name)}</h2><span class="c">${esc(f.note || '')}</span><span class="sr"> (opens in a new tab)</span></a></div>`;
+        return;
+      }
+      const body = frBody(f, s);
+      if (!body.arr.length) return;
+      current.push(...body.arr);
+      const tools = `<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p>`;
+      html += section('fr-' + f.id, f.name, body.arr, { open: first, unit: unitOf(body.arr), body: body.html + tools, id: 'fr-' + f.id });
+      first = false;
+    });
+    arr = current;
   } else if (t === 'web' && s === 'group') {
     grouped = true; current = [];
     Object.keys(GROUPS).forEach((g, n) => {
@@ -169,7 +206,7 @@ function render() {
   } else if ((t === 'next' && s === 'list') || (t === 'ongoing' && s === 'recent')) {
     grouped = true; current = [];
     const recent = (a, b) => (b.to || b.from || '').localeCompare(a.to || a.from || '') || b.i - a.i; // last watched first
-    [['anime', 'Anime series', 'series'], ['movie', 'Movies', 'movies'], ['web', 'Web series', 'series']].forEach(([k, label, u]) => {
+    [['anime', 'Anime series', 'series'], ['movie', 'Anime movies', 'movies'], ['film', 'Movies', 'movies'], ['web', 'Web series', 'series']].forEach(([k, label, u]) => {
       const list = arr.filter(x => x.kind === k);
       if (t === 'ongoing') list.sort(recent);
       if (!list.length) return;
@@ -194,10 +231,30 @@ function render() {
   }
   panel.innerHTML = html;
 }
+// A franchise's sections and subsections, each a heading over its titles (watch order, or release order).
+function frBody(f, s) {
+  const arr = [];
+  const one = f.sections.length === 1 && !(f.sections[0].sections || []).length;
+  const walk = (secs, depth) => secs.map(sec => {
+    let list = (sec.items || []).map(id => byId.get(id)).filter(Boolean).filter(genreOk);
+    if (s === 'release') list = list.slice().sort((a, b) => released(a).localeCompare(released(b)) || a.i - b.i);
+    arr.push(...list);
+    const inner = walk(sec.sections || [], depth + 1);
+    if (!list.length && !inner) return '';
+    const h = depth ? 'h4' : 'h3';
+    return `<div class="fr-sec${depth ? ' fr-sub' : ''}">${one ? '' : `<${h} class="fr-h">${esc(sec.name)}</${h}>`}${list.length ? listOf(list) : ''}${inner}</div>`;
+  }).join('');
+  const html = walk(f.sections, 0);
+  return { arr, html };
+}
+function unitOf(arr) {
+  const films = arr.every(it => it.kind === 'film' || it.kind === 'movie'), series = arr.every(it => it.kind === 'anime' || it.kind === 'web');
+  return films ? 'movies' : series ? 'series' : 'titles';
+}
 function hay(it) {
   if (!it._hay) {
     const info = it.info || {};
-    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : it.status === 'ongoing' ? 'ongoing' : ''].join(' '));
+    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : it.status === 'ongoing' ? 'ongoing' : '', (frOf.get(it.id) || []).map(f => f.name).join(' ')].join(' '));
   }
   return it._hay;
 }
@@ -279,17 +336,19 @@ function fillDetail(it) {
   if (info.format) facts.push(['Format', FORMATS[info.format] || info.format]);
   if (info.eps && it.kind !== 'movie') facts.push(['Episodes', String(info.eps)]);
   if (info.net) facts.push(['Network', info.net]);
-  if (info.year) facts.push([it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
+  if (info.released) facts.push(['Released', fmt(parts(info.released))]);
+  else if (info.year) facts.push([it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
   if (info.genres && info.genres.length) facts.push(['Genres', info.genres.join(', ')]);
   if (it.mark) facts.push(['From', 'Harsh\'s childhood (green in his list)']);
   const links = infoLinks(info);
   const kind = it.status === 'next' ? 'To watch: ' + KIND[it.kind].toLowerCase() : KIND[it.kind];
   const src = info.src && SOURCE_NAME[info.src]
-    ? `<p class="d-src">Poster and details from ${esc(SOURCE_NAME[info.src])}${info.name && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : ''}.</p>` : '';
+    ? `<p class="d-src">Poster${info.released ? '' : ' and details'} from ${esc(SOURCE_NAME[it.posterFrom] || SOURCE_NAME[info.src])}${info.name && !it.posterFrom && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : ''}${info.released ? '; release date and genres from Wikidata' : ''}.</p>` : '';
   dBody.innerHTML = `<div class="d-head">${it.poster
-    ? `<img class="d-poster" src="${esc(posterSrc(it))}" width="220" height="330" alt="Poster of ${esc(it.title)}" data-letter="${esc(letter(it.title))}">`
-    : `<span class="ph" aria-hidden="true">${esc(letter(it.title))}</span>`}<div class="d-titles"><h2 id="d-title" tabindex="-1">${esc(it.title)}</h2><p class="d-kind">${esc(kind)}</p></div></div>`
+    ? `<img class="d-poster" src="${esc(posterSrc(it))}" width="220" height="330" alt="Poster of ${esc(it.title)}" data-letter="${esc(letter(it.title))}" data-for="${esc(it.id)}">`
+    : genPoster(it, 'd-poster')}<div class="d-titles"><h2 id="d-title" tabindex="-1">${esc(it.title)}</h2><p class="d-kind">${esc(kind)}</p></div></div>`
     + `<div class="d-info"><dl class="d-facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`
+    + ((frOf.get(it.id) || []).length ? `<p class="d-fr">${frOf.get(it.id).map(f => `In <a href="#f/${encodeURIComponent(f.id)}" data-fr="${esc(f.id)}">${esc(f.name)}</a>`).join(' &middot; ')}</p>` : '')
     + (links.length ? `<div class="d-links">${links.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}<span class="sr"> (opens in a new tab)</span></a>`).join('')}</div>` : '')
     + src + '</div>';
   prevBtn.disabled = dIndex <= 0;
@@ -323,7 +382,10 @@ dd.addEventListener('keydown', e => {
 });
 $('[data-d-close]').addEventListener('click', () => dd.close());
 dd.addEventListener('click', e => { if (e.target === dd) dd.close(); });
+let pendingFr = null;
+dd.addEventListener('click', e => { const a = e.target.closest('a[data-fr]'); if (!a) return; e.preventDefault(); pendingFr = a.dataset.fr; dd.close(); });
 dd.addEventListener('close', () => {
+  if (pendingFr) { const id = pendingFr; pendingFr = null; pushed = false; history.replaceState(null, '', '#f/' + encodeURIComponent(id)); showFranchise(id); return; }
   if (pushed) { pushed = false; history.back(); }
   else if (/^#t\//.test(location.hash)) history.replaceState(null, '', '#' + state.tab);
   // return to the title last shown (Next may have walked into a closed year: open it)
@@ -349,9 +411,19 @@ document.addEventListener('click', e => {
   e.preventDefault();
   openDetail(a.dataset.id, true);
 });
+function showFranchise(id) {
+  const f = franchises.find(x => x.id === id);
+  if (!f) return;
+  if (state.q) { state.q = ''; q.value = ''; }
+  setTab('franchises'); state.open['franchises:fr-' + id] = true; render();
+  const sec = document.getElementById('fr-' + id);
+  if (sec) { const top = sec.getBoundingClientRect().top + window.scrollY - $('[data-tabs]').offsetHeight - 8; window.scrollTo(0, top); $('summary', sec).focus({ preventScroll: true }); }
+}
 window.addEventListener('popstate', () => {
   const m = /^#t\/(.+)$/.exec(location.hash);
   if (m) { openDetail(decodeURIComponent(m[1]), false); return; }
+  const fm = /^#f\/(.+)$/.exec(location.hash);
+  if (fm) { if (dd.open) { pushed = false; dd.close(); } showFranchise(decodeURIComponent(fm[1])); return; }
   pushed = false;
   if (dd.open) dd.close();
   const t = location.hash.slice(1);
@@ -367,7 +439,7 @@ function pickMeta(it) {
 }
 function showPick(it, small) {
   if (it.poster) { pImg.hidden = false; pPh.hidden = true; pImg.src = posterSrc(it, small); pImg.alt = small ? '' : 'Poster of ' + it.title; }
-  else { pImg.hidden = true; pPh.hidden = false; pPh.textContent = letter(it.title); }
+  else { pImg.hidden = true; pPh.hidden = false; pPh.innerHTML = genPoster(it, 'p-gen'); }
   pTitle.textContent = it.title;
   pMeta.textContent = pickMeta(it);
 }
@@ -412,21 +484,75 @@ async function load() {
     const data = await r.json();
     items = data.items.map((it, i) => Object.assign({ i }, it));
     byId = new Map(items.map(it => [it.id, it]));
+    franchises = data.franchises || []; frOf = new Map();
+    franchises.forEach(f => frIds(f).forEach(id => { if (!frOf.has(id)) frOf.set(id, []); frOf.get(id).push(f); }));
   } catch (e) {
     panel.setAttribute('aria-busy', 'false');
     panel.innerHTML = '<div class="state"><p>The list did not load. Check your connection and try again.</p><button class="btn" type="button" data-retry>Try again</button></div>';
     return;
   }
-  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = items.filter(TABS[t].has).length; });
+  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = t === 'franchises' ? franchises.length : items.filter(TABS[t].has).length; });
   q.placeholder = `Search ${items.length} titles`;
   paintNow();
   const m = /^#t\/(.+)$/.exec(location.hash), h = location.hash.slice(1);
   if (m && byId.has(decodeURIComponent(m[1]))) setTab(tabOf(byId.get(decodeURIComponent(m[1]))));
   else if (TABS[h]) setTab(h);
+  const fm = /^#f\/(.+)$/.exec(location.hash);
+  if (fm) { showFranchise(decodeURIComponent(fm[1])); return; }
   render();
   if (m) openDetail(decodeURIComponent(m[1]), false);
 }
 load();
+
+/* ---------- export: copy the list into another site (formats in exporters.js) ---------- */
+const xp = $('[data-xp]'), xf = $('[data-xp-form]'), xsum = $('[data-xp-sum]'), xgo = $('[data-xp-go]');
+const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', films: 'Movies', web: 'Web series', franchises: 'Franchises', ongoing: 'Ongoing', next: 'To watch' };
+$('[data-xp-fmts]').innerHTML = Object.entries(XFORMATS).map(([k, f], n) => `<label class="xp-opt"><input type="radio" name="fmt" value="${k}"${n ? '' : ' checked'}><span><b>${esc(f.label)}</b><small>${esc(f.where)}</small></span></label>`).join('');
+function scopeList(v) {
+  if (v === 'all') return items;
+  if (v === 'tab') return items.filter(TABS[state.tab].has);
+  const f = franchises.find(x => 'fr:' + x.id === v);
+  return f ? frIds(f).map(id => byId.get(id)).filter(Boolean) : [];
+}
+function fillScope(pre) {
+  const opts = [['all', `Everything (${items.length} titles)`]];
+  if (state.tab !== 'franchises') opts.push(['tab', `This tab: ${TAB_NAME[state.tab]} (${items.filter(TABS[state.tab].has).length})`]);
+  franchises.filter(f => !f.link).forEach(f => opts.push(['fr:' + f.id, `Franchise: ${f.name} (${frIds(f).filter(id => byId.has(id)).length})`]));
+  const sel = xf.elements.scope;
+  sel.innerHTML = opts.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join('');
+  sel.value = opts.some(o => o[0] === pre) ? pre : state.tab !== 'franchises' ? 'tab' : 'all';
+}
+function xpBuild() {
+  const v = xf.elements.scope.value;
+  const frNames = new Map([...frOf].map(([id, fs]) => [id, fs.map(f => f.name)]));
+  const r = buildExport(xf.elements.fmt.value, scopeList(v), { plan: xf.elements.as.value === 'plan', franchises, frNames, all: v === 'all' });
+  xsum.textContent = r.count ? `${r.count} ${r.count === 1 ? 'title' : 'titles'} in the file.` + (r.left.length ? ' Left out: ' + r.left.join('; ') + '.' : '')
+    : 'Nothing in this choice fits this format' + (r.left.length ? ' (' + r.left.join('; ') + ')' : '') + '. Pick another format or another list.';
+  xgo.disabled = !r.count;
+  return r;
+}
+// A choice of films opens on Letterboxd, of anime on MyAnimeList: when the format in use holds none of it, take the first that does.
+function fitFormat() {
+  const v = xf.elements.scope.value, list = scopeList(v), plan = xf.elements.as.value === 'plan';
+  const count = k => buildExport(k, list, { plan, franchises, frNames: new Map(), all: v === 'all' }).count;
+  if (count(xf.elements.fmt.value)) return;
+  const k = Object.keys(XFORMATS).find(count);
+  if (k) xf.elements.fmt.value = k;
+}
+xf.addEventListener('change', e => { if (e.target.name === 'scope') fitFormat(); xpBuild(); });
+xf.addEventListener('submit', e => {
+  e.preventDefault();
+  const r = xpBuild(); if (!r.count) return;
+  const v = xf.elements.scope.value, name = v === 'all' ? 'everything' : v === 'tab' ? slug(TAB_NAME[state.tab]) : v.slice(3);
+  download(`binge-log-${name}-${xf.elements.fmt.value}.${r.ext}`, r.type, r.text);
+  xsum.textContent = 'Downloaded. ' + xsum.textContent;
+});
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-export]'); if (!b || !items.length) return;
+  fillScope(b.dataset.scope); fitFormat(); xpBuild(); xp.showModal(); xf.elements.scope.focus();
+});
+$('[data-xp-close]').addEventListener('click', () => xp.close());
+xp.addEventListener('click', e => { if (e.target === xp) xp.close(); });
 
 /* ---------- feedback dialog (Web3Forms; the Marvel Timelines and Exam Stash pattern) ---------- */
 const fb = $('[data-fb]'), ff = $('[data-fb-form]'), fbDone = $('[data-fb-done]'), fbStatus = $('[data-fb-status]'), sendBtn = $('[data-fb-send]');

@@ -1,6 +1,6 @@
 // Shared by the public page (app.js) and the admin page (admin.js).
 export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-export const KIND = { anime: 'Anime series', movie: 'Anime movie', web: 'Web series' };
+export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Web series' };
 export const GROUPS = { indian: 'Indian', mcu: 'Marvel (MCU)', animated: 'Animated', asian: 'Asian originals', hollywood: 'Other Hollywood' };
 export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
@@ -64,12 +64,34 @@ export function infoLinks(info) {
     return l;
   }
   if (info.src === 'tvmaze') return [['TVmaze', 'https://www.tvmaze.com/shows/' + info.id]];
-  if (info.src === 'imdb') return [['IMDb', 'https://www.imdb.com/title/' + info.id + '/']];
+  if (info.src === 'mal' && info.mal) return [['MyAnimeList', 'https://myanimelist.net/anime/' + info.mal]];
+  if (info.src === 'imdb' && /^tt\d+$/.test(info.id || '')) {
+    const l = [['IMDb', 'https://www.imdb.com/title/' + info.id + '/']];
+    if (info.tmdb) l.push(['Letterboxd', 'https://letterboxd.com/tmdb/' + info.tmdb + '/']); // Letterboxd redirects TMDB ids to the film page
+    return l;
+  }
   if (info.src === 'kitsu') return [['Kitsu', 'https://kitsu.app/anime/' + info.id]];
   if (info.src === 'wikipedia' && info.page) return [['Wikipedia', info.page]];
   return [];
 }
-export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb', kitsu: 'Kitsu' };
+export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb', kitsu: 'Kitsu', mal: 'MyAnimeList' };
+// Release date for release order: the exact day where known (films, from Wikidata), else the year.
+export function released(it) { const i = it.info || {}; return i.released || (i.year ? i.year + '-12-31' : '9999'); }
+// Every title id in a franchise, in watch order, each once (sections, then their subsections).
+export function frIds(f) {
+  const out = [];
+  const walk = secs => (secs || []).forEach(s => { (s.items || []).forEach(id => { if (!out.includes(id)) out.push(id); }); walk(s.sections); });
+  walk(f.sections);
+  return out;
+}
+// A title with no poster anywhere gets a generated one (Harsh's pick P1, 19 Dec 2026): a flat panel in a colour
+// chosen by the title, the title set large, the favicon's amber bar along the bottom. White text passes AA on every colour.
+const HUES = ['#2f5f73', '#6e4436', '#3f5a3a', '#4d5866', '#73592c', '#2f4f6e', '#6b3a4b', '#3c5f5a'];
+export function hue(t) { let h = 0; for (const c of String(t)) h = (h * 31 + c.codePointAt(0)) >>> 0; return HUES[h % HUES.length]; }
+export function genPoster(it, cls) {
+  const info = it.info || {}, y = info.year || (info.released || '').slice(0, 4);
+  return `<span class="${cls} gp" style="--h:${hue(it.title)}" data-l="${esc(letter(it.title))}" aria-hidden="true"><span class="gp-k">${esc([KIND[it.kind], y].filter(Boolean).join(' · '))}</span><span class="gp-n">${esc(it.title)}</span></span>`;
+}
 // Harsh's green in the original doc (1 Dec 2026): shows from his childhood, watched an episode here and there.
 export const MARK_TIP = 'A childhood show';
 export const MARK_KEY = 'Green: childhood shows, mostly watched an episode here and there rather than start to finish.';

@@ -1,7 +1,9 @@
 """Find posters and details for titles in data/list.json that have none yet.
 
 Anime series and movies are matched on AniList, web series on TVmaze (Wikipedia
-as a last resort). Each poster is saved twice as WebP: posters/<id>.webp
+as a last resort), films on IMDb (by the IMDb id the admin page saved, else by
+exact title and year), with the release day, TMDB id and genres from Wikidata.
+Each poster is saved twice as WebP: posters/<id>.webp
 (320 x 480) and posters/t/<id>.webp (96 x 144). The admin page does the same
 in the browser for titles added later, so this script is only needed for bulk
 work or to redo a wrong match.
@@ -73,6 +75,13 @@ def anilist_by_id(mid):
     q = 'query($id: Int) { Media(id: $id, type: ANIME) { ' + FIELDS + ' } }'
     raw = http('https://graphql.anilist.co', json.dumps({'query': q, 'variables': {'id': mid}}).encode(), {'Content-Type': 'application/json'})
     return json.loads(raw)['data']['Media']
+
+
+def anilist_by_mal(mal):
+    """The AniList entry for a MyAnimeList id (titles imported from a MyAnimeList file)."""
+    q = 'query($id: Int) { Media(idMal: $id, type: ANIME) { ' + FIELDS + ' } }'
+    raw = http('https://graphql.anilist.co', json.dumps({'query': q, 'variables': {'id': int(mal)}}).encode(), {'Content-Type': 'application/json'})
+    return (json.loads(raw).get('data') or {}).get('Media') if raw else None
 
 
 def pick_anime(cands, title, kind):
@@ -189,6 +198,11 @@ def main():
     finally:
         with open(CACHE, 'w', encoding='utf-8') as fh:
             json.dump(cache, fh, ensure_ascii=False)
+    for it in [x for x in todo if x['kind'] == 'film' and not elsewhere(x) and not ovr.get(x['id'], {}).get('none')]:
+        info, img = film_find(it)
+        if info and img:
+            found[it['id']] = (info, img)
+        time.sleep(0.3)
     for it in [x for x in todo if (x['kind'] == 'web' or elsewhere(x)) and not ovr.get(x['id'], {}).get('none')]:
         o = ovr.get(it['id'], {})
         if o.get('image'):
@@ -214,7 +228,7 @@ def main():
         if not a.dry and img:
             try:
                 it['poster'] = save_poster(img, it['id'])
-                it['info'] = info
+                it['info'] = film_info(it.get('info'), info) if it['kind'] == 'film' else info
             except Exception as e:
                 print(f'  poster failed for {it["id"]}: {e}')
             time.sleep(0.15)
@@ -225,20 +239,86 @@ def main():
         print('\nlist.json updated')
 
 
-def imdb_lookup(title, kind):
-    """IMDb's search-box lookup (no official free API exists). Exact title matches only."""
+def imdb_lookup(title, kind, year=None):
+    """IMDb's search-box lookup (no official free API exists). Exact title matches only, and for a
+    film the same year give or take one, since remakes share names (King Kong 1933, 1976, 2005)."""
     raw = http('https://v3.sg.media-imdb.com/suggestion/x/' + urllib.parse.quote(title.lower()) + '.json')
-    want = {'movie': ('movie', 'tvMovie', 'video'), 'anime': ('tvSeries', 'tvMiniSeries'), 'web': ('tvSeries', 'tvMiniSeries', 'tvSpecial')}[kind]
+    want = {'movie': ('movie', 'tvMovie', 'video'), 'film': ('movie', 'tvMovie', 'video'), 'anime': ('tvSeries', 'tvMiniSeries'),
+            'web': ('tvSeries', 'tvMiniSeries', 'tvSpecial')}[kind]
     for x in (json.loads(raw).get('d', []) if raw else []):
-        if x.get('qid') in want and (x.get('i') or {}).get('imageUrl') and norm(x.get('l')) == norm(title):
+        if x.get('qid') in want and (x.get('i') or {}).get('imageUrl') and norm(x.get('l')) == norm(title) \
+                and not (year and x.get('y') and abs(int(x['y']) - int(year)) > 1):
             return {'src': 'imdb', 'id': x['id'], 'name': x['l'], 'year': x.get('y')}, x['i']['imageUrl']
     return None, None
 
 
+def imdb_by_id(tt):
+    """IMDb's search box also takes an id: tt0360717 gives exactly that title."""
+    raw = http('https://v3.sg.media-imdb.com/suggestion/t/' + tt + '.json')
+    for x in (json.loads(raw).get('d', []) if raw else []):
+        if x.get('id') == tt and (x.get('i') or {}).get('imageUrl'):
+            return {'src': 'imdb', 'id': tt, 'name': x['l'], 'year': x.get('y')}, x['i']['imageUrl']
+    return None, None
+
+
+def film_find(it):
+    """A film: IMDb by the id the admin page saved, else by exact title and year."""
+    info = it.get('info') or {}
+    if info.get('src') == 'imdb' and re.fullmatch(r'tt\d+', str(info.get('id') or '')):
+        return imdb_by_id(info['id'])
+    return imdb_lookup(it['title'], 'film', info.get('year'))
+
+
+GENRE_RULES = [('superhero', 'Superhero'), ('science fiction', 'Sci-Fi'), ('horror', 'Horror'), ('slasher', 'Horror'), ('splatter', 'Horror'),
+               ('thriller', 'Thriller'), ('spy', 'Spy'), ('action', 'Action'), ('martial arts', 'Martial Arts'), ('adventure', 'Adventure'),
+               ('fantasy', 'Fantasy'), ('animat', 'Animation'), ('comedy', 'Comedy'), ('crime', 'Crime'), ('heist', 'Crime'), ('drama', 'Drama'),
+               ('children', 'Family'), ('family', 'Family'), ('musical', 'Music'), ('mystery', 'Mystery'), ('monster', 'Monster'), ('kaiju', 'Monster'),
+               ('romanc', 'Romance'), ('romantic', 'Romance'), ('war film', 'War')]
+GENRE_ORDER = ['Animation', 'Superhero', 'Action', 'Adventure', 'Horror', 'Sci-Fi', 'Fantasy', 'Comedy', 'Family', 'Thriller', 'Spy', 'Crime',
+               'Mystery', 'Monster', 'Martial Arts', 'Drama', 'Music', 'Romance', 'War']
+
+
+def film_facts(tt):
+    """First release day, TMDB id (for the Letterboxd link) and genres from Wikidata, for an IMDb id."""
+    q = ('SELECT (MIN(?d) AS ?released) (SAMPLE(?t) AS ?tmdb) (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) WHERE { ?item wdt:P345 "%s" . '
+         'OPTIONAL { ?item wdt:P577 ?d } OPTIONAL { ?item wdt:P4947 ?t } OPTIONAL { ?item wdt:P136 ?g . ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en") } }' % tt)
+    raw = http('https://query.wikidata.org/sparql', urllib.parse.urlencode({'query': q, 'format': 'json'}).encode(),
+               {'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/sparql-results+json'})
+    rows = json.loads(raw)['results']['bindings'] if raw else []
+    b, out = (rows[0] if rows else {}), {}
+    if b.get('released'):
+        out['released'] = b['released']['value'][:10]
+    if (b.get('tmdb') or {}).get('value', '').isdigit():
+        out['tmdb'] = int(b['tmdb']['value'])
+    labels = [l for l in (b.get('genres') or {}).get('value', '').lower().split('|') if l]
+    g = {name for word, name in GENRE_RULES for l in labels if word in l}
+    if g:
+        out['genres'] = [x for x in GENRE_ORDER if x in g][:4]
+    return out
+
+
+def film_info(old, new):
+    """Keep what the admin page saved for a film, and add what IMDb and Wikidata know."""
+    out = dict(old or {})
+    out.update({k: v for k, v in (new or {}).items() if v})
+    if out.get('src') == 'imdb' and re.fullmatch(r'tt\d+', str(out.get('id') or '')) and not out.get('released'):
+        try:
+            out.update(film_facts(out['id']))
+        except Exception as e:  # Wikidata busy: the film keeps its year
+            print(f'  Wikidata failed for {out["id"]}: {e}')
+    return out
+
+
 def ci_find(it):
-    """A new title with no poster: AniList (anime), then TVmaze, then IMDb. Only exact names count,
-    because nobody checks these matches by hand."""
-    title, kind = it['title'], it['kind']
+    """A new title with no poster: AniList (anime), then TVmaze, then IMDb; films go straight to IMDb.
+    Only exact names count, because nobody checks these matches by hand."""
+    title, kind, info = it['title'], it['kind'], it.get('info') or {}
+    if kind == 'film':
+        return film_find(it)
+    if kind in ('anime', 'movie') and info.get('src') == 'mal' and info.get('mal'):
+        m = anilist_by_mal(info['mal'])  # imported from MyAnimeList: its id is exact
+        if m:
+            return anime_info(m)
     if kind in ('anime', 'movie'):
         want = ('MOVIE',) if kind == 'movie' else ('TV', 'TV_SHORT', 'ONA')
         for m in anilist_search(title, {}):
@@ -277,7 +357,9 @@ def ci_run():
                 continue
             try:
                 it['poster'] = save_poster(img, it['id'])
-                if info:
+                if it['kind'] == 'film':
+                    it['info'] = film_info(it.get('info'), info)
+                elif info:
                     it['info'] = info
                 done = True
                 break

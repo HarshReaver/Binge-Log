@@ -262,3 +262,37 @@ dialog::backdrop { background: var(--dim); }
 /* The section tabs stay on screen while the list scrolls, like the top bar on Marvel Timelines (his request, 3 Dec 2026). */
 html { scroll-padding-top: 60px; }
 .tabs { position: sticky; top: 0; z-index: 30; background: var(--bg); }
+
+/* Movies and Franchises (19 Dec 2026) */
+/* A title with no poster anywhere gets a generated one (his pick P1): colour from the title, title large, the favicon's amber bar. */
+.gp { position: relative; overflow: hidden; display: block; color: #fff; container-type: inline-size; }
+.gp, .gp.thumb, .gp.poster, .gp.d-poster { background: var(--h); }
+.gp-k { position: absolute; left: 8%; right: 8%; top: 5%; font-size: clamp(9px, 7cqw, 12px); font-weight: 650; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gp-n { position: absolute; left: 8%; right: 8%; bottom: 9%; font-size: clamp(12px, 12cqw, 22px); font-weight: 750; line-height: 1.15; overflow-wrap: anywhere; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.gp::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4%; min-height: 3px; background: #f2a33a; }
+.thumb.gp .gp-k, .thumb.gp .gp-n { display: none; }
+.thumb.gp::before { content: attr(data-l); position: absolute; inset: 0; display: grid; place-items: center; font-weight: 750; font-size: 18px; }
+.card .poster.gp { width: 100%; height: auto; aspect-ratio: 2 / 3; }
+.p-gen { width: 200px; height: 300px; }
+/* Franchises: one section per universe, its own sections as headings, subsections indented */
+.fr-h { margin: 14px 0 2px; font-size: 15px; font-weight: 700; }
+.fr-sub { margin-left: 4px; padding-left: 14px; border-left: 2px solid var(--line2); }
+.fr-sub .fr-h { font-size: 14px; color: var(--muted); }
+.fr-tools { margin: 2px 0 16px; }
+.sec-link a { display: flex; align-items: baseline; gap: 10px; padding: 14px 0 12px; min-height: 48px; color: inherit; text-decoration: none; }
+.sec-link h2 { margin: 0; font-size: 21px; font-weight: 750; color: var(--accent); }
+.sec-link .c { color: var(--muted); }
+.sec-link a::after { content: ""; margin-left: auto; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-top: 2px solid var(--muted); transform: rotate(45deg); align-self: center; margin-right: 6px; flex: none; }
+.sec-link a:hover h2 { text-decoration: underline; text-underline-offset: 3px; }
+.d-fr { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.d-fr a { color: var(--fg); font-weight: 600; }
+/* Export dialog */
+.xp-set { border: 0; padding: 0; margin: 0 0 14px; min-width: 0; }
+.xp-set legend { font-weight: 600; font-size: 14px; padding: 0; margin-bottom: 6px; }
+.xp-opt { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 2px 10px; align-items: start; padding: 9px 12px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 6px; cursor: pointer; }
+.xp-opt input { margin: 2px 0 0; width: 18px; height: 18px; accent-color: var(--accent); }
+.xp-opt b { display: block; font-size: 14px; }
+.xp-opt small { display: block; color: var(--muted); font-size: 13px; }
+.xp-opt:has(input:checked) { border-color: var(--accent); background: var(--raise); }
+.xp-sum { color: var(--muted); font-size: 14px; margin: 0 0 12px; min-height: 1.5em; }
+@media (max-width: 560px) { .bar [data-export] { grid-column: auto; } }

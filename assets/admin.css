@@ -87,3 +87,62 @@
 .sugg-note { color: var(--muted); font-size: 13.5px; padding: 8px 10px; }
 .dupe { margin: 0; font-size: 13.5px; color: var(--accent); font-weight: 600; }
 .seg-help { width: 100%; margin: 2px 0 0; }
+
+/* jump links between the admin sections */
+.adm-jump { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 8px 0 0; font-size: 14px; }
+.adm-jump a { color: var(--muted); min-height: 36px; display: inline-flex; align-items: center; }
+.adm-jump a:hover { color: var(--fg); }
+.adm-card h2 { font-size: 20px; margin: 0 0 6px; }
+.adm-card h3 { font-size: 16px; margin: 0; }
+.fe-name, .im-sel select { height: 40px; border: 1px solid var(--ctl); background: var(--surface); color: var(--fg); border-radius: 6px; padding: 0 10px; font: inherit; font-size: 14px; }
+.fe-item .thumb, .im-row .thumb { width: 32px; height: 48px; }
+.fe-item .t, .im-row .t, .pt-row .t { display: block; font-weight: 600; font-size: 14.5px; line-height: 1.3; }
+.fe-item .sub, .im-row .sub, .pt-row .sub { display: block; font-size: 13px; color: var(--muted); }
+
+/* franchise editor */
+.adm-fr-pick { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 12px 0 14px; }
+.adm-fr-pick select { max-width: 100%; }
+.adm-fr-ed { border-top: 1px solid var(--line); padding-top: 14px; }
+.fe-pos { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
+.fe-pos span { margin-right: 4px; }
+.fe-pos .btn, .fe-acts .btn, .fe-add { min-height: 36px; padding: 0 10px; font-size: 13.5px; }
+.fe-sec { border: 1px solid var(--line2); border-radius: 8px; padding: 10px; margin: 0 0 10px; }
+.fe-sub { margin: 10px 0 0; border-style: dashed; }
+.fe-head { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.fe-name { flex: 1 1 220px; min-width: 0; font-weight: 600; }
+.fe-acts { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.fe-items { list-style: none; margin: 8px 0; padding: 0; }
+.fe-items:empty { margin: 4px 0; }
+.fe-item { display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.fe-item:last-child { border-bottom: 0; }
+
+/* import preview */
+.im-out { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.im-top { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.im-bulk { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+.im-rows { list-style: none; margin: 0; padding: 0; max-height: 60vh; overflow-y: auto; }
+.im-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.im-dupes .im-row { grid-template-columns: 32px minmax(0, 1fr); }
+.im-main { display: grid; grid-template-columns: 20px 32px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 48px; cursor: pointer; }
+.im-main input, .pt-row input { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); }
+.im-sel { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+.im-dupes { margin: 12px 0; }
+.im-dupes summary { cursor: pointer; color: var(--muted); font-weight: 600; padding: 8px 0; }
+
+/* the add-titles picker */
+.adm-pickt { max-width: 560px; width: calc(100% - 24px); }
+.adm-pickt .adm-filters { margin: 8px 0; }
+.adm-pickt .adm-filters input { flex: 1; min-width: 0; }
+.pt-rows { list-style: none; margin: 0 0 12px; padding: 0; max-height: min(55vh, 520px); overflow-y: auto; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.pt-row { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 10px; align-items: center; min-height: 48px; padding: 4px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.pt-row:hover { background: var(--raise); }
+.pt-row:has(input:disabled) { opacity: .6; cursor: default; }
+
+@media (max-width: 600px) {
+  .fe-item { grid-template-columns: 32px minmax(0, 1fr); }
+  .fe-item .fe-acts { grid-column: 2 / -1; justify-content: flex-start; }
+  .fe-pos span { flex-basis: 100%; }
+  .fe-head .fe-acts { justify-content: flex-start; }
+  .im-row { grid-template-columns: minmax(0, 1fr); }
+  .im-sel { justify-content: flex-start; padding-left: 30px; }
+}

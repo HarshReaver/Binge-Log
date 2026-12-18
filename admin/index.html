@@ -12,9 +12,9 @@
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
-<link rel="stylesheet" href="/assets/style.css?v=4">
-<link rel="stylesheet" href="/assets/admin.css?v=4">
-<script type="module" src="/assets/admin.js?v=6"></script>
+<link rel="stylesheet" href="/assets/style.css?v=5">
+<link rel="stylesheet" href="/assets/admin.css?v=5">
+<script type="module" src="/assets/admin.js?v=7"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -50,12 +50,14 @@
 
 <section data-app hidden>
   <p class="adm-who"><span data-who></span> <button class="linklike" type="button" data-forget>Forget the token on this device</button></p>
+  <nav class="adm-jump" aria-label="Admin sections"><a href="#f-h">Add a title</a><a href="#fr-h">Franchises</a><a href="#im-h">Import</a><a href="#l-h">On the site</a></nav>
 
   <form class="adm-card adm-form" data-form novalidate aria-labelledby="f-h">
     <div class="adm-form-top"><h1 id="f-h" data-form-h>Add a title</h1><button class="btn" type="button" data-cancel-edit hidden>Cancel edit</button></div>
     <fieldset class="seg"><legend>What it is</legend>
       <label><input type="radio" name="kind" value="anime" checked><span>Anime series</span></label>
       <label><input type="radio" name="kind" value="movie"><span>Anime movie</span></label>
+      <label><input type="radio" name="kind" value="film"><span>Movie</span></label>
       <label><input type="radio" name="kind" value="web"><span>Web series</span></label>
     </fieldset>
     <fieldset class="seg"><legend>Status</legend>
@@ -75,7 +77,7 @@
       <p class="err" id="f-title-err" hidden>Type the title.</p></div>
     <div class="adm-posters" data-posterbox hidden>
       <div class="adm-posters-top"><p class="help" data-poster-help>Pick the right one. Its poster, year, format and genres are saved with the title.</p>
-        <label class="sel"><span>Search on</span><select data-source><option value="anilist">AniList (anime)</option><option value="tvmaze">TVmaze (TV and web)</option></select></label></div>
+        <label class="sel"><span>Search on</span><select data-source><option value="anilist">AniList (anime)</option><option value="tvmaze">TVmaze (TV and web)</option><option value="films">Wikipedia (movies)</option></select></label></div>
       <div class="adm-cands" role="radiogroup" aria-label="Poster" data-cands></div>
     </div>
     <div class="adm-dates" data-datebox>
@@ -86,13 +88,56 @@
         <p class="err" id="f-to-err" hidden>The finish date is before the start date.</p></div>
     </div>
     <div class="field"><label for="f-note">Note <span class="opt">(optional, for example Season 1 or 12 episodes)</span></label><input id="f-note" name="note" maxlength="120" autocomplete="off"></div>
+    <div class="field"><label for="f-fr">Franchise <span class="opt">(optional)</span></label><select id="f-fr" name="fr" aria-describedby="f-fr-help"><option value="">None</option></select>
+      <p class="help" id="f-fr-help" data-fr-help></p></div>
     <div class="fb-actions"><button class="btn btn-main" type="submit" data-save>Add to Binge Log</button><button class="btn" type="button" data-clear>Clear</button><p class="form-status" role="status" aria-live="polite" data-status></p></div>
   </form>
+
+  <section class="adm-card adm-fr" aria-labelledby="fr-h">
+    <h2 id="fr-h">Franchises</h2>
+    <p class="help">Your own shelves. Name them, split them into sections, and put in any titles from any tab, in the order you want them watched. A title can sit in several. On the site, Watch order follows the order here and Release order sorts each section by date.</p>
+    <div class="adm-fr-pick"><label class="sel"><span>Edit</span><select data-fr-pick aria-label="Franchise to edit"></select></label><button class="btn" type="button" data-fr-new>New franchise</button></div>
+    <div class="adm-fr-ed" data-fr-ed hidden>
+      <div class="field"><label for="fr-name">Name</label><input id="fr-name" data-fr-name maxlength="80" autocomplete="off" aria-describedby="fr-name-err"><p class="err" id="fr-name-err" hidden>Name the franchise.</p></div>
+      <div class="field"><label for="fr-link">Link <span class="opt">(optional)</span></label><input id="fr-link" data-fr-link type="url" inputmode="url" placeholder="https://" autocomplete="off" spellcheck="false" aria-describedby="fr-link-help"><p class="help" id="fr-link-help">With a link, the franchise is a card that opens that site, like Marvel, and holds no titles.</p></div>
+      <div class="field" data-fr-notebox hidden><label for="fr-note">Line under the name <span class="opt">(optional)</span></label><input id="fr-note" data-fr-note maxlength="160" autocomplete="off"></div>
+      <p class="fe-pos"><span data-fr-pos></span><button class="btn" type="button" data-fr-up>Move up</button><button class="btn" type="button" data-fr-down>Move down</button></p>
+      <div class="fe-secs" data-fr-secs></div>
+      <p><button class="btn" type="button" data-fr-addsec>Add a section</button></p>
+      <div class="fb-actions"><button class="btn btn-main" type="button" data-fr-save>Save franchise</button><button class="btn" type="button" data-fr-reset>Undo changes</button><button class="btn" type="button" data-fr-del>Delete franchise</button><p class="form-status" role="status" aria-live="polite" data-fr-status></p></div>
+    </div>
+  </section>
+
+  <section class="adm-card adm-im" aria-labelledby="im-h">
+    <h2 id="im-h">Import</h2>
+    <p class="help">Bring in a list from another site. The file is read in this browser, and nothing is saved until you tick titles and press Add. Titles already on Binge Log are matched and left out.</p>
+    <fieldset class="seg"><legend>From</legend>
+      <label><input type="radio" name="im-src" value="json" checked><span>Binge Log JSON</span></label>
+      <label><input type="radio" name="im-src" value="mal"><span>MyAnimeList</span></label>
+      <label><input type="radio" name="im-src" value="anilist"><span>AniList</span></label>
+      <label><input type="radio" name="im-src" value="letterboxd"><span>Letterboxd</span></label>
+      <label><input type="radio" name="im-src" value="imdb"><span>IMDb</span></label>
+      <label><input type="radio" name="im-src" value="csv"><span>Other CSV</span></label>
+    </fieldset>
+    <p class="help" data-im-how></p>
+    <div class="field" data-im-filebox><label for="im-file">File</label><input id="im-file" type="file" data-im-file></div>
+    <div class="field" data-im-userbox hidden><label for="im-user">AniList username</label><input id="im-user" data-im-user autocomplete="off" spellcheck="false" autocapitalize="off"></div>
+    <div class="fb-actions"><button class="btn" type="button" data-im-read>Read the list</button><p class="form-status" role="status" aria-live="polite" data-im-status></p></div>
+    <div class="im-out" data-im-out hidden>
+      <div class="im-top"><h3 data-im-count></h3>
+        <span class="im-bulk"><button class="linklike" type="button" data-im-all>Tick all</button><button class="linklike" type="button" data-im-none>Untick all</button>
+          <label class="sel"><span>Set all to</span><select data-im-setall><option value="">As read</option><option value="watched">Watched</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="next">To watch</option></select></label></span></div>
+      <ul class="im-rows" data-im-rows></ul>
+      <details class="im-dupes" data-im-dupebox><summary data-im-dupesum></summary><ul class="im-rows" data-im-dupes></ul></details>
+      <label class="check" data-im-frbox hidden><input type="checkbox" data-im-fr checked> <span data-im-frtext></span></label>
+      <div class="fb-actions"><button class="btn btn-main" type="button" data-im-add>Add ticked titles</button><p class="form-status" role="status" aria-live="polite" data-im-status2></p></div>
+    </div>
+  </section>
 
   <section class="adm-list" aria-labelledby="l-h">
     <div class="adm-list-top"><h2 id="l-h">On the site <span class="c" data-total></span></h2>
       <div class="adm-filters"><input type="search" data-lq placeholder="Find a title" aria-label="Find a title on the site">
-        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
+        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
     <p class="form-status" role="status" aria-live="polite" data-list-status></p>
     <ul class="adm-rows" data-rows></ul>
     <p class="state" data-rows-state hidden></p>
@@ -106,6 +151,13 @@
   <h2 id="ch-h" data-ch-h>Change this title or add a new one?</h2>
   <p data-ch-text></p>
   <div class="fb-actions adm-choice" data-ch-btns></div>
+</dialog>
+<dialog class="adm-confirm adm-pickt" data-pickt aria-labelledby="pt-h">
+  <h2 id="pt-h" data-pt-h>Add titles</h2>
+  <div class="adm-filters"><input type="search" data-pt-q placeholder="Find a title" aria-label="Find a title">
+    <select data-pt-k aria-label="Show"><option value="">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Web series</option></select></div>
+  <ul class="pt-rows" data-pt-rows></ul>
+  <div class="fb-actions"><button class="btn btn-main" type="button" data-pt-ok>Add</button><button class="btn" type="button" data-pt-no>Cancel</button></div>
 </dialog>
 <dialog class="adm-confirm" data-confirm aria-labelledby="cf-h">
   <h2 id="cf-h" data-cf-h>Delete this title?</h2>

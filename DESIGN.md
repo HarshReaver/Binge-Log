@@ -1,6 +1,6 @@
 # Binge Log: design direction
 
-Site: binge.harver.in. Harsh's watch list: anime series (dated since 2021), anime movies, web series, and a to-watch queue. Imported from his Word doc "original anime watchlist" on 1 Dec 2026; he adds titles from the admin page (`/admin/`).
+Site: binge.harver.in. Harsh's watch list: anime series (dated since 2021), anime movies, movies, web series, his own franchise shelves, and a to-watch queue. Imported from his Word doc "original anime watchlist" on 1 Dec 2026; Movies, Franchises, export and import added 19 Dec 2026. He adds titles from the admin page (`/admin/`).
 
 ## Design Read
 Reading this as: a personal media log that friends open on their phones to see what Harsh has watched and to suggest something, in a native media-library style with real posters, dial ENERGY 2 / RHYTHM 2 / MOTION 2.
@@ -12,9 +12,17 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Standing preferences: dark by default with a light switch, a font real apps use, colour where it helps, nothing that looks AI-made, long lists open and close, plain helpful copy for things made for other people.
 - Adding titles: a private admin page that saves to the repo through the GitHub API, with a token kept only in his browser.
 
+## Owner direction (Harsh, 18 and 19 Dec 2026)
+- Still one person's site: no accounts, no AI chatbot, no uploads from strangers, no backend.
+- Franchises are the feature to get right, and they are shelves, not courses: "this is not a website where you have to finish chapters in a course". No progress counts or bars; they look and work like the year lists.
+- Franchises are free-form: he makes his own and puts titles "wherever and however" he wants. Nothing is a ready-made list to pick from and complete.
+- MCU and X-Men stay on marvel.harver.in; Binge Log links there with one Marvel card.
+- Export is public and doubles as "copy Harsh's list". Import is admin only and runs in his browser.
+- Nothing he has not confirmed goes on the site as watched.
+
 ## Dials
 - ENERGY 2: the posters bring the colour and the energy; the interface around them stays quiet so the artwork leads.
-- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Web series is grouped by origin, To watch adds the random pick.
+- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Web series is grouped by origin, Movies runs in decades, Franchises in his own sections, To watch adds the random pick.
 - MOTION 2: posters fade in as they load, rows and poster cards react to the pointer, dialogs rise in, and "Pick one for me" shuffles through posters for about a second before it settles. Reduced motion turns all of it off.
 
 ## Decisions, one line each
@@ -28,7 +36,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 - List or Posters: a switch, because posters are how people scan media apps; Posters is the default (his pick, 3 Dec 2026), and the choice is remembered on that device.
 - Years open and close (his rule for long lists): the newest year starts open, Open all and Close all sit above.
 - Ongoing (Harsh, 2 Dec 2026): a status of its own for series he has caught up on while more seasons or films are coming. They keep their place in the year lists with an amber "Ongoing" label (the same treatment as "Watching now"), and the Ongoing tab collects them, last watched first, so he never has to track release news himself.
-- Detail dialog: the large poster, his dates and how many days they cover, his note, format, episodes, year and genres from AniList or TVmaze, links out, Previous and Next to walk the list, and Copy link to share a title.
+- Detail dialog: the large poster, his dates and how many days they cover, his note, format, episodes, year and genres from AniList or TVmaze (for movies, the release day and genres from Wikidata, with IMDb and Letterboxd links), the franchises it sits in, links out, Previous and Next to walk the list, and Copy link to share a title. The source line names where the poster came from and where the details came from when they differ (`posterFrom`).
 - Sticky tabs (his request, 3 Dec 2026): the section tabs stay at the top while the list scrolls, like the top bar on Marvel Timelines; picking a tab far down the page opens that list at its start.
 - Search covers every tab at once and "/" jumps to it. Sort and genre filter work inside a tab.
 - One bright moment: "Pick one for me" on To watch.
@@ -37,9 +45,24 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Radius: 8 px on posters, inputs and dialogs, 6 px on rows and buttons. No pills.
 - Icons: only the theme switch and the List / Posters switch, drawn as inline SVG next to text labels. No icon library.
 - Social links (Harsh, 2 Dec 2026: every site of his carries them, as Marvel Timelines does): a row of round 44 px icon links in the footer for the GitHub source, LinkedIn, Instagram and email. The email address is assembled in app.js and page.js.
-- Missing poster: a tile with the title's first letter in the row's place, so rows never jump.
+- Movies (19 Dec 2026): live-action and non-anime animated films (kind `film`), in decades by release, newest first. Anime films stay in Anime movies.
+- Franchises (19 Dec 2026): one row per franchise that opens and closes like a year, with Posters and List. Inside, his sections (h3) and subsections (h4) in his order. Watch order is his order; Release order sorts each section by date. The row says only how many titles it holds.
+- A title is stored once and franchises point at its id, so it can sit in several franchises and sections without a copy.
+- A link franchise (Marvel) is a row that opens another site instead of holding titles.
+- A To-watch title inside a franchise says "To watch" in both views, so a shelf never passes an unwatched title off as watched.
+- Missing poster: a generated title card (his pick P1, 19 Dec 2026): the title in white on a colour taken from the title, kind and year above it, an amber rule at the foot. A poster file that fails to load falls back to the same card, so rows never jump.
+- Export (public, 19 Dec 2026): any tab, everything, or one franchise, as Letterboxd CSV (movies), MyAnimeList XML (anime; MyAnimeList, AniList, Kitsu and Simkl read it), Simkl CSV, a spreadsheet CSV or Binge Log JSON. Made in the visitor's browser; nothing is sent. A format that takes only watched titles leaves the rest out and says how many; if the chosen format holds nothing for that choice, it switches to one that does.
+- Import (admin only, 19 Dec 2026): Binge Log JSON, MyAnimeList XML (the .xml.gz as downloaded), AniList by user name, Letterboxd ZIP or CSV, IMDb CSV, or any CSV with a title column. Read in the browser, shown as a ticked list with a status per row and Set all, titles already on the list shown apart, then one commit. Dropped titles are left out (there is no dropped list). IMDb's rating date is not used as a watch date: the day he rated a film is not the day he watched it.
+- Adding a movie: suggestions from Wikipedia's film pages; the IMDb id, TMDB id, release date and genres come from Wikidata, best-ranked values only, so withdrawn release dates are skipped. GitHub fetches the IMDb poster after the save.
 - States: loading line, error with Try again, empty search, empty To watch, image errors fall back to the letter tile.
 - Copy: plain, no persona. No em dashes, no hype words. Every count is computed from the list.
 
 ## Hard rules from Harsh's list
-No purple gradient, no gradient text, no glow, no blobs, no emoji in navigation (the doc's emoji group headings were dropped), no label above the headline, no hype words, no stat banners, no tiny all-caps labels, no icon boxes, no bouncing, no fake reviews, no offset shadows, no themed gimmicks, no harver.in caption motif, not Inter.
+No purple gradient, no gradient text, no glow, no blobs, no emoji in navigation (the doc's emoji group headings were dropped), no label above the headline, no hype words, no stat banners, no tiny all-caps labels, no icon boxes, no bouncing, no fake reviews, no offset shadows, no themed gimmicks, no harver.in caption motif, not Inter. No progress counts, bars or "x of y watched" on franchises.
+
+## Formats, checked 19 Dec 2026
+- Letterboxd import CSV: https://letterboxd.com/about/importing-data/ ; its export ZIP (watched, diary, watchlist): https://docs.movary.org/features/letterboxd
+- Simkl import CSV: https://docs.simkl.org/how-to-use-simkl/advanced-usage/import-export-data/importing-to-simkl/other-import-method
+- MyAnimeList XML: https://hackage-origin.haskell.org/package/myanimelist-export and https://help.myanimelist.net/hc/en-us/articles/14184467292825-Importing-your-anime-list-from-AniMixPlay
+- IMDb CSV export: https://docs.simkl.org/how-to-use-simkl/advanced-usage/import-export-data/importing-to-simkl/faq-troubleshooting/how-to-export-imdb-watchlists-ratings-and-customs-lists and https://www.thecouchcritic.com/guides/imdb-import
+- AniList: its public GraphQL API at https://graphql.anilist.co (MediaListCollection by user name).

@@ -2,7 +2,8 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, STATUS, FORMATS, when, esc, sortKey, slug, letter, posterSrc } from './shared.js?v=4';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds } from './shared.js?v=5';
+import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=1';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -203,7 +204,7 @@ async function start() {
   } catch (err) { if (err.status === 401) { dropToken(); token = ''; } showConnect(explain(err)); return; }
   loading.hidden = true; app.hidden = false;
   $('[data-who]').innerHTML = `Connected to <b>${OWNER}/${REPO}</b> as <b>${esc(who)}</b>${API !== 'https://api.github.com' ? ' (local test server)' : ''}.`;
-  resetForm(); renderRows();
+  resetForm(); refreshAll(); setImSrc();
 }
 
 /* ---------- the form ---------- */
@@ -230,12 +231,12 @@ function syncForm() {
   $('[data-groupbox]').hidden = kind !== 'web';
   $('[data-datebox]').hidden = status === 'next';
   $('[data-tobox]').hidden = status !== 'watched' && status !== 'ongoing'; // ongoing: the day you caught up
-  $('[data-source]').value = kind === 'web' ? 'tvmaze' : 'anilist';
+  $('[data-source]').value = kind === 'web' ? 'tvmaze' : kind === 'film' ? 'films' : 'anilist';
 }
 $$('input[name=kind], input[name=status]', form).forEach(r => r.addEventListener('change', syncForm));
 function resetForm() {
   editing = null; cands = []; picked = null; form.reset();
-  dupeNote.hidden = true; closeSugg();
+  dupeNote.hidden = true; closeSugg(); frHelp(null);
   putDate(F.fromPrec, F.from, ''); putDate(F.toPrec, F.to, '');
   $('[data-form-h]').textContent = 'Add a title'; saveBtn.textContent = 'Add to Binge Log';
   $('[data-cancel-edit]').hidden = true; $('[data-posterbox]').hidden = true; $('[data-cands]').innerHTML = '';
@@ -267,7 +268,8 @@ async function find() {
   const q = F.title.value.trim();
   if (!q) { F.title.setAttribute('aria-invalid', 'true'); $('#f-title-err').hidden = false; F.title.focus(); return; }
   const btn = $('[data-find]'); btn.disabled = true; btn.textContent = 'Searching...';
-  try { cands = $('[data-source]').value === 'tvmaze' ? await searchTVmaze(q) : await searchAniList(q, F.kind.value); renderCands(); }
+  const src = $('[data-source]').value;
+  try { cands = src === 'tvmaze' ? await searchTVmaze(q) : src === 'films' ? await searchFilms(q, false) : await searchAniList(q, F.kind.value); renderCands(); }
   catch (e) { cands = []; renderCands(e.message || 'The search did not work. Check the connection and try again.'); }
   btn.disabled = false; btn.textContent = 'Find poster';
 }
@@ -277,18 +279,21 @@ $('[data-source]').addEventListener('change', () => { if (!$('[data-posterbox]')
 /* ---------- already on the site? (any name, any list) ---------- */
 // "Your Name." and "your name" are the same; so are titles that share an AniList, TVmaze or IMDb id.
 const norm = s => fold(s).replace(/^the\s+/, '').replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
+const relYear = x => (x.info && (x.info.year || +(x.info.released || '').slice(0, 4))) || x.year || null; // release year
+// Remakes share a name (King Kong 1933, 1976, 2005): two years that are known and differ mean two titles.
+const yearsDiffer = (x, c) => { const a = relYear(x), b = c && relYear(c); return !!(a && b && Math.abs(a - b) > 1); };
 function dupesOf(title, cand, exceptId) {
   if (!data) return [];
   const names = new Set([title].concat((cand && cand.names) || []).map(norm).filter(Boolean));
   return data.items.filter(x => x.id !== exceptId && (
-    (cand && cand.info && x.info && x.info.src === cand.info.src && String(x.info.id) === String(cand.info.id))
-    || names.has(norm(x.title)) || (x.info && x.info.name && names.has(norm(x.info.name)))));
+    (cand && cand.info && cand.info.id && x.info && x.info.src === cand.info.src && String(x.info.id) === String(cand.info.id))
+    || ((names.has(norm(x.title)) || (x.info && x.info.name && names.has(norm(x.info.name)))) && !yearsDiffer(x, cand))));
 }
 function listName(x) {
   if (x.status === 'next') return 'To watch';
   if (x.status === 'watching') return 'Watching now';
   if (x.status === 'ongoing') return 'Ongoing';
-  return { anime: 'Anime series', movie: 'Anime movies', web: 'Web series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
+  return { anime: 'Anime series', movie: 'Anime movies', film: 'Movies', web: 'Web series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
 }
 const describe = x => `"${x.title}" (${listName(x)})`;
 const dupeNote = $('#f-dupe');
@@ -342,7 +347,7 @@ async function searchKitsu(q, kind) {
 // Wikipedia matches the start of a title ("panch" finds Panchayat); keep only pages about shows and films.
 async function searchWikipedia(q) {
   const r = await fetch('https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=prefixsearch&gpslimit=10&gpssearch='
-    + encodeURIComponent(q) + '&prop=description%7Cpageimages&piprop=thumbnail&pithumbsize=480');
+    + encodeURIComponent(q) + '&prop=description%7Cpageimages&piprop=thumbnail&pithumbsize=480&pilicense=any'); // posters are non-free files, which page images skip by default
   if (!r.ok) throw new Error('Wikipedia search failed (' + r.status + ').');
   const pages = Object.values(((await r.json()).query || {}).pages || {}).sort((a, b) => a.index - b.index);
   return pages.filter(p => /\b(series|show|sitcom|anime|film|drama)\b/i.test(p.description || '') && !/\bseason\b/i.test(p.title)).map(p => {
@@ -365,6 +370,9 @@ async function suggest(q) {
     const tv = tvAll.filter(c => fold(c.label).includes(firstWord)); // TVmaze also returns look-alikes ("Punch" for "panch")
     const seen = new Set(tv.map(c => norm(c.label)));
     found = tv.filter(c => norm(c.label).startsWith(norm(q).slice(0, 3))).concat(wiki.filter(c => !seen.has(norm(c.label)))).concat(tv.filter(c => !norm(c.label).startsWith(norm(q).slice(0, 3))));
+  } else if (kind === 'film') { // Wikipedia (posters are non-free files: pilicense=any): the start of a title first, then a full-text search for the rest
+    found = await settle(searchFilms(q, true));
+    if (found.length < 4 && q.length >= 3) { const seen = new Set(found.map(c => c.wd)); found = found.concat((await settle(searchFilms(q, false))).filter(c => !seen.has(c.wd))); }
   } else {
     found = await settle(searchKitsu(q, kind));
     if (!found.length) found = await settle(searchAniList(q, kind, 8));
@@ -400,6 +408,17 @@ function chooseSugg(i) {
       if (same) { picked = same; cands = [same, c].concat(al.filter(m => m !== same)); } else cands = [c].concat(al);
       renderCands(); updateDupeNote();
     }, () => { cands = [c].concat(others); renderCands(); });
+    return;
+  }
+  if (c.film) { // Wikidata gives the IMDb id, release day and genres; IMDb has the sharper poster
+    cands = [c].concat(others);
+    renderCands('Checking IMDb and the release date...');
+    withFacts(c).then(() => {
+      if (picked !== c) return;
+      updateDupeNote();
+      const imdb = c.info.src === 'imdb';
+      renderCands(imdb ? 'Wikipedia\'s poster is small. Keep "Find it for me" and GitHub adds the sharper IMDb poster a minute after you save, or pick one here.' : null, imdb ? 'auto' : null);
+    });
     return;
   }
   if (c.wiki) { // Wikipedia knows the name; TVmaze usually has the poster
@@ -451,11 +470,21 @@ function ask(heading, text, buttons) {
     box.firstChild.focus();
   });
 }
-function newId(kind, status, title) {
+function newId(kind, status, title, taken) {
   const base = (status === 'next' ? 'next-' : '') + kind + '-' + (slug(title) || 'title');
   let id = base, n = 2;
-  while (data.items.some(x => x.id === id)) id = `${base}-${n++}`;
+  while (data.items.some(x => x.id === id) || (taken && taken.has(id))) id = `${base}-${n++}`;
+  if (taken) taken.add(id);
   return id;
+}
+// A film from Wikipedia gets its IMDb and TMDB ids, first release day and genres from Wikidata before it is saved.
+function withFacts(c) {
+  if (!c || !c.film) return Promise.resolve(c);
+  if (!c.factsP) c.factsP = (c.wd ? filmFacts(c.wd) : Promise.resolve(null)).then(f => {
+    if (f) c.info = { src: 'imdb', id: f.imdb, name: c.label, year: f.released ? +f.released.slice(0, 4) : c.info.year, released: f.released || undefined, tmdb: f.tmdb || undefined, genres: f.genres };
+    return c;
+  }, () => c);
+  return c.factsP;
 }
 form.addEventListener('submit', async e => {
   e.preventDefault();
@@ -507,17 +536,21 @@ form.addEventListener('submit', async e => {
   const note = F.note.value.trim(); if (note) it.note = note;
   if (was && was.mark) it.mark = was.mark;
 
+  const frTarget = F.fr.value; // "franchise-id|section path", or empty
   saveBtn.disabled = true;
   let files = [], later = false;
   try {
-    if (pick === 'keep') { it.poster = was.poster; if (was.info) it.info = was.info; }
+    if (pick === 'keep') { it.poster = was.poster; if (was.info) it.info = was.info; if (was.posterFrom) it.posterFrom = was.posterFrom; }
     else if (chosen) {
-      say(fstatus, 'Making the poster...');
+      say(fstatus, chosen.film ? 'Checking IMDb and the release date...' : 'Making the poster...');
+      await withFacts(chosen);
       it.info = chosen.info;
+      if (chosen.film && it.info.src !== 'wikipedia') it.posterFrom = 'wikipedia'; // details from IMDb and Wikidata, this poster from Wikipedia
       try { const p = await makePoster(it.id, [chosen.image, chosen.thumb]); it.poster = p.name; files = p.files; }
       catch (err) { it.posterUrl = chosen.image || chosen.thumb; later = true; } // GitHub downloads it instead
     } else if (pick === 'auto') {
-      if (was && was.info) it.info = was.info;
+      if (picked && picked.film && fold(picked.label) === fold(title)) { await withFacts(picked); it.info = picked.info; } // the Action finds the poster by its IMDb id
+      else if (was && was.info) it.info = was.info;
       later = true; // GitHub looks it up after the save (tools/fetch_posters.py --ci)
     } else if (pick === 'none') {
       it.noPoster = true;
@@ -533,12 +566,17 @@ form.addEventListener('submit', async e => {
     const verb = was ? (was.status !== 'watched' && status === 'watched' ? 'Mark watched' : was.status !== 'ongoing' && status === 'ongoing' ? 'Mark ongoing' : was.status === 'next' && status === 'watching' ? 'Start watching' : 'Edit') : 'Add';
     const sha = await save(`${verb}: ${title}`, list => {
       const i = list.items.findIndex(x => x.id === it.id);
-      if (!was) { if (i !== -1) throw new Error('A title with this id was just added from somewhere else. Reload the page.'); list.items.push(it); return []; }
-      if (i === -1) throw new Error('This title was deleted from somewhere else. Reload the page.');
-      const old = list.items[i]; list.items[i] = it;
-      return old.poster && old.poster !== it.poster ? posterPaths(old.poster) : [];
+      let dels = [];
+      if (!was) { if (i !== -1) throw new Error('A title with this id was just added from somewhere else. Reload the page.'); list.items.push(it); }
+      else {
+        if (i === -1) throw new Error('This title was deleted from somewhere else. Reload the page.');
+        const old = list.items[i]; list.items[i] = it;
+        if (old.poster && old.poster !== it.poster) dels = posterPaths(old.poster);
+      }
+      if (frTarget) addToSection(list, frTarget, it.id);
+      return dels;
     }, files);
-    resetForm(); renderRows();
+    resetForm(); refreshAll();
     say(fstatus, `${was ? 'Saved' : 'Added'} "${title}". binge.harver.in shows it in about a minute` + (later ? '; GitHub adds the poster a minute or two after that.' : '.'), 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
     F.title.focus();
   } catch (err) { say(fstatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
@@ -567,7 +605,7 @@ function renderRows() {
     if (f === 'watching' && it.status !== 'watching') return false;
     if (f === 'ongoing' && it.status !== 'ongoing') return false;
     if (f === 'noposter' && it.poster) return false;
-    if (['anime', 'movie', 'web'].includes(f) && (it.kind !== f || it.status === 'next')) return false;
+    if (['anime', 'movie', 'film', 'web'].includes(f) && (it.kind !== f || it.status === 'next')) return false;
     const h = fold(it.title + ' ' + (it.note || ''));
     return words.every(w => h.includes(w));
   });
@@ -588,6 +626,7 @@ function loadIntoForm(it, patch) {
   if (v.group) F.group.value = v.group;
   F.title.value = v.title; F.note.value = v.note || '';
   putDate(F.fromPrec, F.from, v.from || ''); putDate(F.toPrec, F.to, v.to || '');
+  frHelp(it.id);
   $('[data-form-h]').textContent = 'Edit "' + it.title + '"';
   saveBtn.textContent = 'Save changes'; $('[data-cancel-edit]').hidden = false;
   cands = []; renderCands(it.poster ? 'Keep the poster, or search again with Find poster to change it.' : 'This title has no poster. Use Find poster to look for one.');
@@ -606,7 +645,8 @@ rows.addEventListener('click', e => {
   if (act === 'del') {
     toDelete = it;
     $('[data-cf-h]').textContent = `Delete "${it.title}"?`;
-    $('[data-cf-text]').textContent = 'It disappears from binge.harver.in, poster included. GitHub keeps the old version in the repository history if you need it back.';
+    const inFr = frPlaces(it.id);
+    $('[data-cf-text]').textContent = 'It disappears from binge.harver.in, poster included' + (inFr.length ? ', and leaves ' + inFr.join(', ') : '') + '. GitHub keeps the old version in the repository history if you need it back.';
     confirmDlg.showModal(); $('[data-cf-no]').focus();
   }
 });
@@ -620,13 +660,445 @@ $('[data-cf-yes]').addEventListener('click', async () => {
       const i = list.items.findIndex(x => x.id === it.id);
       if (i === -1) return [];
       const [old] = list.items.splice(i, 1);
+      dropFromFranchises(list, it.id);
       return posterPaths(old.poster);
     });
     if (editing && editing.id === it.id) resetForm();
-    renderRows();
+    refreshAll();
     lq.focus({ preventScroll: true }); // its row (and the button that was focused) is gone
     say(lstatus, `Deleted "${it.title}". The site updates in about a minute.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
   } catch (err) { say(lstatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
+});
+
+/* ---------- franchises: his own shelves, any titles from any tab ---------- */
+// A franchise is { id, name, sections: [{ name, items: [ids], sections?: [...] }] }, or a link card { id, name, link, note }.
+// Sections are addressed by their path of indexes: "2" is the third section, "2.0" its first subsection.
+function secAt(f, path) {
+  let s = f;
+  for (const i of String(path).split('.')) { s = ((s && s.sections) || [])[+i]; if (!s) return null; }
+  return s;
+}
+function eachSec(secs, fn, depth = 0) { (secs || []).forEach(s => { fn(s, depth); eachSec(s.sections, fn, depth + 1); }); }
+function secOptions(f) {
+  const out = [];
+  const walk = (secs, path, names) => (secs || []).forEach((s, i) => {
+    const p = path.concat(i), n = names.concat(s.name || 'Untitled section');
+    out.push([p.join('.'), n.join(' › ')]);
+    walk(s.sections, p, n);
+  });
+  walk(f.sections, [], []);
+  return out;
+}
+function addToSection(list, target, id) {
+  const cut = target.indexOf('|'), fid = target.slice(0, cut), f = (list.franchises || []).find(x => x.id === fid), s = f && secAt(f, target.slice(cut + 1));
+  if (!s) throw new Error('That franchise section was changed from somewhere else. Reload the page and pick it again.');
+  s.items = s.items || [];
+  if (!s.items.includes(id)) s.items.push(id);
+}
+function dropFromFranchises(list, id) { (list.franchises || []).forEach(f => eachSec(f.sections, s => { if (s.items) s.items = s.items.filter(x => x !== id); })); }
+function frPlaces(id) {
+  const out = [];
+  ((data && data.franchises) || []).forEach(f => secOptions(f).forEach(([p, n]) => {
+    if ((secAt(f, p).items || []).includes(id)) out.push(f.name + (f.sections.length > 1 || n.includes(' › ') ? ' › ' + n : ''));
+  }));
+  return out;
+}
+function frHelp(id) {
+  const inn = id ? frPlaces(id) : [];
+  $('[data-fr-help]').textContent = (inn.length ? 'Already in ' + inn.join(', ') + '. ' : '') + 'Picking one adds the title to the end of that section. Change its place under Franchises.';
+}
+function fillFrSelect() {
+  const sel = F.fr, keep = sel.value;
+  sel.innerHTML = '<option value="">None</option>' + (data.franchises || []).filter(f => !f.link && (f.sections || []).length).map(f =>
+    `<optgroup label="${esc(f.name)}">${secOptions(f).map(([p, n]) => `<option value="${esc(f.id + '|' + p)}">${esc(n)}</option>`).join('')}</optgroup>`).join('');
+  sel.value = keep;
+  if (sel.value !== keep) sel.value = '';
+}
+function refreshAll() {
+  renderRows(); fillFrSelect();
+  if (!feDirty) openFr(fe && !fe.isNew ? fe.id : null); else renderFrPick();
+}
+
+const frPick = $('[data-fr-pick]'), frEd = $('[data-fr-ed]'), frSecs = $('[data-fr-secs]'), frStatus = $('[data-fr-status]');
+let fe = null, feDirty = false; // a working copy of the franchise being edited, and whether it has unsaved changes
+const itemById = id => data.items.find(x => x.id === id);
+function renderFrPick() {
+  const list = data.franchises || [];
+  frPick.innerHTML = (fe && fe.isNew ? `<option value="">${esc(fe.name.trim() || 'New franchise')} (not saved yet)</option>` : '')
+    + list.map(f => `<option value="${esc(f.id)}">${esc(f.name)} ${f.link ? '(link)' : `(${frIds(f).length})`}</option>`).join('');
+  frPick.value = fe ? (fe.isNew ? '' : fe.id) : '';
+  frPick.disabled = !list.length && !fe;
+}
+function openFr(id) { // the franchise with this id, else the first one
+  const list = data.franchises || [], f = list.find(x => x.id === id) || list[0];
+  fe = f ? Object.assign(JSON.parse(JSON.stringify(f)), { pos: list.indexOf(f) }) : null;
+  feDirty = false; say(frStatus, '');
+  frEd.hidden = !fe;
+  if (fe) { fillFeTop(); renderSecs(); }
+  renderFrPick();
+}
+function fillFeTop() {
+  $('[data-fr-name]').value = fe.name || ''; $('[data-fr-link]').value = fe.link || ''; $('[data-fr-note]').value = fe.note || '';
+  $('#fr-name-err').hidden = true; $('[data-fr-name]').setAttribute('aria-invalid', 'false');
+}
+function feRow(id, path, i) {
+  const x = itemById(id);
+  if (!x) return '';
+  const pic = x.poster ? `<img class="thumb" src="${esc(made.get(x.id) || posterSrc(x, true))}" width="32" height="48" alt="" loading="lazy" data-letter="${esc(letter(x.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(x.title))}</span>`;
+  const meta = [KIND[x.kind], relYear(x), x.status === 'next' ? 'To watch' : x.status === 'watching' ? 'Watching now' : null].filter(Boolean).join(' · '), t = esc(x.title);
+  return `<li class="fe-item" data-path="${path}" data-i="${i}">${pic}<span><span class="t">${t}</span><span class="sub">${esc(meta)}</span></span>`
+    + `<span class="fe-acts"><button class="btn" type="button" data-a="it-up" aria-label="Move ${t} up">↑</button><button class="btn" type="button" data-a="it-down" aria-label="Move ${t} down">↓</button>`
+    + `<button class="btn" type="button" data-a="it-del" aria-label="Take ${t} out of this franchise">Remove</button></span></li>`;
+}
+function feSec(s, path, depth, siblings) {
+  const what = depth ? 'subsection' : 'section', label = esc(s.name || 'this ' + what);
+  return `<div class="fe-sec${depth ? ' fe-sub' : ''}" data-path="${path}">`
+    + `<div class="fe-head"><input class="fe-name" data-path="${path}" value="${esc(s.name || '')}" maxlength="80" autocomplete="off" aria-label="${depth ? 'Subsection' : 'Section'} name" placeholder="${!depth && siblings === 1 ? 'Section name (hidden while it is the only one)' : 'Name this ' + what}">`
+    + `<span class="fe-acts"><button class="btn" type="button" data-a="sec-up" aria-label="Move ${label} up">↑</button><button class="btn" type="button" data-a="sec-down" aria-label="Move ${label} down">↓</button>`
+    + (depth ? '' : '<button class="btn" type="button" data-a="sub-add">Add subsection</button>') + `<button class="btn" type="button" data-a="sec-del">Delete ${what}</button></span></div>`
+    + `<ol class="fe-items">${(s.items || []).map((id, i) => feRow(id, path, i)).join('')}</ol>`
+    + `<button class="btn fe-add" type="button" data-a="add">Add titles</button>`
+    + (s.sections || []).map((c, i) => feSec(c, path + '.' + i, depth + 1, s.sections.length)).join('')
+    + '</div>';
+}
+function renderSecs(focus) {
+  const link = !!(fe.link || '').trim(), n = (data.franchises || []).length + (fe.isNew ? 1 : 0);
+  frSecs.innerHTML = link ? '<p class="help">A link card holds no titles. Clear the link to give it sections.</p>' : (fe.sections || []).map((s, i) => feSec(s, String(i), 0, fe.sections.length)).join('');
+  $('[data-fr-addsec]').hidden = link;
+  $('[data-fr-notebox]').hidden = !link;
+  $('[data-fr-pos]').textContent = `Place on the Franchises tab: ${fe.pos + 1} of ${n}`;
+  $('[data-fr-up]').disabled = fe.pos <= 0; $('[data-fr-down]').disabled = fe.pos >= n - 1;
+  $('[data-fr-del]').hidden = !!fe.isNew;
+  if (focus) { const el = frSecs.querySelector(focus); if (el) el.focus(); }
+}
+function dirty() { feDirty = true; say(frStatus, 'Not saved yet.'); }
+function pathOf(target) {
+  let out = null;
+  const walk = (secs, pre) => (secs || []).forEach((s, i) => { const p = pre ? pre + '.' + i : String(i); if (s === target) out = p; walk(s.sections, p); });
+  walk(fe.sections, '');
+  return out;
+}
+// Up and down follow the order on the site: past the top or bottom of a section, a title moves into the one before or after.
+function moveItem(path, i, step) {
+  const all = []; eachSec(fe.sections, s => { s.items = s.items || []; all.push(s); });
+  const s = secAt(fe, path), j = i + step;
+  if (j >= 0 && j < s.items.length) { [s.items[i], s.items[j]] = [s.items[j], s.items[i]]; return [path, j]; }
+  const t = all[all.indexOf(s) + step];
+  if (!t) return [path, i];
+  const [id] = s.items.splice(i, 1);
+  if (step < 0) { t.items.push(id); return [pathOf(t), t.items.length - 1]; }
+  t.items.unshift(id); return [pathOf(t), 0];
+}
+function sibArr(path) { const p = path.split('.'), i = +p.pop(), parent = p.join('.'); return [parent ? secAt(fe, parent).sections : fe.sections, i, parent]; }
+frSecs.addEventListener('input', e => { if (e.target.matches('.fe-name')) { secAt(fe, e.target.dataset.path).name = e.target.value; dirty(); } });
+frSecs.addEventListener('click', async e => {
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const a = b.dataset.a, row = b.closest('.fe-item'), path = (row || b.closest('.fe-sec')).dataset.path;
+  if (a === 'it-up' || a === 'it-down') {
+    const [p, i] = moveItem(path, +row.dataset.i, a === 'it-up' ? -1 : 1); dirty();
+    renderSecs(`.fe-item[data-path="${p}"][data-i="${i}"] [data-a="${a}"]`);
+  } else if (a === 'it-del') {
+    secAt(fe, path).items.splice(+row.dataset.i, 1); dirty();
+    renderSecs(`.fe-sec[data-path="${path}"] > .fe-add`);
+  } else if (a === 'sec-up' || a === 'sec-down') {
+    const [arr, i, parent] = sibArr(path), j = i + (a === 'sec-up' ? -1 : 1);
+    if (j < 0 || j >= arr.length) return;
+    [arr[i], arr[j]] = [arr[j], arr[i]]; dirty();
+    renderSecs(`.fe-sec[data-path="${parent ? parent + '.' + j : j}"] > .fe-head [data-a="${a}"]`);
+  } else if (a === 'sub-add') {
+    const s = secAt(fe, path); s.sections = s.sections || []; s.sections.push({ name: '', items: [] }); dirty();
+    renderSecs(`.fe-sec[data-path="${path}.${s.sections.length - 1}"] .fe-name`);
+  } else if (a === 'sec-del') {
+    const s = secAt(fe, path), ids = []; eachSec([s], x => ids.push(...(x.items || [])));
+    if (ids.length && await ask(`Delete ${s.name ? '"' + s.name + '"' : 'this section'}?`, `Its ${ids.length} title${ids.length > 1 ? 's leave' : ' leaves'} this franchise and stay${ids.length > 1 ? '' : 's'} on Binge Log.`, [['del', 'Delete it', true], ['cancel', 'Keep it']]) !== 'del') return;
+    const [arr, i] = sibArr(path); arr.splice(i, 1); dirty(); renderSecs();
+    $('[data-fr-addsec]').focus();
+  } else if (a === 'add') openPick(path);
+});
+$('[data-fr-name]').addEventListener('input', e => { fe.name = e.target.value; dirty(); if (fe.isNew) renderFrPick(); });
+$('[data-fr-note]').addEventListener('input', e => { fe.note = e.target.value; dirty(); });
+$('[data-fr-link]').addEventListener('input', e => { const had = !!(fe.link || '').trim(); fe.link = e.target.value; dirty(); if (had !== !!fe.link.trim()) renderSecs(); });
+$('[data-fr-up]').addEventListener('click', () => { fe.pos--; dirty(); renderSecs(); if ($('[data-fr-up]').disabled) $('[data-fr-down]').focus(); });
+$('[data-fr-down]').addEventListener('click', () => { fe.pos++; dirty(); renderSecs(); if ($('[data-fr-down]').disabled) $('[data-fr-up]').focus(); });
+$('[data-fr-addsec]').addEventListener('click', () => { fe.sections = fe.sections || []; fe.sections.push({ name: '', items: [] }); dirty(); renderSecs(`.fe-sec[data-path="${fe.sections.length - 1}"] .fe-name`); });
+async function leaveFe() {
+  if (!fe || !feDirty) return true;
+  return await ask(`Discard the changes to "${fe.name.trim() || 'the new franchise'}"?`, 'They are not saved yet.', [['go', 'Discard changes', true], ['cancel', 'Keep editing']]) === 'go';
+}
+frPick.addEventListener('change', async () => {
+  const id = frPick.value;
+  if (!(await leaveFe())) { renderFrPick(); return; }
+  if (id || !(fe && fe.isNew)) openFr(id);
+});
+$('[data-fr-new]').addEventListener('click', async () => {
+  if (!(await leaveFe())) return;
+  fe = { id: '', name: '', sections: [{ name: '', items: [] }], isNew: true, pos: (data.franchises || []).length };
+  feDirty = false; frEd.hidden = false; fillFeTop(); renderSecs(); renderFrPick(); say(frStatus, '');
+  $('[data-fr-name]').focus();
+});
+$('[data-fr-reset]').addEventListener('click', () => { openFr(fe.isNew ? null : fe.id); say(frStatus, 'Changes undone.'); });
+function cleanFr() {
+  const name = (fe.name || '').trim(), link = (fe.link || '').trim();
+  if (!name) return { err: 'Name the franchise first.', field: 'name' };
+  const f = { id: fe.id, name };
+  if (link) {
+    if (!/^https:\/\/[^\s"<>]+$/.test(link)) return { err: 'The link must be a full address that starts with https://.', field: 'link' };
+    f.link = link;
+    const note = (fe.note || '').trim(); if (note) f.note = note;
+    return { f };
+  }
+  const count = s => (s.items || []).length + (s.sections || []).reduce((n, c) => n + count(c), 0);
+  const tidy = secs => (secs || []).map(s => { const o = { name: (s.name || '').trim(), items: (s.items || []).filter(id => itemById(id)) }; const sub = tidy(s.sections); if (sub.length) o.sections = sub; return o; }).filter(count);
+  f.sections = tidy(fe.sections);
+  if (!frIds(f).length) return { err: 'Add at least one title, or give it a link.' };
+  let unnamed = false;
+  eachSec(f.sections, (s, d) => { if (!s.name && (d || f.sections.length > 1 || s.sections)) unnamed = true; });
+  if (unnamed) return { err: 'Name every section and subsection that has titles. Empty ones are left out when you save.' };
+  return { f };
+}
+$('[data-fr-save]').addEventListener('click', async () => {
+  const r = cleanFr(), nameEl = $('[data-fr-name]'), btn = $('[data-fr-save]');
+  nameEl.setAttribute('aria-invalid', String(r.field === 'name')); $('#fr-name-err').hidden = r.field !== 'name';
+  if (r.err) { say(frStatus, r.err, 'bad'); if (r.field) $(r.field === 'name' ? '[data-fr-name]' : '[data-fr-link]').focus(); return; }
+  const f = r.f, wasNew = fe.isNew, pos = fe.pos;
+  if (wasNew) { const base = slug(f.name) || 'franchise'; let id = base, n = 2; while ((data.franchises || []).some(x => x.id === id)) id = `${base}-${n++}`; f.id = id; }
+  btn.disabled = true; say(frStatus, 'Saving to GitHub...');
+  try {
+    const sha = await save(`${wasNew ? 'Add franchise' : 'Edit franchise'}: ${f.name}`, list => {
+      list.franchises = list.franchises || [];
+      const i = list.franchises.findIndex(x => x.id === f.id);
+      if (wasNew && i !== -1) throw new Error('A franchise with this name was just added from somewhere else. Reload the page.');
+      if (!wasNew && i === -1) throw new Error('This franchise was deleted from somewhere else. Reload the page.');
+      if (i !== -1) list.franchises.splice(i, 1);
+      const ok = new Set(list.items.map(x => x.id));
+      eachSec(f.sections, s => { s.items = s.items.filter(id => ok.has(id)); });
+      list.franchises.splice(Math.min(pos, list.franchises.length), 0, f);
+      return [];
+    });
+    feDirty = false; openFr(f.id); renderRows(); fillFrSelect();
+    say(frStatus, `Saved "${f.name}". binge.harver.in shows it in about a minute.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+  } catch (err) { say(frStatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
+  btn.disabled = false;
+});
+$('[data-fr-del]').addEventListener('click', async () => {
+  const { id, name } = fe;
+  if (await ask(`Delete the franchise "${name}"?`, 'Only the shelf goes: every title in it stays on Binge Log. GitHub keeps the old version in the repository history.', [['del', 'Delete franchise', true], ['cancel', 'Keep it']]) !== 'del') return;
+  say(frStatus, 'Deleting...');
+  try {
+    const sha = await save(`Delete franchise: ${name}`, list => { list.franchises = (list.franchises || []).filter(x => x.id !== id); return []; });
+    feDirty = false; openFr(null); fillFrSelect(); frPick.focus();
+    say(frStatus, `Deleted the franchise "${name}". Its titles are still on the site.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+  } catch (err) { say(frStatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
+});
+
+/* ---------- add titles to a franchise section ---------- */
+const ptDlg = $('[data-pickt]'), ptRows = $('[data-pt-rows]'), ptQ = $('[data-pt-q]'), ptK = $('[data-pt-k]');
+let ptPath = null, ptSel = new Set();
+function openPick(path) {
+  ptPath = path; ptSel = new Set();
+  const s = secAt(fe, path);
+  $('[data-pt-h]').textContent = `Add titles to "${s.name || fe.name.trim() || 'the new franchise'}"`;
+  ptQ.value = ''; ptK.value = ''; renderPick(); ptDlg.showModal(); ptQ.focus();
+}
+function ptCount() { const b = $('[data-pt-ok]'); b.textContent = ptSel.size ? `Add ${ptSel.size} title${ptSel.size > 1 ? 's' : ''}` : 'Add'; b.disabled = !ptSel.size; }
+function renderPick() {
+  const here = new Set(secAt(fe, ptPath).items || []), inFr = new Set(frIds(fe));
+  const words = fold(ptQ.value).split(/\s+/).filter(Boolean), k = ptK.value;
+  const list = data.items.filter(x => (!k || x.kind === k) && words.every(w => fold(x.title + ' ' + ((x.info && x.info.name) || '')).includes(w)))
+    .sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
+  ptRows.innerHTML = list.map(x => {
+    const on = here.has(x.id), note = on ? 'already here' : inFr.has(x.id) ? 'in another section' : '';
+    return `<li><label class="pt-row"><input type="checkbox" value="${esc(x.id)}"${on || ptSel.has(x.id) ? ' checked' : ''}${on ? ' disabled' : ''}><span><span class="t">${esc(x.title)}</span><span class="sub">${esc([KIND[x.kind], relYear(x), note].filter(Boolean).join(' · '))}</span></span></label></li>`;
+  }).join('') || '<li class="state">Nothing matches.</li>';
+  ptCount();
+}
+ptQ.addEventListener('input', renderPick);
+ptK.addEventListener('change', renderPick);
+ptRows.addEventListener('change', e => { const c = e.target; if (c.type !== 'checkbox') return; if (c.checked) ptSel.add(c.value); else ptSel.delete(c.value); ptCount(); });
+$('[data-pt-no]').addEventListener('click', () => ptDlg.close());
+ptDlg.addEventListener('click', e => { if (e.target === ptDlg) ptDlg.close(); });
+$('[data-pt-ok]').addEventListener('click', () => {
+  const s = secAt(fe, ptPath); s.items = s.items || [];
+  ptSel.forEach(id => { if (!s.items.includes(id)) s.items.push(id); });
+  ptDlg.close(); dirty(); renderSecs(`.fe-sec[data-path="${ptPath}"] > .fe-add`);
+});
+
+/* ---------- import: read another site's list here, tick, then one commit ---------- */
+const IM = {
+  json: { accept: '.json,application/json', name: 'a Binge Log file', how: 'A Binge Log JSON file: a backup, or the JSON export from any Binge Log page (Export, then JSON). Its franchises can come too.' },
+  mal: { accept: '.xml,.gz', name: 'MyAnimeList', how: 'On MyAnimeList, open Export (myanimelist.net/panel.php?go=export), export the anime list, and pick the .xml.gz file it downloads as it is. AniList fills in posters and details.' },
+  anilist: { name: 'AniList', how: 'Type the AniList username. The list must be public.' },
+  letterboxd: { accept: '.zip,.csv', name: 'Letterboxd', how: 'On Letterboxd, open Settings, then Data, then Export your data, and pick the ZIP it downloads, or watched.csv, diary.csv or watchlist.csv from inside it. Watchlist films come in as To watch.' },
+  imdb: { accept: '.csv', name: 'IMDb', how: 'On IMDb, open your ratings, your watchlist or a list, choose Export, and pick the CSV once it is ready. Rated titles come in as Watched, the rest as To watch.' },
+  csv: { accept: '.csv,text/csv', name: 'a CSV file', how: 'Any CSV with a Title or Name column. It can also have Year, Type (anime, movie, series), Status (watched, watching, plan to watch), Started, Finished, IMDb ID, MAL ID and Note.' }
+};
+const ST = [['watched', 'Watched'], ['ongoing', 'Ongoing'], ['watching', 'Watching now'], ['next', 'To watch']];
+const imStatus = $('[data-im-status]'), imStatus2 = $('[data-im-status2]'), imOut = $('[data-im-out]'), imFile = $('[data-im-file]');
+let imCands = [], imFrs = [], imFrom = '';
+const imSrc = () => ($('input[name=im-src]:checked') || {}).value || 'json';
+function setImSrc() {
+  const s = imSrc();
+  $('[data-im-how]').textContent = IM[s].how;
+  $('[data-im-userbox]').hidden = s !== 'anilist'; $('[data-im-filebox]').hidden = s === 'anilist';
+  imFile.accept = IM[s].accept || ''; imFile.value = '';
+  imOut.hidden = true; say(imStatus, '');
+}
+$$('input[name=im-src]').forEach(r => r.addEventListener('change', setImSrc));
+// MyAnimeList's file has ids and names only: AniList adds the English title, format, year, genres and poster, 50 titles a request.
+async function withAniList(cands) {
+  const ids = [...new Set(cands.map(c => c.mal).filter(Boolean))], found = new Map();
+  for (let i = 0; i < ids.length; i += 50) {
+    say(imStatus, `Getting posters and details from AniList (${Math.min(i + 50, ids.length)} of ${ids.length})...`);
+    const r = await fetch('https://graphql.anilist.co', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({ query: `query($ids:[Int]){Page(perPage:50){media(idMal_in:$ids,type:ANIME){${AL_FIELDS}}}}`, variables: { ids: ids.slice(i, i + 50) } }) }).catch(() => null);
+    if (r && r.status === 429) throw new Error('AniList is busy (rate limit). Wait a minute and press Read the list again.');
+    if (!r || !r.ok) break; // keep what MyAnimeList gave
+    ((((await r.json()).data || {}).Page || {}).media || []).forEach(m => found.set(m.idMal, m));
+  }
+  return cands.map(c => {
+    const m = found.get(c.mal); if (!m) return c;
+    const name = m.title.english || m.title.romaji;
+    return Object.assign({}, c, { title: name || c.title, kind: m.format === 'MOVIE' ? 'movie' : 'anime', anilist: m.id, posterUrl: (m.coverImage || {}).extraLarge || (m.coverImage || {}).large,
+      info: { src: 'anilist', id: m.id, mal: m.idMal, name, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, genres: m.genres || [] } });
+  });
+}
+// Same id on AniList, MyAnimeList or IMDb, or the same name from the same years.
+function matchOf(c) {
+  const hit = data.items.find(x => x.info && ((c.anilist && x.info.src === 'anilist' && +x.info.id === +c.anilist) || (c.mal && +x.info.mal === +c.mal) || (c.imdb && x.info.src === 'imdb' && x.info.id === c.imdb)));
+  if (hit) return hit;
+  const names = [c.title, c.info && c.info.name].filter(Boolean).map(norm);
+  return data.items.find(x => (names.includes(norm(x.title)) || (x.info && x.info.name && names.includes(norm(x.info.name)))) && !yearsDiffer(x, c)) || null;
+}
+// Only known fields, of the right type, leave an imported file.
+function cleanInfo(i) {
+  if (!i || typeof i !== 'object') return undefined;
+  const str = v => typeof v === 'string' ? v.slice(0, 200) : undefined, num = v => v !== null && v !== '' && Number.isFinite(+v) ? +v : undefined;
+  const o = { src: ['anilist', 'tvmaze', 'imdb', 'wikipedia', 'kitsu', 'mal'].includes(i.src) ? i.src : undefined, id: typeof i.id === 'number' ? i.id : str(i.id),
+    mal: num(i.mal), name: str(i.name), format: str(i.format), eps: num(i.eps), year: num(i.year), net: str(i.net), tmdb: num(i.tmdb),
+    released: /^\d{4}-\d{2}-\d{2}$/.test(i.released || '') ? i.released : undefined,
+    genres: Array.isArray(i.genres) ? i.genres.filter(g => typeof g === 'string').slice(0, 8) : undefined,
+    page: typeof i.page === 'string' && /^https:\/\/en\.wikipedia\.org\/wiki\//.test(i.page) ? i.page : undefined };
+  return o.src ? JSON.parse(JSON.stringify(o)) : undefined;
+}
+const fam = k => k === 'film' ? 'f' : k === 'web' ? 'w' : 'a';
+function imRow(c, i) {
+  const pic = c.posterUrl ? `<img class="thumb" src="${esc(c.posterUrl)}" width="32" height="48" alt="" loading="lazy" data-letter="${esc(letter(c.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(c.title))}</span>`;
+  const meta = [KIND[c.kind], relYear(c), c.to ? 'finished ' + c.to : c.from ? 'started ' + c.from : ''].filter(Boolean).join(' · '), t = esc(c.title);
+  if (c.match) return `<li class="im-row">${pic}<span><span class="t">${t}</span><span class="sub">${esc(meta)}. On Binge Log as ${esc(describe(c.match))}</span></span></li>`;
+  return `<li class="im-row"><label class="im-main"><input type="checkbox" data-i="${i}"${c.tick ? ' checked' : ''}>${pic}<span><span class="t">${t}</span><span class="sub">${esc(meta)}</span></span></label>`
+    + `<span class="im-sel"><select data-i="${i}" data-k="status" aria-label="Status for ${t}">${ST.map(([v, l]) => `<option value="${v}"${c.status === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`
+    + (c.kind === 'web' ? `<select data-i="${i}" data-k="group" aria-label="Web series group for ${t}">${Object.entries(GROUPS).map(([v, l]) => `<option value="${v}"${c.group === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` : '') + '</span></li>';
+}
+function imCount() { const n = imCands.filter(c => !c.match && c.tick).length, b = $('[data-im-add]'); b.textContent = n ? `Add ${n} title${n > 1 ? 's' : ''}` : 'Add ticked titles'; b.disabled = !n; }
+function showImport(cands, frs) {
+  const dropped = cands.filter(c => c.status === 'dropped').length, seen = new Set();
+  imCands = cands.filter(c => {
+    if (c.status === 'dropped' || !c.title || !KIND[c.kind]) return false;
+    const k = norm(c.title) + '|' + (relYear(c) || '') + '|' + fam(c.kind);
+    if (seen.has(k)) return false; seen.add(k); return true;
+  });
+  imCands.forEach(c => {
+    if (!ST.some(([v]) => v === c.status)) c.status = 'watched';
+    c.match = matchOf(c); c.tick = !c.match; c.read = c.status;
+    if (c.kind === 'web' && !GROUPS[c.group]) c.group = 'hollywood';
+  });
+  imFrs = Array.isArray(frs) ? frs : [];
+  const fresh = imCands.filter(c => !c.match).length, dups = imCands.length - fresh;
+  $('[data-im-count]').textContent = fresh ? `${fresh} new title${fresh > 1 ? 's' : ''} to add` : 'Nothing new to add';
+  $('[data-im-rows]').innerHTML = imCands.map((c, i) => c.match ? '' : imRow(c, i)).join('');
+  $('[data-im-dupebox]').hidden = !dups;
+  $('[data-im-dupesum]').textContent = `Already on Binge Log (${dups})`;
+  $('[data-im-dupes]').innerHTML = imCands.map((c, i) => c.match ? imRow(c, i) : '').join('');
+  $('[data-im-frbox]').hidden = !imFrs.length;
+  $('[data-im-frtext]').textContent = `Also add its ${imFrs.length} franchise${imFrs.length > 1 ? 's' : ''}, with the titles that end up on Binge Log (a name you already use is skipped)`;
+  $('[data-im-setall]').value = '';
+  imOut.hidden = false; imCount();
+  say(imStatus, `Read ${cands.length} title${cands.length === 1 ? '' : 's'} from ${imFrom}` + (dropped ? `. ${dropped} dropped title${dropped > 1 ? 's were' : ' was'} left out: Binge Log has no dropped list.` : '.'), 'good');
+}
+$('[data-im-read]').addEventListener('click', async () => {
+  const s = imSrc(), file = imFile.files[0], user = $('[data-im-user]').value.trim(), btn = $('[data-im-read]');
+  if (s === 'anilist' ? !user : !file) { say(imStatus, s === 'anilist' ? 'Type the AniList username first.' : 'Choose the file first.', 'bad'); (s === 'anilist' ? $('[data-im-user]') : imFile).focus(); return; }
+  if (file && s !== 'anilist' && file.size > 40e6) { say(imStatus, 'That file is too big to be a list export.', 'bad'); return; }
+  btn.disabled = true; imOut.hidden = true; say(imStatus, 'Reading...'); say(imStatus2, '');
+  imFrom = s === 'anilist' ? `AniList (${user})` : IM[s].name;
+  try {
+    let cands, frs = [];
+    if (s === 'json') ({ cands, franchises: frs } = readBingeJSON(await file.text()));
+    else if (s === 'mal') cands = await withAniList(readMAL(/\.gz$/i.test(file.name) ? await gunzip(file) : await file.text()));
+    else if (s === 'anilist') cands = await readAniList(user);
+    else if (s === 'letterboxd') cands = await readLetterboxd(file);
+    else if (s === 'imdb') cands = readIMDb(await file.text());
+    else cands = readCSV(await file.text());
+    if (!cands.length) throw new Error('No titles found there.');
+    showImport(cands, frs);
+  } catch (e) { say(imStatus, e.message || 'That did not work.', 'bad'); }
+  btn.disabled = false;
+});
+$('[data-im-rows]').addEventListener('change', e => {
+  const el = e.target, c = imCands[+el.dataset.i]; if (!c) return;
+  if (el.type === 'checkbox') c.tick = el.checked;
+  else if (el.dataset.k === 'status') c.status = el.value;
+  else if (el.dataset.k === 'group') c.group = el.value;
+  imCount();
+});
+function tickAll(on) { imCands.forEach(c => { if (!c.match) c.tick = on; }); $$('[data-im-rows] input[type=checkbox]').forEach(b => { b.checked = on; }); imCount(); }
+$('[data-im-all]').addEventListener('click', () => tickAll(true));
+$('[data-im-none]').addEventListener('click', () => tickAll(false));
+$('[data-im-setall]').addEventListener('change', e => {
+  imCands.forEach(c => { if (!c.match) c.status = e.target.value || c.read; });
+  $$('[data-im-rows] select[data-k=status]').forEach(s => { s.value = imCands[+s.dataset.i].status; });
+});
+$('[data-im-add]').addEventListener('click', async () => {
+  const pick = imCands.filter(c => !c.match && c.tick); if (!pick.length) return;
+  const btn = $('[data-im-add]'), taken = new Set(), idMap = new Map();
+  const day = v => typeof v === 'string' && /^\d{4}(-\d{2}(-\d{2})?)?$/.test(v) ? v : '';
+  imCands.forEach(c => { if (c.id && c.match) idMap.set(c.id, c.match.id); });
+  const items = pick.map(c => {
+    const own = typeof c.id === 'string' && /^[a-z0-9-]{1,90}$/.test(c.id) && !data.items.some(x => x.id === c.id) && !taken.has(c.id);
+    const id = own ? c.id : newId(c.kind, c.status, c.title, taken);
+    if (own) taken.add(id);
+    if (c.id) idMap.set(c.id, id);
+    const it = { id, title: String(c.title).slice(0, 200), kind: c.kind, status: c.status };
+    if (it.kind === 'web') it.group = c.group;
+    if (it.status !== 'next' && day(c.from)) it.from = day(c.from);
+    if ((it.status === 'watched' || it.status === 'ongoing') && day(c.to)) it.to = day(c.to);
+    if (c.note) it.note = String(c.note).slice(0, 120);
+    it.info = cleanInfo(c.info) || (it.kind === 'film' ? cleanInfo({ src: 'imdb', id: c.imdb, name: it.title, year: c.year }) : c.mal ? cleanInfo({ src: 'mal', mal: c.mal, name: it.title }) : undefined);
+    if (!it.info) delete it.info;
+    if (typeof c.posterUrl === 'string' && /^https:\/\//.test(c.posterUrl)) it.posterUrl = c.posterUrl;
+    return it;
+  });
+  const frs = !$('[data-im-frbox]').hidden && $('[data-im-fr]').checked ? imFrs : [];
+  btn.disabled = true; say(imStatus2, 'Saving to GitHub...');
+  try {
+    let addedFr = 0;
+    const sha = await save(`Import: ${items.length} title${items.length > 1 ? 's' : ''} from ${imFrom}`, list => {
+      const have = new Set(list.items.map(x => x.id));
+      items.forEach(it => { if (!have.has(it.id)) list.items.push(it); });
+      addedFr = 0;
+      if (frs.length) {
+        list.franchises = list.franchises || [];
+        const ok = new Set(list.items.map(x => x.id));
+        const map = secs => (Array.isArray(secs) ? secs : []).map(s => {
+          const o = { name: String((s && s.name) || '').slice(0, 80), items: ((s && Array.isArray(s.items)) ? s.items : []).map(id => idMap.get(id)).filter(id => id && ok.has(id)) };
+          const sub = map(s && s.sections); if (sub.length) o.sections = sub; return o;
+        }).filter(s => s.items.length || s.sections);
+        frs.forEach(f => {
+          if (!f || typeof f.name !== 'string' || !f.name.trim() || list.franchises.some(x => fold(x.name) === fold(f.name))) return;
+          const base = slug(f.id || f.name) || 'franchise'; let id = base, n = 2;
+          while (list.franchises.some(x => x.id === id)) id = `${base}-${n++}`;
+          const nf = { id, name: f.name.trim().slice(0, 80) };
+          if (f.link) { if (typeof f.link !== 'string' || !/^https:\/\/[^\s"<>]+$/.test(f.link)) return; nf.link = f.link; if (typeof f.note === 'string' && f.note) nf.note = f.note.slice(0, 160); }
+          else { nf.sections = map(f.sections); if (!frIds(nf).length) return; }
+          list.franchises.push(nf); addedFr++;
+        });
+      }
+      return [];
+    });
+    imOut.hidden = true; imFile.value = ''; say(imStatus2, ''); refreshAll();
+    say(imStatus, `Added ${items.length} title${items.length > 1 ? 's' : ''}${addedFr ? ` and ${addedFr} franchise${addedFr > 1 ? 's' : ''}` : ''}. binge.harver.in shows them in about a minute; GitHub adds the posters a few minutes after that.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+  } catch (err) { say(imStatus2, err.status !== undefined ? explain(err) : err.message, 'bad'); }
+  btn.disabled = false;
 });
 
 /* ---------- go ---------- */
