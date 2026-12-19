@@ -11986,6 +11986,46 @@
     ]
    },
    "poster": "film-my-friend-ganesha.webp"
+  },
+  {
+   "id": "film-morbius",
+   "title": "Morbius",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5108870",
+    "name": "Morbius",
+    "year": 2022,
+    "released": "2022-03-30",
+    "tmdb": 526896,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Horror"
+    ]
+   },
+   "poster": "film-morbius.webp"
+  },
+  {
+   "id": "film-kraven-the-hunter",
+   "title": "Kraven the Hunter",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8790086",
+    "name": "Kraven the Hunter",
+    "year": 2024,
+    "released": "2024-12-11",
+    "tmdb": 539972,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-kraven-the-hunter.webp"
   }
  ],
  "franchises": [
@@ -12429,42 +12469,24 @@
    "group": "marvel",
    "sections": [
     {
-     "name": "Raimi trilogy",
+     "name": "",
      "items": [
       "film-spider-man",
       "film-spider-man-2",
-      "film-spider-man-3"
-     ]
-    },
-    {
-     "name": "The Amazing Spider-Man",
-     "items": [
+      "film-spider-man-3",
       "film-the-amazing-spider-man",
-      "film-the-amazing-spider-man-2"
-     ]
-    },
-    {
-     "name": "Tom Holland (MCU)",
-     "items": [
+      "film-the-amazing-spider-man-2",
       "film-spider-man-homecoming",
-      "film-spider-man-far-from-home",
-      "film-spider-man-no-way-home",
-      "film-spider-man-brand-new-day"
-     ]
-    },
-    {
-     "name": "Venom",
-     "items": [
       "film-venom",
-      "film-venom-let-there-be-carnage",
-      "film-venom-the-last-dance"
-     ]
-    },
-    {
-     "name": "Spider-Verse trilogy",
-     "items": [
       "film-spider-man-into-the-spider-verse",
-      "film-spider-man-across-the-spider-verse"
+      "film-spider-man-far-from-home",
+      "film-venom-let-there-be-carnage",
+      "film-spider-man-no-way-home",
+      "film-morbius",
+      "film-spider-man-across-the-spider-verse",
+      "film-venom-the-last-dance",
+      "film-kraven-the-hunter",
+      "film-spider-man-brand-new-day"
      ]
     }
    ]
