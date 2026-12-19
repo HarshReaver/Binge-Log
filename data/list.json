@@ -12026,6 +12026,46 @@
     ]
    },
    "poster": "film-kraven-the-hunter.webp"
+  },
+  {
+   "id": "film-dune-part-one",
+   "title": "Dune: Part One",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1160419",
+    "name": "Dune",
+    "year": 2021,
+    "released": "2021-09-03",
+    "tmdb": 438631,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-dune-part-one.webp"
+  },
+  {
+   "id": "film-dune-part-two",
+   "title": "Dune: Part Two",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15239678",
+    "name": "Dune: Part Two",
+    "year": 2024,
+    "released": "2024-02-27",
+    "tmdb": 693134,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-dune-part-two.webp"
   }
  ],
  "franchises": [
@@ -13422,6 +13462,20 @@
      "items": [
       "film-the-angry-birds-movie",
       "film-the-angry-birds-movie-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dune",
+   "name": "Dune",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dune-part-one",
+      "film-dune-part-two"
      ]
     }
    ]
