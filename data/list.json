@@ -11965,6 +11965,45 @@
     ]
    },
    "poster": "film-the-angry-birds-movie-2.webp"
+  },
+  {
+   "id": "film-space-jam",
+   "title": "Space Jam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0117705",
+    "name": "Space Jam",
+    "year": 1996,
+    "released": "1996-11-15",
+    "tmdb": 2300,
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-space-jam.webp"
+  },
+  {
+   "id": "film-my-friend-ganesha",
+   "title": "My Friend Ganesha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1065099",
+    "name": "My Friend Ganesha",
+    "year": 2007,
+    "tmdb": 17432,
+    "genres": [
+     "Animation",
+     "Family"
+    ]
+   },
+   "poster": "film-my-friend-ganesha.webp"
   }
  ],
  "franchises": [
@@ -13372,6 +13411,7 @@
     {
      "name": "Other studios",
      "items": [
+      "film-space-jam",
       "film-monster-house",
       "film-rango",
       "film-epic",
@@ -13385,6 +13425,7 @@
     {
      "name": "Indian",
      "items": [
+      "film-my-friend-ganesha",
       "film-return-of-hanuman",
       "film-ghatothkach",
       "film-toonpur-ka-superhero"
