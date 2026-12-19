@@ -12066,6 +12066,283 @@
     ]
    },
    "poster": "film-dune-part-two.webp"
+  },
+  {
+   "id": "film-undisputed",
+   "title": "Undisputed",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0281322",
+    "name": "Undisputed",
+    "year": 2002,
+    "tmdb": 15070,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-undisputed.webp"
+  },
+  {
+   "id": "film-undisputed-ii-last-man-standing",
+   "title": "Undisputed II: Last Man Standing",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0443676",
+    "name": "Undisputed 2: Last Man Standing",
+    "year": 2006,
+    "tmdb": 15255,
+    "genres": [
+     "Action",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-undisputed-ii-last-man-standing.webp"
+  },
+  {
+   "id": "film-undisputed-iii-redemption",
+   "title": "Undisputed III: Redemption",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1156466",
+    "name": "Undisputed III: Redemption",
+    "year": 2010,
+    "tmdb": 38234,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-undisputed-iii-redemption.webp"
+  },
+  {
+   "id": "film-boyka-undisputed",
+   "title": "Boyka: Undisputed",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3344680",
+    "name": "Undisputed 4: Boyka",
+    "year": 2016,
+    "released": "2017-08-01",
+    "tmdb": 348893,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-boyka-undisputed.webp"
+  },
+  {
+   "id": "film-ip-man",
+   "title": "Ip Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1220719",
+    "name": "Ip Man",
+    "year": 2008,
+    "released": "2008-12-12",
+    "tmdb": 14756,
+    "genres": [
+     "Action",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-ip-man.webp"
+  },
+  {
+   "id": "film-ip-man-2",
+   "title": "Ip Man 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1386932",
+    "name": "Ip Man 2",
+    "year": 2010,
+    "released": "2010-04-29",
+    "tmdb": 37472,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-ip-man-2.webp"
+  },
+  {
+   "id": "film-ip-man-3",
+   "title": "Ip Man 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2888046",
+    "name": "Ip Man 3",
+    "year": 2015,
+    "released": "2015-12-16",
+    "tmdb": 365222,
+    "genres": [
+     "Action",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-ip-man-3.webp"
+  },
+  {
+   "id": "film-ip-man-4-the-finale",
+   "title": "Ip Man 4: The Finale",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2076298",
+    "name": "Ip Man 4: The Finale",
+    "year": 2019,
+    "released": "2019-12-25",
+    "tmdb": 449924,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-ip-man-4-the-finale.webp"
+  },
+  {
+   "id": "film-inception",
+   "title": "Inception",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1375666",
+    "name": "Inception",
+    "year": 2010,
+    "released": "2010-07-08",
+    "tmdb": 27205,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-inception.webp"
+  },
+  {
+   "id": "film-interstellar",
+   "title": "Interstellar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0816692",
+    "name": "Interstellar",
+    "year": 2014,
+    "released": "2014-10-26",
+    "tmdb": 157336,
+    "genres": [
+     "Adventure",
+     "Sci-Fi",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-interstellar.webp"
+  },
+  {
+   "id": "film-dunkirk",
+   "title": "Dunkirk",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5013056",
+    "name": "Dunkirk",
+    "year": 2017,
+    "released": "2017-07-13",
+    "tmdb": 374720,
+    "genres": [
+     "Drama",
+     "War"
+    ]
+   },
+   "poster": "film-dunkirk.webp"
+  },
+  {
+   "id": "film-tenet",
+   "title": "Tenet",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6723592",
+    "name": "Tenet",
+    "year": 2020,
+    "released": "2020-08-13",
+    "tmdb": 577922,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-tenet.webp"
+  },
+  {
+   "id": "film-oppenheimer",
+   "title": "Oppenheimer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15398776",
+    "name": "Oppenheimer",
+    "year": 2023,
+    "released": "2023-07-11",
+    "tmdb": 872585,
+    "genres": [
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-oppenheimer.webp"
+  },
+  {
+   "id": "film-the-odyssey",
+   "title": "The Odyssey",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33764258",
+    "name": "The Odyssey",
+    "year": 2026,
+    "released": "2026-07-06",
+    "tmdb": 1368337,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-the-odyssey.webp"
   }
  ],
  "franchises": [
@@ -13476,6 +13753,56 @@
      "items": [
       "film-dune-part-one",
       "film-dune-part-two"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "undisputed",
+   "name": "Undisputed",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-undisputed",
+      "film-undisputed-ii-last-man-standing",
+      "film-undisputed-iii-redemption",
+      "film-boyka-undisputed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ip-man",
+   "name": "Ip Man",
+   "group": "asian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-ip-man",
+      "film-ip-man-2",
+      "film-ip-man-3",
+      "film-ip-man-4-the-finale"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hollywood-standalone",
+   "name": "Standalone",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-inception",
+      "film-interstellar",
+      "film-dunkirk",
+      "film-tenet",
+      "film-oppenheimer",
+      "film-the-odyssey"
      ]
     }
    ]
