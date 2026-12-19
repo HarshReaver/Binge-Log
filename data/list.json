@@ -11925,6 +11925,46 @@
     ]
    },
    "poster": "film-ben-10-destroy-all-aliens.webp"
+  },
+  {
+   "id": "film-the-angry-birds-movie",
+   "title": "The Angry Birds Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1985949",
+    "name": "The Angry Birds Movie",
+    "year": 2016,
+    "released": "2016-05-12",
+    "tmdb": 153518,
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-angry-birds-movie.webp"
+  },
+  {
+   "id": "film-the-angry-birds-movie-2",
+   "title": "The Angry Birds Movie 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6095472",
+    "name": "The Angry Birds Movie 2",
+    "year": 2019,
+    "released": "2019-08-02",
+    "tmdb": 454640,
+    "genres": [
+     "Animation",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-angry-birds-movie-2.webp"
   }
  ],
  "franchises": [
@@ -13466,6 +13506,20 @@
       "film-ben-10-secret-of-the-omnitrix",
       "film-ben-10-alien-swarm",
       "film-ben-10-destroy-all-aliens"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "angry-birds",
+   "name": "Angry Birds",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-the-angry-birds-movie",
+      "film-the-angry-birds-movie-2"
      ]
     }
    ]
