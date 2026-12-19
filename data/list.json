@@ -7994,7 +7994,8 @@
    "id": "film-avengers-doomsday",
    "title": "Avengers: Doomsday",
    "kind": "film",
-   "status": "watched",
+   "status": "next",
+   "poster": "film-avengers-doomsday.webp",
    "info": {
     "src": "imdb",
     "id": "tt21357150",
@@ -8008,8 +8009,7 @@
      "Adventure",
      "Sci-Fi"
     ]
-   },
-   "poster": "film-avengers-doomsday.webp"
+   }
   },
   {
    "id": "film-x-men",
