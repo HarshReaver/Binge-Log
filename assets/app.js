@@ -1,6 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup, today, upcoming } from './shared.js?v=6';
-import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=2';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=7';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=3';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -47,7 +47,7 @@ const TABS = {
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
   // Franchises: shelves in groups like Web series, A to Z inside each group, titles in watch order. Movies live only here:
   // no Movies tab, since he does not log standalone films (Harsh, 19 Dec 2026). No progress counts: a list, not a course.
-  franchises: { has: it => frOf.has(it.id), unit: 'titles', sorts: [['watch', 'Watch order'], ['release', 'Release order']] },
+  franchises: { has: it => frOf.has(it.id), unit: 'movies', sorts: [['watch', 'Watch order'], ['release', 'Release order']] },
   // Ongoing: Harsh has watched what is out and more is coming (his idea, 2 Dec 2026). These also stay in their own tab.
   ongoing: { has: it => it.status === 'ongoing', unit: 'series', sorts: [['recent', 'Last watched first'], ['az', 'A to Z']] },
   next: { has: it => it.status === 'next', unit: 'titles', sorts: [['list', 'List order'], ['az', 'A to Z'], ['eps', 'Fewest episodes']] },
@@ -121,7 +121,7 @@ function section(key, title, arr, opts = {}) {
   const saved = state.open[state.tab + ':' + key];
   const open = saved === undefined ? !!opts.open : saved;
   const n = arr.length, unit = n === 1 ? opts.unit.replace(/s$/, '').replace(/^serie$/, 'series') : opts.unit;
-  return `<details class="sec" data-key="${esc(key)}"${opts.id ? ` id="${esc(opts.id)}"` : ''}${open ? ' open' : ''}><summary><h2${opts.small ? ' class="small"' : ''}>${esc(title)}</h2><span class="c">${n} ${unit}</span></summary>${opts.key || ''}${opts.body || listOf(arr)}</details>`;
+  return `<details class="sec" data-key="${esc(key)}"${opts.id ? ` id="${esc(opts.id)}"` : ''}${open ? ' open' : ''}><summary><h2${opts.small ? ' class="small"' : ''}>${esc(title)}</h2><span class="c">${n} ${unit}${opts.more ? ' &middot; ' + esc(opts.more) : ''}</span></summary>${opts.key || ''}${opts.body || listOf(arr)}</details>`;
 }
 
 /* ---------- toolbar ---------- */
@@ -174,16 +174,17 @@ function render() {
     Object.keys(FR_GROUPS).forEach(g => {
       const shelves = franchises.filter(f => frGroup(f) === g).sort((x, y) => sortKey(x.name).localeCompare(sortKey(y.name)));
       let body = '';
+      const groupFilms = new Set();
       const shown = shelves.filter(f => {
         if (f.link) { body += `<div class="fr fr-link"><a href="${esc(f.link)}" target="_blank" rel="noopener"><h3>${esc(f.name)}</h3><span class="c">${esc(f.note || '')}</span><span class="sr"> (opens in a new tab)</span></a></div>`; return true; }
         const fb = frBody(f, s);
         if (!fb.arr.length) return false;
-        current.push(...fb.arr);
+        current.push(...fb.arr); fb.arr.forEach(it => groupFilms.add(it.id));
         body += frBlock(f, fb);
         return true;
       });
       if (!shown.length) return;
-      html += section('g-' + g, FR_GROUPS[g], shown, { open: first, unit: 'franchises', body, small: true });
+      html += section('g-' + g, FR_GROUPS[g], shown, { open: first, unit: 'franchises', body, small: true, more: groupFilms.size + (groupFilms.size === 1 ? ' movie' : ' movies') });
       first = false;
     });
     arr = current;
@@ -228,7 +229,7 @@ function frBody(f, s) {
   const arr = [];
   const one = f.sections.length === 1 && !(f.sections[0].sections || []).length;
   const walk = (secs, depth) => secs.map(sec => {
-    let list = (sec.items || []).map(id => byId.get(id)).filter(Boolean).filter(genreOk);
+    let list = (sec.items || []).map(id => byId.get(id)).filter(it => it && it.kind === 'film').filter(genreOk);
     if (s === 'release') list = list.slice().sort((a, b) => released(a).localeCompare(released(b)) || a.i - b.i);
     arr.push(...list);
     const inner = walk(sec.sections || [], depth + 1);
@@ -497,17 +498,16 @@ async function load() {
     const r = await fetch('/data/list.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error(r.status);
     const data = await r.json();
-    const day = today();
-    items = data.items.map((it, i) => Object.assign({ i }, it)).filter(it => !upcoming(it, day)); // an unreleased film waits for its release day
+    items = data.items.map((it, i) => Object.assign({ i }, it));
     byId = new Map(items.map(it => [it.id, it]));
     franchises = data.franchises || []; frOf = new Map();
-    franchises.forEach(f => frIds(f).forEach(id => { if (!frOf.has(id)) frOf.set(id, []); frOf.get(id).push(f); }));
+    franchises.forEach(f => frIds(f).forEach(id => { if ((byId.get(id) || {}).kind !== 'film') return; if (!frOf.has(id)) frOf.set(id, []); frOf.get(id).push(f); })); // franchises hold movies only (Harsh, 19 Dec 2026)
   } catch (e) {
     panel.setAttribute('aria-busy', 'false');
     panel.innerHTML = '<div class="state"><p>The list did not load. Check your connection and try again.</p><button class="btn" type="button" data-retry>Try again</button></div>';
     return;
   }
-  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = t === 'franchises' ? franchises.filter(f => f.link || frIds(f).some(id => byId.has(id))).length : items.filter(TABS[t].has).length; });
+  Object.keys(TABS).forEach(t => { const c = $(`[data-count="${t}"]`); if (c) c.textContent = items.filter(TABS[t].has).length; }); // the Franchises count is its movies (Harsh: "total movies written beside franchises")
   q.placeholder = `Search ${items.length} titles`;
   paintNow();
   const m = /^#t\/(.+)$/.exec(location.hash), h = location.hash.slice(1);

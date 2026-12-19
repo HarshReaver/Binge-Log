@@ -1,7 +1,7 @@
 // Shared by the public page (app.js) and the admin page (admin.js).
 export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Web series' };
-export const GROUPS = { indian: 'Indian', mcu: 'Marvel (MCU)', animated: 'Animated', asian: 'Asian originals', hollywood: 'Other Hollywood' };
+export const GROUPS = { hollywood: 'Other Hollywood', animated: 'Animated', indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
 export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
 
@@ -97,10 +97,6 @@ export const MARK_TIP = 'A childhood show';
 export const MARK_KEY = 'Green: childhood shows, mostly watched an episode here and there rather than start to finish.';
 
 // Franchise groups (Harsh, 19 Dec 2026: "subsections just like the web series page does"), in this order, A to Z inside each.
-export const FR_GROUPS = { indian: 'Indian', marvel: 'Marvel', dc: 'DC', animated: 'Animated', asian: 'Asian', hollywood: 'Hollywood' };
+// Hollywood and Animated first, here and in GROUPS (Harsh: "put hollywood and animated above indian and marvel").
+export const FR_GROUPS = { hollywood: 'Hollywood', animated: 'Animated', indian: 'Indian', marvel: 'Marvel', dc: 'DC', asian: 'Asian' };
 export const frGroup = f => (FR_GROUPS[f.group] ? f.group : 'hollywood');
-// Today as YYYY-MM-DD on the visitor's own clock.
-export function today() { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); }
-// A title whose release day is still ahead stays off the site until that day, then shows up by itself
-// (Harsh, 19 Dec 2026, of Beyond the Spider-Verse: "add it in my list as soon as it's released automatically").
-export function upcoming(it, day = today()) { const r = (it.info || {}).released; return !!r && r > day; }

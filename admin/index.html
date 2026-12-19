@@ -14,7 +14,7 @@
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css?v=6">
 <link rel="stylesheet" href="/assets/admin.css?v=6">
-<script type="module" src="/assets/admin.js?v=8"></script>
+<script type="module" src="/assets/admin.js?v=9"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -67,7 +67,7 @@
       <label><input type="radio" name="status" value="next"><span>To watch</span></label>
       <p class="help seg-help">Ongoing: you have watched everything out so far and more is coming (a new season or film).</p>
     </fieldset>
-    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="indian">Indian</option><option value="mcu">Marvel (MCU)</option><option value="animated">Animated</option><option value="asian">Asian originals</option><option value="hollywood">Other Hollywood</option></select></div>
+    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="hollywood">Other Hollywood</option><option value="animated">Animated</option><option value="indian" selected>Indian</option><option value="mcu">Marvel (MCU)</option><option value="asian">Asian originals</option></select></div>
     <div class="field"><label for="f-title">Title</label>
       <div class="adm-title"><div class="combo"><input id="f-title" name="title" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="f-sugg" autocomplete="off" spellcheck="false" aria-describedby="f-title-help f-title-err f-dupe" required>
         <ul class="sugg" id="f-sugg" role="listbox" aria-label="Suggestions" hidden></ul></div>
@@ -88,7 +88,7 @@
         <p class="err" id="f-to-err" hidden>The finish date is before the start date.</p></div>
     </div>
     <div class="field"><label for="f-note">Note <span class="opt">(optional, for example Season 1 or 12 episodes)</span></label><input id="f-note" name="note" maxlength="120" autocomplete="off"></div>
-    <div class="field"><label for="f-fr">Franchise <span class="opt">(a movie needs one)</span></label><select id="f-fr" name="fr" aria-describedby="f-fr-help"><option value="">None</option></select>
+    <div class="field" data-frbox hidden><label for="f-fr">Franchise <span class="opt">(a movie needs one)</span></label><select id="f-fr" name="fr" aria-describedby="f-fr-help"><option value="">None</option></select>
       <p class="help" id="f-fr-help" data-fr-help></p></div>
     <div class="fb-actions"><button class="btn btn-main" type="submit" data-save>Add to Binge Log</button><button class="btn" type="button" data-clear>Clear</button><p class="form-status" role="status" aria-live="polite" data-status></p></div>
   </form>

@@ -1,14 +1,11 @@
 # After every change to the list (usually a save from /admin/), give new titles a poster:
 # the image the admin page could not download, or one found by exact name on AniList, TVmaze or IMDb.
-# Once a day it also asks Wikidata again for the release day of films not out yet (the site hides them until then).
 name: Posters for new titles
 
 on:
   push:
     branches: [main]
     paths: [data/list.json]
-  schedule:
-    - cron: '37 1 * * *' # 07:07 in India, every day
   workflow_dispatch:
 
 permissions:
@@ -38,7 +35,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/list.json posters
-          git commit -m "${{ github.event_name == 'schedule' && 'Release days of films not out yet' || 'Posters for new titles' }}"
+          git commit -m "Posters for new titles"
           for i in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && break
             sleep 5

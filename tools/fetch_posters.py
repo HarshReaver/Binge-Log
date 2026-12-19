@@ -380,32 +380,11 @@ def ci_run():
             it['posterTried'] = datetime.date.today().isoformat()
             print(f'no poster found: {it["title"]} (shows its first letter; pick one in the admin page)')
         changed += 1
-    changed += refresh_upcoming(data, datetime.date.today().isoformat())
     if changed:
         with open(LIST, 'w', encoding='utf-8', newline='\n') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
             fh.write('\n')
     print(f'{changed} titles updated')
-
-
-def refresh_upcoming(data, today):
-    """A film not out yet stays off the site until its release day (upcoming() in assets/shared.js), then shows up by
-    itself. Studios move those days, so ask Wikidata again every day (the schedule in .github/workflows/posters.yml)."""
-    n = 0
-    for it in data['items']:
-        info = it.get('info') or {}
-        if it['kind'] != 'film' or str(info.get('released') or '') <= today or not re.fullmatch(r'tt\d+', str(info.get('id') or '')):
-            continue
-        try:
-            new = film_facts(info['id']).get('released')
-        except Exception as e:  # Wikidata busy: tomorrow's run tries again
-            print(f'date check failed for {it["title"]}: {e}')
-            continue
-        if new and new != info['released']:
-            print(f'release day of {it["title"]} moved: {info["released"]} -> {new}')
-            info['released'] = new
-            n += 1
-    return n
 
 
 if __name__ == '__main__':

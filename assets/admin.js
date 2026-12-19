@@ -2,7 +2,7 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup, upcoming, parts, fmt } from './shared.js?v=6';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=7';
 import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=2';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
@@ -229,6 +229,7 @@ function readDate(sel, input) {
 function syncForm() {
   const kind = F.kind.value, status = F.status.value;
   $('[data-groupbox]').hidden = kind !== 'web';
+  $('[data-frbox]').hidden = kind !== 'film'; // franchises hold movies only (Harsh, 19 Dec 2026)
   $('[data-datebox]').hidden = status === 'next';
   $('[data-tobox]').hidden = status !== 'watched' && status !== 'ongoing'; // ongoing: the day you caught up
   $('[data-source]').value = kind === 'web' ? 'tvmaze' : kind === 'film' ? 'films' : 'anilist';
@@ -536,7 +537,7 @@ form.addEventListener('submit', async e => {
   const note = F.note.value.trim(); if (note) it.note = note;
   if (was && was.mark) it.mark = was.mark;
 
-  const frTarget = F.fr.value; // "franchise-id|section path", or empty
+  const frTarget = kind === 'film' ? F.fr.value : ''; // "franchise-id|section path", or empty; movies only
   if (kind === 'film' && !frTarget && !(was && frPlaces(was.id).length)) { // no Movies tab: a film shows only inside a franchise (Harsh, 19 Dec 2026)
     say(fstatus, 'A movie shows on the site only inside a franchise. Pick one under Franchise, or make the franchise first under Franchises.', 'bad'); F.fr.focus(); return;
   }
@@ -592,8 +593,7 @@ function rowHTML(it) {
   const src = made.get(it.id) || posterSrc(it, true);
   const pic = it.poster ? `<img class="thumb" src="${esc(src)}" width="40" height="60" alt="" loading="lazy" data-letter="${esc(letter(it.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(it.title))}</span>`;
   const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
-    !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null,
-    upcoming(it) ? `out ${fmt(parts(it.info.released))}: hidden on the site until that day` : null].filter(Boolean).join(' · ');
+    !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null].filter(Boolean).join(' · ');
   const acts = [`<button class="btn" type="button" data-act="edit">Edit</button>`];
   if (it.status === 'next') acts.push(`<button class="btn" type="button" data-act="start">Start watching</button>`);
   if (it.status === 'ongoing') acts.push(`<button class="btn" type="button" data-act="done">Mark finished</button>`);
