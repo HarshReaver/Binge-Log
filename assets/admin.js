@@ -726,7 +726,7 @@ function refreshAll() {
 const frPick = $('[data-fr-pick]'), frEd = $('[data-fr-ed]'), frSecs = $('[data-fr-secs]'), frStatus = $('[data-fr-status]');
 let fe = null, feDirty = false; // a working copy of the franchise being edited, and whether it has unsaved changes
 const itemById = id => data.items.find(x => x.id === id);
-const byName = (a, b) => sortKey(a.name).localeCompare(sortKey(b.name));
+const byName = (a, b) => /^standalone$/i.test(b.name) - /^standalone$/i.test(a.name) || sortKey(a.name).localeCompare(sortKey(b.name)); // a Standalone shelf leads its group, as on the public page
 const inGroups = list => Object.keys(FR_GROUPS).map(g => [g, list.filter(f => frGroup(f) === g).sort(byName)]).filter(([, fs]) => fs.length);
 function renderFrPick() {
   const list = data.franchises || [];

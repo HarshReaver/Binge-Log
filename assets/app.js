@@ -56,6 +56,8 @@ const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view2'
 let items = [], byId = new Map(), current = [], franchises = [], frOf = new Map();
 const panel = $('#panel');
 const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
+const solo = f => /^standalone$/i.test(f.name); // a Standalone shelf leads its group and sits side by side (Harsh, 19 Dec 2026: "put the standalone section on top")
+const byShelf = (x, y) => solo(y) - solo(x) || sortKey(x.name).localeCompare(sortKey(y.name));
 const genreOk = it => !state.genre || ((it.info && it.info.genres) || []).includes(state.genre);
 const sortVal = () => { const v = state.sort[state.tab], all = TABS[state.tab].sorts; return all.some(([k]) => k === v) ? v : all[0][0]; }; // a sort the tab no longer has (Franchises A to Z) falls back
 const tabOf = it => it.status === 'next' ? 'next' : it.kind === 'anime' ? 'anime' : it.kind === 'movie' ? 'movies' : it.kind === 'film' ? 'franchises' : 'web';
@@ -172,7 +174,7 @@ function render() {
     grouped = true; current = [];
     let first = true;
     Object.keys(FR_GROUPS).forEach(g => {
-      const shelves = franchises.filter(f => frGroup(f) === g).sort((x, y) => sortKey(x.name).localeCompare(sortKey(y.name)));
+      const shelves = franchises.filter(f => frGroup(f) === g).sort(byShelf);
       let body = '';
       const groupFilms = new Set();
       const shown = shelves.filter(f => {
@@ -262,7 +264,7 @@ function frBlock(f, fb) {
   const key = 'fr-' + f.id, open = !!state.open['franchises:' + key];
   const n = fb.arr.length, u = unitOf(fb.arr), unit = n === 1 ? u.replace(/s$/, '').replace(/^serie$/, 'series') : u;
   return `<details class="fr" data-key="${esc(key)}" id="${esc(key)}"${open ? ' open' : ''}><summary><h3>${esc(f.name)}</h3><span class="c">${n} ${unit}</span></summary>`
-    + `<div class="fr-in${/^standalone$/i.test(f.name) ? ' fr-side' : ''}">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
+    + `<div class="fr-in${solo(f) ? ' fr-side' : ''}">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
 }
 function unitOf(arr) {
   const films = arr.every(it => it.kind === 'film' || it.kind === 'movie'), series = arr.every(it => it.kind === 'anime' || it.kind === 'web');
@@ -528,7 +530,7 @@ $('[data-xp-fmts]').innerHTML = Object.entries(XFORMATS).map(([k, f], n) => `<la
 // "Pick franchises or titles" (Harsh, 19 Dec 2026): tick whole franchises, or open one and tick single titles.
 const picked = new Set(), xpPick = $('[data-xp-pick]'), xpTree = $('[data-xp-tree]');
 function shelves() { // franchises with titles on the site, as the tab shows them: by group, A to Z
-  return Object.keys(FR_GROUPS).flatMap(g => franchises.filter(f => !f.link && frGroup(f) === g).sort((x, y) => sortKey(x.name).localeCompare(sortKey(y.name))))
+  return Object.keys(FR_GROUPS).flatMap(g => franchises.filter(f => !f.link && frGroup(f) === g).sort(byShelf))
     .map(f => [f, frIds(f).filter(id => byId.has(id))]).filter(([, ids]) => ids.length);
 }
 function scopeList(v) {
