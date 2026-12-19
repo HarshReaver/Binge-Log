@@ -11428,24 +11428,6 @@
    "poster": "film-flow.webp"
   },
   {
-   "id": "film-pandavas-the-five-warriors",
-   "title": "Pandavas: The Five Warriors",
-   "kind": "film",
-   "status": "watched",
-   "info": {
-    "src": "imdb",
-    "id": "tt0285868",
-    "name": "Pandavas: The Five Warriors",
-    "year": 2000,
-    "tmdb": 416207,
-    "genres": [
-     "Animation",
-     "Fantasy"
-    ]
-   },
-   "poster": "film-pandavas-the-five-warriors.webp"
-  },
-  {
    "id": "film-return-of-hanuman",
    "title": "Return of Hanuman",
    "kind": "film",
