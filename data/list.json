@@ -7815,45 +7815,6 @@
    "poster": "film-deadpool-wolverine.webp"
   },
   {
-   "id": "web-your-friendly-neighborhood-spider-man",
-   "title": "Your Friendly Neighborhood Spider-Man",
-   "kind": "web",
-   "status": "ongoing",
-   "group": "animated",
-   "poster": "web-your-friendly-neighborhood-spider-man.webp",
-   "info": {
-    "src": "tvmaze",
-    "id": 58952,
-    "name": "Your Friendly Neighborhood Spider-Man",
-    "year": 2025,
-    "net": "Disney+",
-    "genres": [
-     "Action",
-     "Science-Fiction"
-    ]
-   }
-  },
-  {
-   "id": "web-daredevil-born-again",
-   "title": "Daredevil: Born Again",
-   "kind": "web",
-   "status": "ongoing",
-   "group": "mcu",
-   "poster": "web-daredevil-born-again.webp",
-   "info": {
-    "src": "tvmaze",
-    "id": 63234,
-    "name": "Daredevil: Born Again",
-    "year": 2025,
-    "net": "Disney+",
-    "genres": [
-     "Drama",
-     "Action",
-     "Science-Fiction"
-    ]
-   }
-  },
-  {
    "id": "film-captain-america-brave-new-world",
    "title": "Captain America: Brave New World",
    "kind": "film",
@@ -7914,26 +7875,6 @@
     ]
    },
    "poster": "film-the-fantastic-four-first-steps.webp"
-  },
-  {
-   "id": "web-eyes-of-wakanda",
-   "title": "Eyes of Wakanda",
-   "kind": "web",
-   "status": "watched",
-   "group": "animated",
-   "poster": "web-eyes-of-wakanda.webp",
-   "info": {
-    "src": "tvmaze",
-    "id": 73415,
-    "name": "Eyes of Wakanda",
-    "year": 2025,
-    "net": "Disney+",
-    "genres": [
-     "Action",
-     "Adventure",
-     "Science-Fiction"
-    ]
-   }
   },
   {
    "id": "web-the-punisher-one-last-kill",
@@ -8442,27 +8383,6 @@
     ]
    },
    "poster": "film-spider-man-across-the-spider-verse.webp"
-  },
-  {
-   "id": "next-film-spider-man-beyond-the-spider-verse",
-   "title": "Spider-Man: Beyond the Spider-Verse",
-   "kind": "film",
-   "status": "next",
-   "info": {
-    "src": "imdb",
-    "id": "tt16360004",
-    "name": "Spider-Man: Beyond the Spider-Verse",
-    "year": 2027,
-    "released": "2027-06-18",
-    "tmdb": 911916,
-    "genres": [
-     "Animation",
-     "Superhero",
-     "Action",
-     "Adventure"
-    ]
-   },
-   "poster": "next-film-spider-man-beyond-the-spider-verse.webp"
   },
   {
    "id": "film-daredevil",
@@ -11226,24 +11146,13 @@
       {
        "name": "Phase 4",
        "items": [
-        "web-wandavision",
-        "web-the-falcon-and-the-winter-soldier",
-        "web-loki",
         "film-black-widow",
-        "web-what-if",
         "film-shang-chi-and-the-legend-of-the-ten-rings",
         "film-eternals",
-        "web-hawkeye",
         "film-spider-man-no-way-home",
-        "web-moon-knight",
         "film-doctor-strange-in-the-multiverse-of-madness",
-        "web-ms-marvel",
         "film-thor-love-and-thunder",
-        "web-i-am-groot",
-        "web-she-hulk",
-        "web-werewolf-by-night",
-        "film-black-panther-wakanda-forever",
-        "web-the-guardians-of-the-galaxy-holiday-special"
+        "film-black-panther-wakanda-forever"
        ]
       },
       {
@@ -11251,13 +11160,9 @@
        "items": [
         "film-ant-man-and-the-wasp-quantumania",
         "film-guardians-of-the-galaxy-vol-3",
-        "web-secret-invasion",
         "film-the-marvels",
-        "web-echo",
         "film-deadpool-wolverine",
-        "web-your-friendly-neighborhood-spider-man",
         "film-captain-america-brave-new-world",
-        "web-daredevil-born-again",
         "film-thunderbolts"
        ]
       },
@@ -11265,11 +11170,7 @@
        "name": "Phase 6",
        "items": [
         "film-the-fantastic-four-first-steps",
-        "web-eyes-of-wakanda",
-        "web-marvel-zombies",
-        "web-the-punisher-one-last-kill",
         "film-spider-man-brand-new-day",
-        "web-visionquest",
         "film-avengers-doomsday"
        ]
       }
@@ -11333,8 +11234,7 @@
      "name": "Spider-Verse trilogy",
      "items": [
       "film-spider-man-into-the-spider-verse",
-      "film-spider-man-across-the-spider-verse",
-      "next-film-spider-man-beyond-the-spider-verse"
+      "film-spider-man-across-the-spider-verse"
      ]
     }
    ]
