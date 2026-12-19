@@ -225,8 +225,12 @@ dialog::backdrop { background: var(--dim); }
   .when { grid-column: 3; grid-row: 2; text-align: left; white-space: normal; align-self: start; }
   .row.nodate .when { grid-column: 2; }
   .when small { display: inline; margin-left: 6px; }
-  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 10px; }
-  .card .ct { font-size: 13px; }
+  /* Smaller posters on phones: four to a row on most phones, three on the smallest (Harsh, 19 Dec 2026: "the movies poster should be smaller for phones, so that few posters doesn't fill the entire page"). */
+  .grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 14px 8px; }
+  .card, .card .poster { border-radius: 6px; }
+  .card .ph { font-size: 24px; }
+  .card .ct { font-size: 12.5px; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .cw { font-size: 12px; }
   .bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .sel span { display: none; }
   .sel select { width: 100%; max-width: none; }
@@ -320,3 +324,13 @@ html { scroll-padding-top: 60px; }
 .xp-ts input { align-self: center; }
 .xp-ts small { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 560px) { .bar [data-export] { grid-column: auto; } }
+
+/* Backdrop: the title you point at, blurred and dimmed behind the page (Harsh, 19 Dec 2026: "there should be something in the background"; he picked poster art). */
+.backdrop { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+.backdrop i { position: absolute; inset: -80px; background: center / cover no-repeat; filter: blur(56px) saturate(1.2); opacity: 0; transition: opacity .8s ease; }
+.backdrop i.on { opacity: .5; }
+[data-theme=light] .backdrop i.on { opacity: .32; }
+.backdrop::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--bg) 35%, transparent) 0%, color-mix(in srgb, var(--bg) 75%, transparent) 55%, var(--bg) 100%); }
+.tabs { background: color-mix(in srgb, var(--bg) 88%, transparent); }
+@media (prefers-reduced-motion: reduce) { .backdrop i { transition: none; } }
+@media print { .backdrop { display: none; } }
