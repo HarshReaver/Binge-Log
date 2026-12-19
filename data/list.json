@@ -8694,6 +8694,27 @@
    "poster": "film-moana.webp"
   },
   {
+   "id": "film-moana-2",
+   "title": "Moana 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13622970",
+    "name": "Moana 2",
+    "year": 2024,
+    "released": "2024-11-27",
+    "tmdb": 1241982,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Family"
+    ]
+   },
+   "poster": "film-moana-2.webp"
+  },
+  {
    "id": "film-ne-zha",
    "title": "Ne Zha",
    "kind": "film",
@@ -11624,7 +11645,8 @@
     {
      "name": "",
      "items": [
-      "film-moana"
+      "film-moana",
+      "film-moana-2"
      ]
     }
    ]
