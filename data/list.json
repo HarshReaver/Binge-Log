@@ -12258,17 +12258,12 @@
    "group": "indian",
    "sections": [
     {
-     "name": "Horror Comedy Universe",
+     "name": "",
      "items": [
       "film-stree",
+      "film-roohi",
       "film-munjya",
       "film-stree-2"
-     ]
-    },
-    {
-     "name": "Standalone",
-     "items": [
-      "film-roohi"
      ]
     }
    ]
@@ -12369,28 +12364,13 @@
    "group": "marvel",
    "sections": [
     {
-     "name": "Daredevil",
+     "name": "",
      "items": [
-      "film-daredevil"
-     ]
-    },
-    {
-     "name": "Hulk",
-     "items": [
-      "film-hulk"
-     ]
-    },
-    {
-     "name": "Fantastic Four",
-     "items": [
+      "film-daredevil",
+      "film-hulk",
       "film-fantastic-four",
-      "film-fantastic-four-rise-of-the-silver-surfer"
-     ]
-    },
-    {
-     "name": "Ghost Rider",
-     "items": [
       "film-ghost-rider",
+      "film-fantastic-four-rise-of-the-silver-surfer",
       "film-ghost-rider-spirit-of-vengeance"
      ]
     }
@@ -12402,80 +12382,43 @@
    "group": "marvel",
    "sections": [
     {
-     "name": "The Infinity Saga",
-     "items": [],
-     "sections": [
-      {
-       "name": "Phase 1",
-       "items": [
-        "film-iron-man",
-        "film-the-incredible-hulk",
-        "film-iron-man-2",
-        "film-thor",
-        "film-captain-america-the-first-avenger",
-        "film-the-avengers"
-       ]
-      },
-      {
-       "name": "Phase 2",
-       "items": [
-        "film-iron-man-3",
-        "film-thor-the-dark-world",
-        "film-captain-america-the-winter-soldier",
-        "film-guardians-of-the-galaxy",
-        "film-avengers-age-of-ultron",
-        "film-ant-man"
-       ]
-      },
-      {
-       "name": "Phase 3",
-       "items": [
-        "film-captain-america-civil-war",
-        "film-doctor-strange",
-        "film-guardians-of-the-galaxy-vol-2",
-        "film-thor-ragnarok",
-        "film-black-panther",
-        "film-avengers-infinity-war",
-        "film-ant-man-and-the-wasp",
-        "film-captain-marvel",
-        "film-avengers-endgame"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "The Multiverse Saga",
-     "items": [],
-     "sections": [
-      {
-       "name": "Phase 4",
-       "items": [
-        "film-black-widow",
-        "film-shang-chi-and-the-legend-of-the-ten-rings",
-        "film-eternals",
-        "film-doctor-strange-in-the-multiverse-of-madness",
-        "film-thor-love-and-thunder",
-        "film-black-panther-wakanda-forever"
-       ]
-      },
-      {
-       "name": "Phase 5",
-       "items": [
-        "film-ant-man-and-the-wasp-quantumania",
-        "film-guardians-of-the-galaxy-vol-3",
-        "film-the-marvels",
-        "film-deadpool-wolverine",
-        "film-captain-america-brave-new-world",
-        "film-thunderbolts"
-       ]
-      },
-      {
-       "name": "Phase 6",
-       "items": [
-        "film-the-fantastic-four-first-steps",
-        "film-avengers-doomsday"
-       ]
-      }
+     "name": "",
+     "items": [
+      "film-iron-man",
+      "film-the-incredible-hulk",
+      "film-iron-man-2",
+      "film-thor",
+      "film-captain-america-the-first-avenger",
+      "film-the-avengers",
+      "film-iron-man-3",
+      "film-thor-the-dark-world",
+      "film-captain-america-the-winter-soldier",
+      "film-guardians-of-the-galaxy",
+      "film-avengers-age-of-ultron",
+      "film-ant-man",
+      "film-captain-america-civil-war",
+      "film-doctor-strange",
+      "film-guardians-of-the-galaxy-vol-2",
+      "film-thor-ragnarok",
+      "film-black-panther",
+      "film-avengers-infinity-war",
+      "film-ant-man-and-the-wasp",
+      "film-captain-marvel",
+      "film-avengers-endgame",
+      "film-black-widow",
+      "film-shang-chi-and-the-legend-of-the-ten-rings",
+      "film-eternals",
+      "film-doctor-strange-in-the-multiverse-of-madness",
+      "film-thor-love-and-thunder",
+      "film-black-panther-wakanda-forever",
+      "film-ant-man-and-the-wasp-quantumania",
+      "film-guardians-of-the-galaxy-vol-3",
+      "film-the-marvels",
+      "film-deadpool-wolverine",
+      "film-captain-america-brave-new-world",
+      "film-thunderbolts",
+      "film-the-fantastic-four-first-steps",
+      "film-avengers-doomsday"
      ]
     }
    ]
@@ -12532,25 +12475,15 @@
    "group": "marvel",
    "sections": [
     {
-     "name": "Original timeline",
+     "name": "",
      "items": [
       "film-x-men",
       "film-x2",
       "film-x-men-the-last-stand",
       "film-x-men-origins-wolverine",
-      "film-the-wolverine"
-     ]
-    },
-    {
-     "name": "Shared history",
-     "items": [
       "film-x-men-first-class",
-      "film-x-men-days-of-future-past"
-     ]
-    },
-    {
-     "name": "Revised timeline",
-     "items": [
+      "film-the-wolverine",
+      "film-x-men-days-of-future-past",
       "film-deadpool",
       "film-x-men-apocalypse",
       "film-logan",
@@ -12566,16 +12499,11 @@
    "group": "dc",
    "sections": [
     {
-     "name": "The Dark Knight trilogy",
+     "name": "",
      "items": [
       "film-batman-begins",
       "film-the-dark-knight",
-      "film-the-dark-knight-rises"
-     ]
-    },
-    {
-     "name": "The Batman",
-     "items": [
+      "film-the-dark-knight-rises",
       "film-the-batman"
      ]
     }
@@ -12594,9 +12522,9 @@
       "film-suicide-squad",
       "film-wonder-woman",
       "film-justice-league",
-      "film-zack-snyder-s-justice-league",
       "film-aquaman",
-      "film-wonder-woman-1984"
+      "film-wonder-woman-1984",
+      "film-zack-snyder-s-justice-league"
      ]
     }
    ]
@@ -12632,7 +12560,7 @@
    "name": "Cars",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-cars",
       "film-cars-2",
@@ -12647,19 +12575,14 @@
    "name": "Despicable Me",
    "sections": [
     {
-     "name": "Despicable Me",
+     "name": "",
      "items": [
       "film-despicable-me",
       "film-despicable-me-2",
-      "film-despicable-me-3",
-      "film-despicable-me-4"
-     ]
-    },
-    {
-     "name": "Minions",
-     "items": [
       "film-minions",
-      "film-minions-the-rise-of-gru"
+      "film-despicable-me-3",
+      "film-minions-the-rise-of-gru",
+      "film-despicable-me-4"
      ]
     }
    ],
@@ -12670,7 +12593,7 @@
    "name": "Finding Nemo",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-finding-nemo",
       "film-finding-dory"
@@ -12684,7 +12607,7 @@
    "name": "Frozen",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-frozen",
       "film-frozen-ii"
@@ -12698,7 +12621,7 @@
    "name": "How to Train Your Dragon",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-how-to-train-your-dragon",
       "film-how-to-train-your-dragon-2",
@@ -12713,7 +12636,7 @@
    "name": "Ice Age",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-ice-age",
       "film-ice-age-the-meltdown",
@@ -12730,7 +12653,7 @@
    "name": "The Incredibles",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-the-incredibles",
       "film-incredibles-2"
@@ -12744,7 +12667,7 @@
    "name": "Inside Out",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-inside-out",
       "film-inside-out-2"
@@ -12758,7 +12681,7 @@
    "name": "Kung Fu Panda",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-kung-fu-panda",
       "film-kung-fu-panda-2",
@@ -12774,14 +12697,9 @@
    "name": "The Lion King",
    "sections": [
     {
-     "name": "Animated",
+     "name": "",
      "items": [
-      "film-the-lion-king"
-     ]
-    },
-    {
-     "name": "Photoreal",
-     "items": [
+      "film-the-lion-king",
       "film-the-lion-king-2019",
       "film-mufasa-the-lion-king"
      ]
@@ -12794,16 +12712,11 @@
    "name": "Madagascar",
    "sections": [
     {
-     "name": "Madagascar",
+     "name": "",
      "items": [
       "film-madagascar",
       "film-madagascar-escape-2-africa",
-      "film-madagascar-3-europe-s-most-wanted"
-     ]
-    },
-    {
-     "name": "Penguins",
-     "items": [
+      "film-madagascar-3-europe-s-most-wanted",
       "film-penguins-of-madagascar"
      ]
     }
@@ -12842,10 +12755,10 @@
    "name": "Monsters, Inc.",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
-      "film-monsters-university",
-      "film-monsters-inc"
+      "film-monsters-inc",
+      "film-monsters-university"
      ]
     }
    ],
@@ -12898,7 +12811,7 @@
    "name": "The Secret Life of Pets",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-the-secret-life-of-pets",
       "film-the-secret-life-of-pets-2"
@@ -12912,17 +12825,12 @@
    "name": "Shrek",
    "sections": [
     {
-     "name": "Shrek",
+     "name": "",
      "items": [
       "film-shrek",
       "film-shrek-2",
       "film-shrek-the-third",
-      "film-shrek-forever-after"
-     ]
-    },
-    {
-     "name": "Puss in Boots",
-     "items": [
+      "film-shrek-forever-after",
       "film-puss-in-boots",
       "film-puss-in-boots-the-last-wish"
      ]
@@ -12935,7 +12843,7 @@
    "name": "Toy Story",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-toy-story",
       "film-toy-story-2",
@@ -12952,7 +12860,7 @@
    "name": "Wreck-It Ralph",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-wreck-it-ralph",
       "film-ralph-breaks-the-internet"
@@ -12966,7 +12874,7 @@
    "name": "Zootopia",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-zootopia",
       "film-zootopia-2"
@@ -12994,33 +12902,18 @@
    "name": "The Conjuring Universe",
    "sections": [
     {
-     "name": "The Conjuring",
+     "name": "",
      "items": [
       "film-the-conjuring",
-      "film-the-conjuring-2",
-      "film-the-conjuring-the-devil-made-me-do-it",
-      "film-the-conjuring-last-rites"
-     ]
-    },
-    {
-     "name": "Annabelle",
-     "items": [
-      "film-annabelle-creation",
       "film-annabelle",
-      "film-annabelle-comes-home"
-     ]
-    },
-    {
-     "name": "The Nun",
-     "items": [
+      "film-the-conjuring-2",
+      "film-annabelle-creation",
       "film-the-nun",
-      "film-the-nun-ii"
-     ]
-    },
-    {
-     "name": "Connected",
-     "items": [
-      "film-the-curse-of-la-llorona"
+      "film-the-curse-of-la-llorona",
+      "film-annabelle-comes-home",
+      "film-the-conjuring-the-devil-made-me-do-it",
+      "film-the-nun-ii",
+      "film-the-conjuring-last-rites"
      ]
     }
    ],
@@ -13031,7 +12924,7 @@
    "name": "Evil Dead",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-evil-dead",
       "film-evil-dead-rise",
@@ -13046,18 +12939,13 @@
    "name": "Fast & Furious",
    "sections": [
     {
-     "name": "The Fast saga",
+     "name": "",
      "items": [
       "film-furious-7",
       "film-the-fate-of-the-furious",
+      "film-fast-furious-presents-hobbs-shaw",
       "film-f9",
       "film-fast-x"
-     ]
-    },
-    {
-     "name": "Spin-off",
-     "items": [
-      "film-fast-furious-presents-hobbs-shaw"
      ]
     }
    ],
@@ -13068,7 +12956,7 @@
    "name": "Final Destination",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-final-destination",
       "film-final-destination-2",
@@ -13086,20 +12974,15 @@
    "name": "Godzilla and Kong",
    "sections": [
     {
-     "name": "MonsterVerse",
-     "items": [
-      "film-kong-skull-island",
-      "film-godzilla",
-      "film-godzilla-king-of-the-monsters",
-      "film-godzilla-vs-kong",
-      "film-godzilla-x-kong-the-new-empire"
-     ]
-    },
-    {
-     "name": "Standalone films",
+     "name": "",
      "items": [
       "film-king-kong",
-      "film-godzilla-minus-one"
+      "film-godzilla",
+      "film-kong-skull-island",
+      "film-godzilla-king-of-the-monsters",
+      "film-godzilla-vs-kong",
+      "film-godzilla-minus-one",
+      "film-godzilla-x-kong-the-new-empire"
      ]
     }
    ],
@@ -13141,7 +13024,7 @@
    "name": "James Bond",
    "sections": [
     {
-     "name": "Daniel Craig",
+     "name": "",
      "items": [
       "film-casino-royale",
       "film-quantum-of-solace",
@@ -13188,7 +13071,7 @@
    "name": "The Karate Kid",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-the-karate-kid",
       "film-karate-kid-legends"
@@ -13217,7 +13100,7 @@
    "name": "Middle-earth",
    "sections": [
     {
-     "name": "The Lord of the Rings",
+     "name": "",
      "items": [
       "film-the-lord-of-the-rings-the-fellowship-of-the-ring",
       "film-the-lord-of-the-rings-the-two-towers",
@@ -13297,7 +13180,7 @@
    "name": "Terminator",
    "sections": [
     {
-     "name": "Films",
+     "name": "",
      "items": [
       "film-the-terminator",
       "film-terminator-2-judgment-day",
@@ -13315,18 +13198,13 @@
    "name": "Transformers",
    "sections": [
     {
-     "name": "Michael Bay films",
+     "name": "",
      "items": [
       "film-transformers",
       "film-transformers-revenge-of-the-fallen",
       "film-transformers-dark-of-the-moon",
       "film-transformers-age-of-extinction",
-      "film-transformers-the-last-knight"
-     ]
-    },
-    {
-     "name": "Bumblebee and Rise of the Beasts",
-     "items": [
+      "film-transformers-the-last-knight",
       "film-bumblebee",
       "film-transformers-rise-of-the-beasts"
      ]
@@ -13356,61 +13234,41 @@
    "group": "animated",
    "sections": [
     {
-     "name": "Disney",
+     "name": "",
      "items": [
       "film-one-hundred-and-one-dalmatians",
-      "film-bolt",
-      "film-tangled",
-      "film-big-hero-6",
-      "film-the-jungle-book",
-      "film-aladdin",
-      "film-encanto"
-     ]
-    },
-    {
-     "name": "Pixar",
-     "items": [
-      "film-ratatouille",
-      "film-wall-e",
-      "film-brave",
-      "film-the-good-dinosaur",
-      "film-coco",
-      "film-soul"
-     ]
-    },
-    {
-     "name": "DreamWorks",
-     "items": [
-      "film-megamind",
-      "film-the-croods",
-      "film-turbo",
-      "film-home",
-      "film-the-boss-baby",
-      "film-the-bad-guys",
-      "film-the-wild-robot"
-     ]
-    },
-    {
-     "name": "Other studios",
-     "items": [
       "film-space-jam",
       "film-monster-house",
-      "film-rango",
-      "film-epic",
-      "film-the-lego-batman-movie",
-      "film-ferdinand",
-      "film-guillermo-del-toros-pinocchio",
-      "film-the-super-mario-bros-movie",
-      "film-flow"
-     ]
-    },
-    {
-     "name": "Indian",
-     "items": [
       "film-my-friend-ganesha",
       "film-return-of-hanuman",
+      "film-ratatouille",
       "film-ghatothkach",
-      "film-toonpur-ka-superhero"
+      "film-wall-e",
+      "film-bolt",
+      "film-toonpur-ka-superhero",
+      "film-megamind",
+      "film-tangled",
+      "film-rango",
+      "film-brave",
+      "film-the-croods",
+      "film-epic",
+      "film-turbo",
+      "film-big-hero-6",
+      "film-home",
+      "film-the-good-dinosaur",
+      "film-the-jungle-book",
+      "film-the-lego-batman-movie",
+      "film-the-boss-baby",
+      "film-coco",
+      "film-ferdinand",
+      "film-aladdin",
+      "film-soul",
+      "film-encanto",
+      "film-the-bad-guys",
+      "film-guillermo-del-toros-pinocchio",
+      "film-the-super-mario-bros-movie",
+      "film-flow",
+      "film-the-wild-robot"
      ]
     }
    ]
