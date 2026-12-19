@@ -284,6 +284,9 @@ html { scroll-padding-top: 60px; }
 .fr[open] > summary::after { transform: rotate(-135deg); }
 .fr > summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
 .fr-in { padding: 0 0 4px; }
+/* A Standalone shelf sits side by side in list view so it stays short (Harsh, 19 Dec 2026: "put them side by side to not make the list too long"). */
+.fr-side .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); column-gap: 28px; }
+.fr-side .list li:first-child .row, .fr-side .list li:hover + li .row { border-top-color: var(--line); }
 .fr-h { margin: 12px 0 2px; font-size: 14px; font-weight: 700; }
 .fr-sub { margin-left: 4px; padding-left: 14px; border-left: 2px solid var(--line2); }
 .fr-sub .fr-h { color: var(--muted); }

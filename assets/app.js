@@ -262,7 +262,7 @@ function frBlock(f, fb) {
   const key = 'fr-' + f.id, open = !!state.open['franchises:' + key];
   const n = fb.arr.length, u = unitOf(fb.arr), unit = n === 1 ? u.replace(/s$/, '').replace(/^serie$/, 'series') : u;
   return `<details class="fr" data-key="${esc(key)}" id="${esc(key)}"${open ? ' open' : ''}><summary><h3>${esc(f.name)}</h3><span class="c">${n} ${unit}</span></summary>`
-    + `<div class="fr-in">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
+    + `<div class="fr-in${/^standalone$/i.test(f.name) ? ' fr-side' : ''}">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
 }
 function unitOf(arr) {
   const films = arr.every(it => it.kind === 'film' || it.kind === 'movie'), series = arr.every(it => it.kind === 'anime' || it.kind === 'web');

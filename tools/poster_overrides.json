@@ -88,5 +88,17 @@
   "image": "https://m.media-amazon.com/images/M/MV5BMGEyNDA2N2MtYmNhNi00MjEwLTllMGEtODA3ODU5NThjMDZhXkEyXkFqcGc@._V1_QL85_UY720_.jpg",
   "name": "Ekaki",
   "year": 2025
+ },
+ "web-ben-10": {
+  "tvmaze": 951
+ },
+ "web-ben-10-alien-force": {
+  "tvmaze": 1301
+ },
+ "web-ben-10-ultimate-alien": {
+  "tvmaze": 1263
+ },
+ "web-ben-10-omniverse": {
+  "tvmaze": 1264
  }
 }

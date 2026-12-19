@@ -577,7 +577,7 @@ form.addEventListener('submit', async e => {
         const old = list.items[i]; list.items[i] = it;
         if (old.poster && old.poster !== it.poster) dels = posterPaths(old.poster);
       }
-      if (frTarget) addToSection(list, frTarget, it.id);
+      if (frTarget) { dropFromFranchises(list, it.id); addToSection(list, frTarget, it.id); } // one place per movie: picking another moves it (Harsh, 19 Dec 2026: "i don't want any movie to be repeated anywhere at all")
       return dels;
     }, files);
     resetForm(); refreshAll();
@@ -709,7 +709,7 @@ function frPlaces(id) {
 }
 function frHelp(id) {
   const inn = id ? frPlaces(id) : [];
-  $('[data-fr-help]').textContent = (inn.length ? 'Already in ' + inn.join(', ') + '. ' : '') + 'Picking one adds the title to the end of that section. Change its place under Franchises.';
+  $('[data-fr-help]').textContent = inn.length ? 'In ' + inn.join(', ') + '. Picking another place moves it there: a movie sits in one place only.' : 'Picking one adds the title to the end of that section. Change its place under Franchises.';
 }
 function fillFrSelect() {
   const sel = F.fr, keep = sel.value;
