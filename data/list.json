@@ -3491,6 +3491,85 @@
    }
   },
   {
+   "id": "web-ben-10",
+   "title": "Ben 10",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-ben-10.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 951,
+    "name": "Ben 10",
+    "year": 2005,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-ben-10-alien-force",
+   "title": "Ben 10: Alien Force",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-ben-10-alien-force.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 1301,
+    "name": "Ben 10: Alien Force",
+    "year": 2008,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-ben-10-ultimate-alien",
+   "title": "Ben 10: Ultimate Alien",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-ben-10-ultimate-alien.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 1263,
+    "name": "Ben 10: Ultimate Alien",
+    "year": 2010,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-ben-10-omniverse",
+   "title": "Ben 10: Omniverse",
+   "kind": "web",
+   "status": "watched",
+   "group": "animated",
+   "poster": "web-ben-10-omniverse.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 1264,
+    "name": "Ben 10: Omniverse",
+    "year": 2012,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
    "id": "web-all-of-us-are-dead",
    "title": "All of Us Are Dead",
    "kind": "web",
@@ -8180,26 +8259,6 @@
    "poster": "film-dark-phoenix.webp"
   },
   {
-   "id": "film-the-new-mutants",
-   "title": "The New Mutants",
-   "kind": "film",
-   "status": "watched",
-   "info": {
-    "src": "imdb",
-    "id": "tt4682266",
-    "name": "The New Mutants",
-    "year": 2020,
-    "released": "2020-08-27",
-    "tmdb": 340102,
-    "genres": [
-     "Action",
-     "Horror",
-     "Sci-Fi"
-    ]
-   },
-   "poster": "film-the-new-mutants.webp"
-  },
-  {
    "id": "film-spider-man",
    "title": "Spider-Man",
    "kind": "film",
@@ -8341,6 +8400,27 @@
     ]
    },
    "poster": "film-venom-let-there-be-carnage.webp"
+  },
+  {
+   "id": "film-venom-the-last-dance",
+   "title": "Venom: The Last Dance",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt16366836",
+    "name": "Venom: The Last Dance",
+    "year": 2024,
+    "released": "2024-10-21",
+    "tmdb": 912649,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-venom-the-last-dance.webp"
   },
   {
    "id": "film-spider-man-into-the-spider-verse",
@@ -10680,6 +10760,1171 @@
     ]
    },
    "poster": "film-a-quiet-place-part-ii.webp"
+  },
+  {
+   "id": "film-hotel-transylvania",
+   "title": "Hotel Transylvania",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0837562",
+    "name": "Hotel Transylvania",
+    "year": 2012,
+    "released": "2012-09-28",
+    "tmdb": 76492,
+    "genres": [
+     "Animation",
+     "Horror",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-hotel-transylvania.webp"
+  },
+  {
+   "id": "film-hotel-transylvania-2",
+   "title": "Hotel Transylvania 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2510894",
+    "name": "Hotel Transylvania 2",
+    "year": 2015,
+    "released": "2015-09-25",
+    "tmdb": 159824,
+    "genres": [
+     "Animation",
+     "Horror",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-hotel-transylvania-2.webp"
+  },
+  {
+   "id": "film-hotel-transylvania-3-summer-vacation",
+   "title": "Hotel Transylvania 3: Summer Vacation",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5220122",
+    "name": "Hotel Transylvania 3: Summer Vacation",
+    "year": 2018,
+    "released": "2018-06-13",
+    "tmdb": 400155,
+    "genres": [
+     "Animation",
+     "Horror",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-hotel-transylvania-3-summer-vacation.webp"
+  },
+  {
+   "id": "film-hotel-transylvania-transformania",
+   "title": "Hotel Transylvania: Transformania",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9848626",
+    "name": "Hotel Transylvania 4: Transformania",
+    "year": 2022,
+    "released": "2022-01-14",
+    "tmdb": 585083,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Horror",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-hotel-transylvania-transformania.webp"
+  },
+  {
+   "id": "film-one-hundred-and-one-dalmatians",
+   "title": "One Hundred and One Dalmatians",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0055254",
+    "name": "One Hundred and One Dalmatians",
+    "year": 1961,
+    "released": "1961-01-25",
+    "tmdb": 12230,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-one-hundred-and-one-dalmatians.webp"
+  },
+  {
+   "id": "film-bolt",
+   "title": "Bolt",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0397892",
+    "name": "Bolt",
+    "year": 2008,
+    "released": "2008-12-21",
+    "tmdb": 13053,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-bolt.webp"
+  },
+  {
+   "id": "film-tangled",
+   "title": "Tangled",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0398286",
+    "name": "Tangled",
+    "year": 2010,
+    "released": "2010-11-24",
+    "tmdb": 38757,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Music"
+    ]
+   },
+   "poster": "film-tangled.webp"
+  },
+  {
+   "id": "film-big-hero-6",
+   "title": "Big Hero 6",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2245084",
+    "name": "Big Hero 6",
+    "year": 2014,
+    "released": "2014-11-07",
+    "tmdb": 177572,
+    "genres": [
+     "Animation",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-big-hero-6.webp"
+  },
+  {
+   "id": "film-the-jungle-book",
+   "title": "The Jungle Book",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3040964",
+    "name": "The Jungle Book",
+    "year": 2016,
+    "released": "2016-04-08",
+    "tmdb": 278927,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-jungle-book.webp"
+  },
+  {
+   "id": "film-aladdin",
+   "title": "Aladdin",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6139732",
+    "name": "Aladdin",
+    "year": 2019,
+    "released": "2019-05-22",
+    "tmdb": 420817,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Family"
+    ]
+   },
+   "poster": "film-aladdin.webp"
+  },
+  {
+   "id": "film-encanto",
+   "title": "Encanto",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2953050",
+    "name": "Encanto",
+    "year": 2021,
+    "released": "2021-11-24",
+    "tmdb": 568124,
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Music"
+    ]
+   },
+   "poster": "film-encanto.webp"
+  },
+  {
+   "id": "film-ratatouille",
+   "title": "Ratatouille",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0382932",
+    "name": "Ratatouille",
+    "year": 2007,
+    "released": "2007-06-28",
+    "tmdb": 2062,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-ratatouille.webp"
+  },
+  {
+   "id": "film-wall-e",
+   "title": "WALL-E",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0910970",
+    "name": "WALL·E",
+    "year": 2008,
+    "released": "2008-06-21",
+    "tmdb": 10681,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-wall-e.webp"
+  },
+  {
+   "id": "film-brave",
+   "title": "Brave",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1217209",
+    "name": "Brave",
+    "year": 2012,
+    "released": "2012-06-10",
+    "tmdb": 62177,
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-brave.webp"
+  },
+  {
+   "id": "film-the-good-dinosaur",
+   "title": "The Good Dinosaur",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1979388",
+    "name": "The Good Dinosaur",
+    "year": 2015,
+    "released": "2015-11-25",
+    "tmdb": 105864,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-good-dinosaur.webp"
+  },
+  {
+   "id": "film-coco",
+   "title": "Coco",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2380307",
+    "name": "Coco",
+    "year": 2017,
+    "released": "2017-11-22",
+    "tmdb": 354912,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-coco.webp"
+  },
+  {
+   "id": "film-soul",
+   "title": "Soul",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2948372",
+    "name": "Soul",
+    "year": 2020,
+    "released": "2020-10-11",
+    "tmdb": 508442,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-soul.webp"
+  },
+  {
+   "id": "film-megamind",
+   "title": "Megamind",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1001526",
+    "name": "Megamind",
+    "year": 2010,
+    "released": "2010-11-05",
+    "tmdb": 38055,
+    "genres": [
+     "Animation",
+     "Action",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-megamind.webp"
+  },
+  {
+   "id": "film-the-croods",
+   "title": "The Croods",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0481499",
+    "name": "The Croods",
+    "year": 2013,
+    "released": "2013-02-15",
+    "tmdb": 49519,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-croods.webp"
+  },
+  {
+   "id": "film-turbo",
+   "title": "Turbo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1860353",
+    "name": "Turbo",
+    "year": 2013,
+    "released": "2013-07-16",
+    "tmdb": 77950,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Music"
+    ]
+   },
+   "poster": "film-turbo.webp"
+  },
+  {
+   "id": "film-home",
+   "title": "Home",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2224026",
+    "name": "Home",
+    "year": 2015,
+    "released": "2015-03-26",
+    "tmdb": 228161,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-home.webp"
+  },
+  {
+   "id": "film-the-boss-baby",
+   "title": "The Boss Baby",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3874544",
+    "name": "The Boss Baby",
+    "year": 2017,
+    "released": "2017-03-29",
+    "tmdb": 295693,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-the-boss-baby.webp"
+  },
+  {
+   "id": "film-the-bad-guys",
+   "title": "The Bad Guys",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8115900",
+    "name": "The Bad Guys",
+    "year": 2022,
+    "released": "2022-03-17",
+    "tmdb": 629542,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-the-bad-guys.webp"
+  },
+  {
+   "id": "film-the-wild-robot",
+   "title": "The Wild Robot",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt29623480",
+    "name": "The Wild Robot",
+    "year": 2024,
+    "released": "2024-09-26",
+    "tmdb": 1184918,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-wild-robot.webp"
+  },
+  {
+   "id": "film-monster-house",
+   "title": "Monster House",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0385880",
+    "name": "Monster House",
+    "year": 2006,
+    "released": "2006-07-21",
+    "tmdb": 9297,
+    "genres": [
+     "Animation",
+     "Horror",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-monster-house.webp"
+  },
+  {
+   "id": "film-rango",
+   "title": "Rango",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1192628",
+    "name": "Rango",
+    "year": 2011,
+    "released": "2011-02-14",
+    "tmdb": 44896,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-rango.webp"
+  },
+  {
+   "id": "film-epic",
+   "title": "Epic",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0848537",
+    "name": "Epic",
+    "year": 2013,
+    "released": "2013-05-15",
+    "tmdb": 116711,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-epic.webp"
+  },
+  {
+   "id": "film-the-lego-batman-movie",
+   "title": "The Lego Batman Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4116284",
+    "name": "The Lego Batman Movie",
+    "year": 2017,
+    "released": "2017-02-09",
+    "tmdb": 324849,
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-lego-batman-movie.webp"
+  },
+  {
+   "id": "film-ferdinand",
+   "title": "Ferdinand",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3411444",
+    "name": "Ferdinand",
+    "year": 2017,
+    "released": "2017-12-14",
+    "tmdb": 364689,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ferdinand.webp"
+  },
+  {
+   "id": "film-guillermo-del-toros-pinocchio",
+   "title": "Guillermo del Toro's Pinocchio",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1488589",
+    "name": "Guillermo del Toro's Pinocchio",
+    "year": 2022,
+    "released": "2022-12-09",
+    "tmdb": 555604,
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Music"
+    ]
+   },
+   "poster": "film-guillermo-del-toros-pinocchio.webp"
+  },
+  {
+   "id": "film-the-super-mario-bros-movie",
+   "title": "The Super Mario Bros. Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6718170",
+    "name": "The Super Mario Bros. Movie",
+    "year": 2023,
+    "released": "2023-04-05",
+    "tmdb": 502356,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-super-mario-bros-movie.webp"
+  },
+  {
+   "id": "film-flow",
+   "title": "Flow",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4772188",
+    "name": "Flow",
+    "year": 2024,
+    "released": "2024-05-22",
+    "tmdb": 823219,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Family"
+    ]
+   },
+   "poster": "film-flow.webp"
+  },
+  {
+   "id": "film-pandavas-the-five-warriors",
+   "title": "Pandavas: The Five Warriors",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0285868",
+    "name": "Pandavas: The Five Warriors",
+    "year": 2000,
+    "tmdb": 416207,
+    "genres": [
+     "Animation",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-pandavas-the-five-warriors.webp"
+  },
+  {
+   "id": "film-return-of-hanuman",
+   "title": "Return of Hanuman",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1169841",
+    "name": "Return of Hanuman",
+    "year": 2007,
+    "tmdb": 117361,
+    "genres": [
+     "Animation",
+     "Family"
+    ]
+   },
+   "poster": "film-return-of-hanuman.webp"
+  },
+  {
+   "id": "film-ghatothkach",
+   "title": "Ghatothkach",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4183924",
+    "name": "Ghatothkach",
+    "year": 2008,
+    "tmdb": 648965,
+    "genres": [
+     "Animation"
+    ]
+   },
+   "poster": "film-ghatothkach.webp"
+  },
+  {
+   "id": "film-toonpur-ka-superhero",
+   "title": "Toonpur Ka Superhero",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1189006",
+    "name": "Toonpur Ka Superrhero",
+    "year": 2010,
+    "tmdb": 58046,
+    "genres": [
+     "Animation",
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-toonpur-ka-superhero.webp"
+  },
+  {
+   "id": "film-sing",
+   "title": "Sing",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3470600",
+    "name": "Sing",
+    "year": 2016,
+    "released": "2016-09-11",
+    "tmdb": 335797,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family",
+     "Drama"
+    ]
+   },
+   "poster": "film-sing.webp"
+  },
+  {
+   "id": "film-sing-2",
+   "title": "Sing 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6467266",
+    "name": "Sing 2",
+    "year": 2021,
+    "released": "2021-11-14",
+    "tmdb": 438695,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family",
+     "Music"
+    ]
+   },
+   "poster": "film-sing-2.webp"
+  },
+  {
+   "id": "film-tom-and-jerry-the-movie",
+   "title": "Tom and Jerry: The Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0105616",
+    "name": "Tom and Jerry: The Movie",
+    "year": 1992,
+    "released": "1992-10-01",
+    "tmdb": 22582,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-tom-and-jerry-the-movie.webp"
+  },
+  {
+   "id": "film-tom-and-jerry-the-magic-ring",
+   "title": "Tom and Jerry: The Magic Ring",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0303151",
+    "name": "Tom and Jerry: The Magic Ring",
+    "year": 2001,
+    "tmdb": 14787,
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-tom-and-jerry-the-magic-ring.webp"
+  },
+  {
+   "id": "film-tom-and-jerry-blast-off-to-mars",
+   "title": "Tom and Jerry Blast Off to Mars!",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0433696",
+    "name": "Tom and Jerry Blast Off to Mars!",
+    "year": 2005,
+    "tmdb": 21078,
+    "genres": [
+     "Animation",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-tom-and-jerry-blast-off-to-mars.webp"
+  },
+  {
+   "id": "film-tom-and-jerry-the-fast-and-the-furry",
+   "title": "Tom and Jerry: The Fast and the Furry",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0487176",
+    "name": "Tom and Jerry: The Fast and the Furry",
+    "year": 2005,
+    "tmdb": 42246,
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-tom-and-jerry-the-fast-and-the-furry.webp"
+  },
+  {
+   "id": "film-tom-and-jerry-and-the-wizard-of-oz",
+   "title": "Tom and Jerry & The Wizard of Oz",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2027255",
+    "name": "Tom and Jerry & The Wizard of Oz",
+    "year": 2011,
+    "released": "2011-08-23",
+    "tmdb": 72972,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-tom-and-jerry-and-the-wizard-of-oz.webp"
+  },
+  {
+   "id": "film-happy-feet",
+   "title": "Happy Feet",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0366548",
+    "name": "Happy Feet",
+    "year": 2006,
+    "released": "2006-11-17",
+    "tmdb": 9836,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-happy-feet.webp"
+  },
+  {
+   "id": "film-happy-feet-two",
+   "title": "Happy Feet Two",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1402488",
+    "name": "Happy Feet Two",
+    "year": 2011,
+    "released": "2011-11-18",
+    "tmdb": 65759,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-happy-feet-two.webp"
+  },
+  {
+   "id": "film-rio",
+   "title": "Rio",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1436562",
+    "name": "Rio",
+    "year": 2011,
+    "released": "2011-04-07",
+    "tmdb": 46195,
+    "genres": [
+     "Animation",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-rio.webp"
+  },
+  {
+   "id": "film-rio-2",
+   "title": "Rio 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2357291",
+    "name": "Rio 2",
+    "year": 2014,
+    "released": "2014-04-03",
+    "tmdb": 172385,
+    "genres": [
+     "Animation",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-rio-2.webp"
+  },
+  {
+   "id": "film-planes",
+   "title": "Planes",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1691917",
+    "name": "Planes",
+    "year": 2013,
+    "released": "2013-08-02",
+    "tmdb": 151960,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-planes.webp"
+  },
+  {
+   "id": "film-planes-fire-and-rescue",
+   "title": "Planes: Fire & Rescue",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2980706",
+    "name": "Planes: Fire & Rescue",
+    "year": 2014,
+    "released": "2014-07-17",
+    "tmdb": 218836,
+    "genres": [
+     "Animation",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-planes-fire-and-rescue.webp"
+  },
+  {
+   "id": "film-home-alone",
+   "title": "Home Alone",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0099785",
+    "name": "Home Alone",
+    "year": 1990,
+    "released": "1990-11-10",
+    "tmdb": 771,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-home-alone.webp"
+  },
+  {
+   "id": "film-home-alone-2-lost-in-new-york",
+   "title": "Home Alone 2: Lost in New York",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0104431",
+    "name": "Home Alone 2: Lost in New York",
+    "year": 1992,
+    "released": "1992-11-20",
+    "tmdb": 772,
+    "genres": [
+     "Comedy",
+     "Family",
+     "Mystery"
+    ]
+   },
+   "poster": "film-home-alone-2-lost-in-new-york.webp"
+  },
+  {
+   "id": "film-home-alone-3",
+   "title": "Home Alone 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0119303",
+    "name": "Home Alone 3",
+    "year": 1997,
+    "released": "1997-12-12",
+    "tmdb": 9714,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-home-alone-3.webp"
+  },
+  {
+   "id": "film-teenage-mutant-ninja-turtles",
+   "title": "Teenage Mutant Ninja Turtles",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1291150",
+    "name": "Teenage Mutant Ninja Turtles",
+    "year": 2014,
+    "released": "2014-08-03",
+    "tmdb": 98566,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-teenage-mutant-ninja-turtles.webp"
+  },
+  {
+   "id": "film-teenage-mutant-ninja-turtles-out-of-the-shadows",
+   "title": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3949660",
+    "name": "Teenage Mutant Ninja Turtles: Out of the Shadows",
+    "year": 2016,
+    "released": "2016-05-22",
+    "tmdb": 308531,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-teenage-mutant-ninja-turtles-out-of-the-shadows.webp"
+  },
+  {
+   "id": "film-ben-10-secret-of-the-omnitrix",
+   "title": "Ben 10: Secret of the Omnitrix",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1146431",
+    "name": "Ben 10: Secret of the Omnitrix",
+    "year": 2007,
+    "tmdb": 15403,
+    "genres": [
+     "Animation",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-ben-10-secret-of-the-omnitrix.webp"
+  },
+  {
+   "id": "film-ben-10-alien-swarm",
+   "title": "Ben 10: Alien Swarm",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1327701",
+    "name": "Ben 10: Alien Swarm",
+    "year": 2009,
+    "released": "2009-11-15",
+    "tmdb": 25642,
+    "genres": [
+     "Superhero"
+    ]
+   },
+   "poster": "film-ben-10-alien-swarm.webp"
+  },
+  {
+   "id": "film-ben-10-destroy-all-aliens",
+   "title": "Ben 10: Destroy All Aliens",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2290147",
+    "name": "Ben 10: Destroy All Aliens",
+    "year": 2012,
+    "released": "2012-03-10",
+    "tmdb": 96826,
+    "genres": [
+     "Animation",
+     "Superhero",
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-ben-10-destroy-all-aliens.webp"
   }
  ],
  "franchises": [
@@ -11127,14 +12372,12 @@
         "film-captain-america-civil-war",
         "film-doctor-strange",
         "film-guardians-of-the-galaxy-vol-2",
-        "film-spider-man-homecoming",
         "film-thor-ragnarok",
         "film-black-panther",
         "film-avengers-infinity-war",
         "film-ant-man-and-the-wasp",
         "film-captain-marvel",
-        "film-avengers-endgame",
-        "film-spider-man-far-from-home"
+        "film-avengers-endgame"
        ]
       }
      ]
@@ -11149,7 +12392,6 @@
         "film-black-widow",
         "film-shang-chi-and-the-legend-of-the-ten-rings",
         "film-eternals",
-        "film-spider-man-no-way-home",
         "film-doctor-strange-in-the-multiverse-of-madness",
         "film-thor-love-and-thunder",
         "film-black-panther-wakanda-forever"
@@ -11170,7 +12412,6 @@
        "name": "Phase 6",
        "items": [
         "film-the-fantastic-four-first-steps",
-        "film-spider-man-brand-new-day",
         "film-avengers-doomsday"
        ]
       }
@@ -11184,50 +12425,35 @@
    "group": "marvel",
    "sections": [
     {
-     "name": "Four separate Spider-worlds",
-     "items": [],
-     "sections": [
-      {
-       "name": "Raimi trilogy",
-       "items": [
-        "film-spider-man",
-        "film-spider-man-2",
-        "film-spider-man-3"
-       ]
-      },
-      {
-       "name": "The Amazing Spider-Man",
-       "items": [
-        "film-the-amazing-spider-man",
-        "film-the-amazing-spider-man-2"
-       ]
-      },
-      {
-       "name": "Tom Holland (MCU)",
-       "items": [
-        "film-spider-man-homecoming",
-        "film-spider-man-far-from-home"
-       ]
-      },
-      {
-       "name": "Venom",
-       "items": [
-        "film-venom",
-        "film-venom-let-there-be-carnage"
-       ]
-      }
+     "name": "Raimi trilogy",
+     "items": [
+      "film-spider-man",
+      "film-spider-man-2",
+      "film-spider-man-3"
      ]
     },
     {
-     "name": "2021: The worlds collide",
+     "name": "The Amazing Spider-Man",
      "items": [
-      "film-spider-man-no-way-home"
+      "film-the-amazing-spider-man",
+      "film-the-amazing-spider-man-2"
      ]
     },
     {
-     "name": "After No Way Home",
+     "name": "Tom Holland (MCU)",
      "items": [
+      "film-spider-man-homecoming",
+      "film-spider-man-far-from-home",
+      "film-spider-man-no-way-home",
       "film-spider-man-brand-new-day"
+     ]
+    },
+    {
+     "name": "Venom",
+     "items": [
+      "film-venom",
+      "film-venom-let-there-be-carnage",
+      "film-venom-the-last-dance"
      ]
     },
     {
@@ -11268,8 +12494,7 @@
       "film-x-men-apocalypse",
       "film-logan",
       "film-deadpool-2",
-      "film-dark-phoenix",
-      "film-the-new-mutants"
+      "film-dark-phoenix"
      ]
     }
    ]
@@ -12047,6 +13272,203 @@
     }
    ],
    "group": "hollywood"
+  },
+  {
+   "id": "hotel-transylvania",
+   "name": "Hotel Transylvania",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-hotel-transylvania",
+      "film-hotel-transylvania-2",
+      "film-hotel-transylvania-3-summer-vacation",
+      "film-hotel-transylvania-transformania"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "animated-standalone",
+   "name": "Standalone",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "Disney",
+     "items": [
+      "film-one-hundred-and-one-dalmatians",
+      "film-bolt",
+      "film-tangled",
+      "film-big-hero-6",
+      "film-the-jungle-book",
+      "film-aladdin",
+      "film-encanto"
+     ]
+    },
+    {
+     "name": "Pixar",
+     "items": [
+      "film-ratatouille",
+      "film-wall-e",
+      "film-brave",
+      "film-the-good-dinosaur",
+      "film-coco",
+      "film-soul"
+     ]
+    },
+    {
+     "name": "DreamWorks",
+     "items": [
+      "film-megamind",
+      "film-the-croods",
+      "film-turbo",
+      "film-home",
+      "film-the-boss-baby",
+      "film-the-bad-guys",
+      "film-the-wild-robot"
+     ]
+    },
+    {
+     "name": "Other studios",
+     "items": [
+      "film-monster-house",
+      "film-rango",
+      "film-epic",
+      "film-the-lego-batman-movie",
+      "film-ferdinand",
+      "film-guillermo-del-toros-pinocchio",
+      "film-the-super-mario-bros-movie",
+      "film-flow"
+     ]
+    },
+    {
+     "name": "Indian",
+     "items": [
+      "film-pandavas-the-five-warriors",
+      "film-return-of-hanuman",
+      "film-ghatothkach",
+      "film-toonpur-ka-superhero"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sing",
+   "name": "Sing",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-sing",
+      "film-sing-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tom-and-jerry",
+   "name": "Tom and Jerry",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-tom-and-jerry-the-movie",
+      "film-tom-and-jerry-the-magic-ring",
+      "film-tom-and-jerry-blast-off-to-mars",
+      "film-tom-and-jerry-the-fast-and-the-furry",
+      "film-tom-and-jerry-and-the-wizard-of-oz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "happy-feet",
+   "name": "Happy Feet",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-happy-feet",
+      "film-happy-feet-two"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rio",
+   "name": "Rio",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-rio",
+      "film-rio-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planes",
+   "name": "Planes",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-planes",
+      "film-planes-fire-and-rescue"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "home-alone",
+   "name": "Home Alone",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-home-alone",
+      "film-home-alone-2-lost-in-new-york",
+      "film-home-alone-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teenage-mutant-ninja-turtles",
+   "name": "Teenage Mutant Ninja Turtles",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-teenage-mutant-ninja-turtles",
+      "film-teenage-mutant-ninja-turtles-out-of-the-shadows"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ben-10",
+   "name": "Ben 10",
+   "group": "animated",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-ben-10-secret-of-the-omnitrix",
+      "film-ben-10-alien-swarm",
+      "film-ben-10-destroy-all-aliens"
+     ]
+    }
+   ]
   }
  ]
 }
