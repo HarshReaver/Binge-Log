@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -22079,6 +22079,25 @@
     ]
    },
    "poster": "next-film-dune-part-three.webp"
+  },
+  {
+   "id": "film-motichoor-chaknachoor",
+   "title": "Motichoor Chaknachoor",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9172840",
+    "name": "Motichoor Chaknachoor",
+    "year": 2019,
+    "released": "2019-11-15",
+    "tmdb": 643438,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-motichoor-chaknachoor.webp"
   }
  ],
  "franchises": [
@@ -24002,7 +24021,8 @@
       "film-ramaa-the-saviour",
       "film-toofaan",
       "film-the-real-jackpot",
-      "film-ramaiya-vastavaiya"
+      "film-ramaiya-vastavaiya",
+      "film-motichoor-chaknachoor"
      ]
     }
    ]
