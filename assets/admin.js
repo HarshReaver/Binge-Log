@@ -60,7 +60,15 @@ async function blobToB64(blob) {
   for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000));
   return btoa(s);
 }
+// The list comes from GitHub's file server at an exact commit: from Harsh's connection the API took 9 to 10 seconds to send its
+// 469 KB, the file server about 0.4 (measured 20 Dec 2026). A commit's copy never changes, so it cannot be out of date, and the
+// repository is public, so it needs no token. The local test server has no file server; there, or if the file server fails, the API.
+const RAW = API === 'https://api.github.com' ? `https://raw.githubusercontent.com/${OWNER}/${REPO}/` : '';
+const headSha = async () => (await gh(`${R}/git/ref/heads/${BRANCH}`)).object.sha;
 async function readList(ref) {
+  if (RAW && /^[0-9a-f]{40}$/.test(ref)) {
+    try { const r = await fetch(RAW + ref + '/' + LIST); if (r.ok) return await r.json(); } catch (e) { /* the API below */ }
+  }
   const j = await gh(`${R}/contents/${LIST}?ref=${encodeURIComponent(ref || BRANCH)}`);
   const b64 = j.content || (await gh(`${R}/git/blobs/${j.sha}`)).content; // the contents API leaves files over 1 MB empty
   return JSON.parse(b64ToText(b64));
@@ -70,9 +78,8 @@ async function readList(ref) {
 async function save(message, mutate, files = []) {
   let last;
   for (let attempt = 0; attempt < 3; attempt++) {
-    const head = (await gh(`${R}/git/ref/heads/${BRANCH}`)).object.sha;
-    const base = await gh(`${R}/git/commits/${head}`);
-    const fresh = await readList(head);
+    const head = await headSha();
+    const [base, fresh] = await Promise.all([gh(`${R}/git/commits/${head}`), readList(head)]);
     const dels = mutate(fresh) || [];
     fresh.updated = today();
     const tree = [];
@@ -169,6 +176,9 @@ async function searchTVmaze(q) {
 
 /* ---------- page state ---------- */
 let data = null, who = '', editing = null, cands = [];
+// The poster picked by hand (a candidate, or 'keep', 'auto', 'none', 'file') and its image file. A lookup still running (IMDb,
+// TVmaze, AniList) redraws the choices when it answers; the pick survives that. A new title, search or edit starts again.
+let choice = null, choiceFile = null;
 const connect = $('[data-connect]'), app = $('[data-app]'), loading = $('[data-loading]');
 const cform = $('[data-connect-form]'), cstatus = $('[data-connect-status]');
 const form = $('[data-form]'), fstatus = $('[data-status]'), saveBtn = $('[data-save]'), lstatus = $('[data-list-status]');
@@ -188,8 +198,7 @@ cform.addEventListener('submit', async e => {
   if (!t) { field.focus(); return; }
   token = t; $('[data-connect-btn]').disabled = true; say(cstatus, 'Checking the token...');
   try {
-    const me = await gh('/user');
-    await gh(R);
+    const [me] = await Promise.all([gh('/user'), gh(R)]);
     keepToken(t, cform.elements.remember.checked);
     cform.reset(); who = me.login; say(cstatus, '');
     await start();
@@ -201,8 +210,8 @@ $('[data-forget]').addEventListener('click', () => { dropToken(); token = ''; da
 async function start() {
   loading.hidden = false; connect.hidden = true;
   try {
-    if (!who) who = (await gh('/user')).login;
-    data = await readList();
+    // Who is connected and the list at the latest commit, side by side: one wait for GitHub, not two
+    [who, data] = await Promise.all([who || gh('/user').then(u => u.login), headSha().then(readList)]);
   } catch (err) { if (err.status === 401) { dropToken(); token = ''; } showConnect(explain(err)); return; }
   loading.hidden = true; app.hidden = false;
   $('[data-who]').innerHTML = `Connected to <b>${OWNER}/${REPO}</b> as <b>${esc(who)}</b>${API !== 'https://api.github.com' ? ' (local test server)' : ''}.`;
@@ -243,7 +252,7 @@ function syncForm() {
 }
 $$('input[name=kind], input[name=status]', form).forEach(r => r.addEventListener('change', syncForm));
 function resetForm() {
-  editing = null; cands = []; picked = null; form.reset();
+  editing = null; cands = []; picked = null; choice = choiceFile = null; form.reset();
   dupeNote.hidden = true; closeSugg(); frHelp(null);
   putDate(F.fromPrec, F.from, ''); putDate(F.toPrec, F.to, '');
   $('[data-form-h]').textContent = 'Add a title'; saveBtn.textContent = 'Add to Binge Log';
@@ -267,12 +276,22 @@ function renderCands(note, preselect, temp) {
     + `<label class="cand"><input type="radio" name="poster" value="file"><span class="ph">From this device</span><b>Use my own image</b><small><input class="upl" type="file" accept="image/*" data-file aria-label="Choose an image for the poster"></small></label>`;
   if (!keep && cands.length) box.querySelector('input[value=c0]').checked = true;
   if (preselect === 'auto') box.querySelector('input[value=auto]').checked = true;
+  // "even when i select a poster, it automatically switches to find it for me" (Harsh, 20 Dec 2026): a hand pick beats the defaults
+  const mine = typeof choice === 'string' ? box.querySelector(`input[value=${choice}]`) : cands.includes(choice) ? box.querySelector(`input[value=c${cands.indexOf(choice)}]`) : null;
+  if (mine) mine.checked = true;
+  if (choice === 'file' && choiceFile) try { const dt = new DataTransfer(); dt.items.add(choiceFile); $('[data-file]', box).files = dt.files; } catch (e) { /* saving still uses choiceFile */ }
   $('[data-poster-help]').textContent = note || (cands.length ? 'Pick the right one. Its poster, year, format and genres are saved with the title.' : 'No matches here. Keep "Find it for me" and GitHub searches AniList, TVmaze and IMDb after you save.');
   $('[data-posterbox]').hidden = false;
   const file = $('[data-file]', box);
   file.addEventListener('change', () => { if (file.files[0]) box.querySelector('input[value=file]').checked = true; });
 }
+$('[data-cands]').addEventListener('change', e => {
+  const el = e.target;
+  if (el.name === 'poster') choice = el.value.startsWith('c') ? cands[+el.value.slice(1)] : el.value;
+  else if (el.matches('[data-file]') && el.files[0]) { choice = 'file'; choiceFile = el.files[0]; }
+});
 async function find() {
+  choice = choiceFile = null; // a new search: pick again
   const q = F.title.value.trim();
   if (!q) { F.title.setAttribute('aria-invalid', 'true'); $('#f-title-err').hidden = false; F.title.focus(); return; }
   const btn = $('[data-find]'); btn.disabled = true; btn.textContent = 'Searching...';
@@ -404,18 +423,19 @@ function chooseSugg(i) {
     return;
   }
   const c = s.cand, kind = F.kind.value, others = suggList.filter(x => x.cand && x.cand !== c).map(x => x.cand);
-  picked = c;
+  picked = c; choice = choiceFile = null;
   F.title.value = c.label;
   updateDupeNote();
   F.title.focus();
   if (c.kitsu) { // prefer AniList's entry for the same show: genres, and links to AniList and MyAnimeList
     renderCands('Finding the best poster...', null, [c]);
     searchAniList(c.names[1] || c.label, kind, 8).then(al => {
+      if (picked !== c) return; // another title was chosen meanwhile
       const names = new Set(c.names.map(norm));
       const same = al.find(m => m.names.some(n => names.has(norm(n))));
       if (same) { picked = same; cands = [same, c].concat(al.filter(m => m !== same)); } else cands = [c].concat(al);
       renderCands(); updateDupeNote();
-    }, () => { cands = [c].concat(others); renderCands(); });
+    }, () => { if (picked === c) { cands = [c].concat(others); renderCands(); } });
     return;
   }
   if (c.film) { // Wikidata gives the IMDb id, release day and genres; IMDb has the sharper poster
@@ -432,11 +452,12 @@ function chooseSugg(i) {
   if (c.wiki) { // Wikipedia knows the name; TVmaze usually has the poster
     renderCands('Finding the poster...', null, [c]);
     searchTVmaze(c.label).then(tv => {
+      if (picked !== c) return; // another title was chosen meanwhile
       const same = tv.find(m => norm(m.label) === norm(c.label));
       if (same) { picked = same; cands = [same].concat(tv.filter(m => m !== same), c.image ? [c] : []); renderCands(); }
       else { cands = tv.concat(c.image ? [c] : []); renderCands('No exact poster match. Keep "Find it for me" and GitHub also checks IMDb, or pick one.', 'auto'); }
       updateDupeNote();
-    }, () => { cands = c.image ? [c] : []; renderCands(null, 'auto'); });
+    }, () => { if (picked === c) { cands = c.image ? [c] : []; renderCands(null, 'auto'); } });
     return;
   }
   cands = [c].concat(others);
@@ -568,7 +589,7 @@ form.addEventListener('submit', async e => {
       it.noPoster = true;
       if (was && was.info) it.info = was.info;
     } else if (pick === 'file') {
-      const f = $('[data-file]').files[0];
+      const f = $('[data-file]').files[0] || choiceFile;
       if (!f) throw new Error('Choose an image file first, or pick another option.');
       say(fstatus, 'Making the poster...');
       const p = await makePoster(it.id, f); it.poster = p.name; files = p.files; it.posterFrom = 'own'; // his own image: the site credits no source for it
@@ -642,7 +663,7 @@ function loadIntoForm(it, patch) {
   frHelp(it.id);
   $('[data-form-h]').textContent = 'Edit "' + it.title + '"';
   saveBtn.textContent = 'Save changes'; $('[data-cancel-edit]').hidden = false;
-  cands = []; renderCands(it.poster ? 'Keep the poster, or search again with Find poster to change it.' : 'This title has no poster. Use Find poster to look for one.');
+  cands = []; choice = choiceFile = null; renderCands(it.poster ? 'Keep the poster, or search again with Find poster to change it.' : 'This title has no poster. Use Find poster to look for one.');
   form.scrollIntoView({ block: 'start' });
   F.title.focus({ preventScroll: true });
 }

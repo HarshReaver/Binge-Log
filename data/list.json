@@ -22059,7 +22059,8 @@
     "page": "https://en.wikipedia.org/wiki/Krish,_Trish_and_Baltiboy",
     "year": 2010
    },
-   "noPoster": true
+   "poster": "film-krish-trish-and-baltiboy-2.webp",
+   "posterFrom": "own"
   },
   {
    "id": "next-film-dune-part-three",

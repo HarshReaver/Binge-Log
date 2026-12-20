@@ -13,7 +13,7 @@ Open [binge.harver.in/admin/](https://binge.harver.in/admin/) and connect once p
 3. Under Repository permissions set Contents to Read and write. Nothing else.
 4. Paste it on the admin page. It stays in that browser and is sent only to api.github.com.
 
-The admin page then adds, edits, marks as watched and deletes titles. It finds the poster on AniList (anime), TVmaze (TV and web) or Wikipedia (movies, with the IMDb id, release date and genres from Wikidata), makes two WebP sizes in the browser, and commits them with `data/list.json` in one commit. Pages shows the change about a minute later. Without a token that can write here, nobody can change anything.
+The admin page then adds, edits, marks as watched and deletes titles. It finds the poster on AniList (anime), TVmaze (TV and web) or Wikipedia (movies, with the IMDb id, release date and genres from Wikidata), makes two WebP sizes in the browser, and commits them with `data/list.json` in one commit. Pages shows the change about a minute later. Without a token that can write here, nobody can change anything. It reads the list itself from raw.githubusercontent.com at the latest commit, without the token: from Harsh's connection the API took 9 to 10 seconds to send it, the file server under half a second (20 Dec 2026).
 
 The same page edits franchises (name, group, sections, subsections, any titles from any tab; the site shows each list in release order; or a link card to another site). A movie needs a franchise, since the site shows movies only inside one. It also imports lists from a Binge Log JSON file, MyAnimeList, AniList, Letterboxd, IMDb or any CSV. Imports are read in the browser and shown as a ticked list; nothing is saved until Add.
 
