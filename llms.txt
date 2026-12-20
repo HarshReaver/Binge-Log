@@ -1,6 +1,6 @@
 # Binge Log
 
-> Harsh Verma's personal watch list at binge.harver.in: the anime series he has watched (most with the dates he watched them, since 2021), anime movies, web series (Hollywood, animated, Indian, Marvel and Asian), the movie franchises he has followed (in Hollywood, Animated, Indian, Marvel, DC and Asian groups; franchises hold movies only, and he logs movies only inside them, plus a Standalone shelf of single animated films), and a to-watch list.
+> Harsh Verma's personal watch list at binge.harver.in: the anime series he has watched (most with the dates he watched them, since 2021), anime movies, web series (Hollywood, animated, Indian, Marvel and Asian), the movies he has seen (in Hollywood, Animated, Indian, Marvel, DC and Asian groups, as franchises plus a Standalone shelf of single movies in Hollywood, Animated, Indian and Asian; every movie sits in exactly one of them), and a to-watch list.
 
 - The whole list is one JSON file: https://binge.harver.in/data/list.json (fields: title, kind = anime | movie (anime film) | film | web, status = watched | ongoing | watching | next, from and to dates as YYYY, YYYY-MM or YYYY-MM-DD, note, group for web series, info with AniList, TVmaze, IMDb or MyAnimeList ids, year, release date, TMDB id, format, episodes and genres; franchises with a group and sections of title ids; a film with a release date still ahead is not out yet and is hidden on the site).
 - Posters and details come from AniList, TVmaze, IMDb, Wikidata and Wikipedia. Titles and posters belong to their owners.

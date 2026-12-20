@@ -247,14 +247,17 @@ function srcLine(it, info) {
   const S = SOURCE_NAME[info.src];
   if (!S) return '';
   const P = it.poster && it.posterFrom !== 'own' ? (SOURCE_NAME[it.posterFrom] || S) : '';
+  // The name the source lists it under, when Harsh's title differs in more than punctuation (a Hindi dub name he knows,
+  // an English release title). Punctuation alone (One-Punch Man, IMDb's hyphen for a dash) is not worth a line.
+  const bare = s => fold(s).replace(/[^\p{L}\p{N}]+/gu, '');
+  const alias = info.name && bare(info.name) !== bare(it.title) ? `, where it is listed as "${esc(info.name)}"` : '';
   let t;
   if (it.kind === 'film') { // a film: IMDb (or Wikipedia) gives the match and the poster, Wikidata the facts it has
     const wd = [info.released && 'release date', (info.genres || []).length && 'genres'].filter(Boolean).join(' and ');
-    t = [P && `poster from ${esc(P)}`, wd && `${wd} from Wikidata`].filter(Boolean).join('; ');
+    t = [alias && P !== S && `listed on ${esc(S)} as "${esc(info.name)}"`, P && `poster from ${esc(P)}${P === S ? alias : ''}`, wd && `${wd} from Wikidata`].filter(Boolean).join('; ');
     if (!t) return '';
     t = t[0].toUpperCase() + t.slice(1);
   } else {
-    const alias = info.name && fold(info.name) !== fold(it.title) ? `, where it is listed as "${esc(info.name)}"` : '';
     t = P === S ? `Poster and details from ${esc(S)}${alias}` : `Details from ${esc(S)}${alias}` + (P ? `; poster from ${esc(P)}` : '');
   }
   return `<p class="d-src">${t}.</p>`;
@@ -525,7 +528,7 @@ load();
 
 /* ---------- export: copy the list into another site (formats in exporters.js) ---------- */
 const xp = $('[data-xp]'), xf = $('[data-xp-form]'), xsum = $('[data-xp-sum]'), xgo = $('[data-xp-go]');
-const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', web: 'Web series', franchises: 'Franchises', ongoing: 'Ongoing', next: 'To watch' };
+const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', web: 'Web series', franchises: 'Movies', ongoing: 'Ongoing', next: 'To watch' };
 $('[data-xp-fmts]').innerHTML = Object.entries(XFORMATS).map(([k, f], n) => `<label class="xp-opt"><input type="radio" name="fmt" value="${k}"${n ? '' : ' checked'}><span><b>${esc(f.label)}</b><small>${esc(f.where)}</small></span></label>`).join('');
 // "Pick franchises or titles" (Harsh, 19 Dec 2026): tick whole franchises, or open one and tick single titles.
 const picked = new Set(), xpPick = $('[data-xp-pick]'), xpTree = $('[data-xp-tree]');

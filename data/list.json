@@ -9897,7 +9897,7 @@
     "id": "tt7639372",
     "name": "Total Dhamaal",
     "year": 2019,
-    "released": "2018-12-07",
+    "released": "2019-02-22",
     "tmdb": 576121,
     "genres": [
      "Action",
@@ -12343,6 +12343,7205 @@
     ]
    },
    "poster": "film-the-odyssey.webp"
+  },
+  {
+   "id": "film-sinners",
+   "title": "Sinners",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt31193180",
+    "name": "Sinners",
+    "year": 2025,
+    "released": "2025-04-16",
+    "tmdb": 1233413,
+    "genres": [
+     "Horror",
+     "Fantasy",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-sinners.webp"
+  },
+  {
+   "id": "film-bohemian-rhapsody",
+   "title": "Bohemian Rhapsody",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1727824",
+    "name": "Bohemian Rhapsody",
+    "year": 2018,
+    "released": "2018-10-23",
+    "tmdb": 424694,
+    "genres": [
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-bohemian-rhapsody.webp"
+  },
+  {
+   "id": "film-life-of-pi",
+   "title": "Life of Pi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0454876",
+    "name": "Life of Pi",
+    "year": 2012,
+    "released": "2012-12-20",
+    "tmdb": 87827,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Drama"
+    ]
+   },
+   "poster": "film-life-of-pi.webp"
+  },
+  {
+   "id": "film-the-revenant",
+   "title": "The Revenant",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1663202",
+    "name": "The Revenant",
+    "year": 2015,
+    "released": "2015-12-25",
+    "tmdb": 281957,
+    "genres": [
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-revenant.webp"
+  },
+  {
+   "id": "film-1917",
+   "title": "1917",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8579674",
+    "name": "1917",
+    "year": 2019,
+    "released": "2019-12-25",
+    "tmdb": 530915,
+    "genres": [
+     "Drama",
+     "War"
+    ]
+   },
+   "poster": "film-1917.webp"
+  },
+  {
+   "id": "film-f1",
+   "title": "F1",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt16311594",
+    "name": "F1: The Movie",
+    "year": 2025,
+    "released": "2025-06-25",
+    "tmdb": 911430,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-f1.webp"
+  },
+  {
+   "id": "film-ford-v-ferrari",
+   "title": "Ford v Ferrari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1950186",
+    "name": "Ford v Ferrari",
+    "year": 2019,
+    "released": "2019-06-28",
+    "tmdb": 359724,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-ford-v-ferrari.webp"
+  },
+  {
+   "id": "film-top-gun-maverick",
+   "title": "Top Gun: Maverick",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1745960",
+    "name": "Top Gun: Maverick",
+    "year": 2022,
+    "released": "2022-05-18",
+    "tmdb": 361743,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama"
+    ]
+   },
+   "poster": "film-top-gun-maverick.webp"
+  },
+  {
+   "id": "film-the-wolf-of-wall-street",
+   "title": "The Wolf of Wall Street",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0993846",
+    "name": "The Wolf of Wall Street",
+    "year": 2013,
+    "released": "2013-12-17",
+    "tmdb": 106646,
+    "genres": [
+     "Comedy",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-wolf-of-wall-street.webp"
+  },
+  {
+   "id": "film-i-robot",
+   "title": "I, Robot",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0343818",
+    "name": "I, Robot",
+    "year": 2004,
+    "released": "2004-07-07",
+    "tmdb": 2048,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-i-robot.webp"
+  },
+  {
+   "id": "film-i-am-legend",
+   "title": "I Am Legend",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0480249",
+    "name": "I Am Legend",
+    "year": 2007,
+    "released": "2007-12-05",
+    "tmdb": 6479,
+    "genres": [
+     "Action",
+     "Horror",
+     "Drama"
+    ]
+   },
+   "poster": "film-i-am-legend.webp"
+  },
+  {
+   "id": "film-after-earth",
+   "title": "After Earth",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1815862",
+    "name": "After Earth",
+    "year": 2013,
+    "released": "2013-05-31",
+    "tmdb": 82700,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-after-earth.webp"
+  },
+  {
+   "id": "film-the-pursuit-of-happyness",
+   "title": "The Pursuit of Happyness",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0454921",
+    "name": "The Pursuit of Happyness",
+    "year": 2006,
+    "released": "2006-12-15",
+    "tmdb": 1402,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-the-pursuit-of-happyness.webp"
+  },
+  {
+   "id": "film-titanic",
+   "title": "Titanic",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120338",
+    "name": "Titanic",
+    "year": 1997,
+    "released": "1997-11-01",
+    "tmdb": 597,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-titanic.webp"
+  },
+  {
+   "id": "film-the-shawshank-redemption",
+   "title": "The Shawshank Redemption",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0111161",
+    "name": "The Shawshank Redemption",
+    "year": 1994,
+    "released": "1994-09-10",
+    "tmdb": 278,
+    "genres": [
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-shawshank-redemption.webp"
+  },
+  {
+   "id": "film-the-godfather",
+   "title": "The Godfather",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0068646",
+    "name": "The Godfather",
+    "year": 1972,
+    "released": "1972-03-15",
+    "tmdb": 238,
+    "genres": [
+     "Thriller",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-godfather.webp"
+  },
+  {
+   "id": "film-2012",
+   "title": "2012",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1190080",
+    "name": "2012",
+    "year": 2009,
+    "released": "2009-11-11",
+    "tmdb": 14161,
+    "genres": [
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-2012.webp"
+  },
+  {
+   "id": "film-prometheus",
+   "title": "Prometheus",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1446714",
+    "name": "Prometheus",
+    "year": 2012,
+    "released": "2012-05-30",
+    "tmdb": 70981,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-prometheus.webp"
+  },
+  {
+   "id": "film-commando",
+   "title": "Commando",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0088944",
+    "name": "Commando",
+    "year": 1985,
+    "released": "1985-10-04",
+    "tmdb": 10999,
+    "genres": [
+     "Action",
+     "Thriller",
+     "War"
+    ]
+   },
+   "poster": "film-commando.webp"
+  },
+  {
+   "id": "film-hercules",
+   "title": "Hercules",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1267297",
+    "name": "Hercules",
+    "year": 2014,
+    "released": "2014-07-23",
+    "tmdb": 184315,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-hercules.webp"
+  },
+  {
+   "id": "film-creed",
+   "title": "Creed",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3076658",
+    "name": "Creed",
+    "year": 2015,
+    "released": "2015-11-25",
+    "tmdb": 312221,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-creed.webp"
+  },
+  {
+   "id": "film-creed-ii",
+   "title": "Creed II",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6343314",
+    "name": "Creed II",
+    "year": 2018,
+    "released": "2018-11-21",
+    "tmdb": 480530,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-creed-ii.webp"
+  },
+  {
+   "id": "film-creed-iii",
+   "title": "Creed III",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11145118",
+    "name": "Creed III",
+    "year": 2023,
+    "released": "2023-03-01",
+    "tmdb": 677179,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-creed-iii.webp"
+  },
+  {
+   "id": "film-rush-hour",
+   "title": "Rush Hour",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120812",
+    "name": "Rush Hour",
+    "year": 1998,
+    "released": "1998-09-18",
+    "tmdb": 2109,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-rush-hour.webp"
+  },
+  {
+   "id": "film-rush-hour-2",
+   "title": "Rush Hour 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0266915",
+    "name": "Rush Hour 2",
+    "year": 2001,
+    "released": "2001-08-03",
+    "tmdb": 5175,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-rush-hour-2.webp"
+  },
+  {
+   "id": "film-up",
+   "title": "Up",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1049413",
+    "name": "Up",
+    "year": 2009,
+    "released": "2009-05-13",
+    "tmdb": 14160,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-up.webp"
+  },
+  {
+   "id": "film-drunken-master",
+   "title": "Drunken Master",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0080179",
+    "name": "Drunken Master",
+    "year": 1978,
+    "released": "1978-10-05",
+    "tmdb": 11230,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-drunken-master.webp"
+  },
+  {
+   "id": "film-kung-fu-hustle",
+   "title": "Kung Fu Hustle",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0373074",
+    "name": "Kung Fu Hustle",
+    "year": 2004,
+    "released": "2004-02-10",
+    "tmdb": 9470,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-kung-fu-hustle.webp"
+  },
+  {
+   "id": "film-shaolin-soccer",
+   "title": "Shaolin Soccer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0286112",
+    "name": "Shaolin Soccer",
+    "year": 2001,
+    "released": "2001-07-05",
+    "tmdb": 11770,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-shaolin-soccer.webp"
+  },
+  {
+   "id": "film-cj7",
+   "title": "CJ7",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0940709",
+    "name": "CJ7",
+    "year": 2008,
+    "released": "2008-01-30",
+    "tmdb": 13688,
+    "genres": [
+     "Sci-Fi",
+     "Fantasy",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-cj7.webp"
+  },
+  {
+   "id": "film-train-to-busan",
+   "title": "Train to Busan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5700672",
+    "name": "Train to Busan",
+    "year": 2016,
+    "released": "2016-05-13",
+    "tmdb": 396535,
+    "genres": [
+     "Action",
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-train-to-busan.webp"
+  },
+  {
+   "id": "film-the-great-flood",
+   "title": "The Great Flood",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt29927663",
+    "name": "The Great Flood",
+    "year": 2025,
+    "released": "2025-09-18",
+    "tmdb": 982843,
+    "genres": [
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-great-flood.webp"
+  },
+  {
+   "id": "film-the-36th-chamber-of-shaolin",
+   "title": "The 36th Chamber of Shaolin",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0078243",
+    "name": "The 36th Chamber of Shaolin",
+    "year": 1978,
+    "released": "1978-02-02",
+    "tmdb": 11841,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-the-36th-chamber-of-shaolin.webp"
+  },
+  {
+   "id": "film-return-to-the-36th-chamber",
+   "title": "Return to the 36th Chamber",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0081494",
+    "name": "Return to the 36th Chamber",
+    "year": 1980,
+    "released": "1980-08-24",
+    "tmdb": 48301,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-return-to-the-36th-chamber.webp"
+  },
+  {
+   "id": "film-disciples-of-the-36th-chamber",
+   "title": "Disciples of the 36th Chamber",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0089029",
+    "name": "Disciples of the 36th Chamber",
+    "year": 1985,
+    "tmdb": 50571,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-disciples-of-the-36th-chamber.webp"
+  },
+  {
+   "id": "film-dangal",
+   "title": "Dangal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5074352",
+    "name": "Dangal",
+    "year": 2016,
+    "released": "2016-12-21",
+    "tmdb": 360814,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-dangal.webp"
+  },
+  {
+   "id": "film-ramayana",
+   "title": "Ramayana",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27988879",
+    "name": "Ramayana",
+    "year": 2026,
+    "released": "2026-11-08",
+    "tmdb": 656908
+   },
+   "poster": "film-ramayana.webp"
+  },
+  {
+   "id": "film-rrr",
+   "title": "RRR",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8178634",
+    "name": "RRR",
+    "year": 2022,
+    "released": "2022-03-24",
+    "tmdb": 579974,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-rrr.webp"
+  },
+  {
+   "id": "film-jawan",
+   "title": "Jawan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15354916",
+    "name": "Jawan",
+    "year": 2023,
+    "released": "2023-09-07",
+    "tmdb": 872906,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-jawan.webp"
+  },
+  {
+   "id": "film-kalki-2898-ad",
+   "title": "Kalki 2898 AD",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12735488",
+    "name": "Kalki 2898 AD",
+    "year": 2024,
+    "released": "2024-06-27",
+    "tmdb": 801688,
+    "genres": [
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-kalki-2898-ad.webp"
+  },
+  {
+   "id": "film-animal",
+   "title": "Animal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13751694",
+    "name": "Animal",
+    "year": 2023,
+    "released": "2023-12-01",
+    "tmdb": 781732,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-animal.webp"
+  },
+  {
+   "id": "film-bajrangi-bhaijaan",
+   "title": "Bajrangi Bhaijaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3863552",
+    "name": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "released": "2015-07-17",
+    "tmdb": 348892,
+    "genres": [
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-bajrangi-bhaijaan.webp"
+  },
+  {
+   "id": "film-bodyguard",
+   "title": "Bodyguard",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1729637",
+    "name": "Bodyguard",
+    "year": 2011,
+    "tmdb": 73582,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-bodyguard.webp"
+  },
+  {
+   "id": "film-ready",
+   "title": "Ready",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1708532",
+    "name": "Ready",
+    "year": 2011,
+    "tmdb": 65946,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-ready.webp"
+  },
+  {
+   "id": "film-deewaar",
+   "title": "Deewaar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0072860",
+    "name": "Deewaar",
+    "year": 1975,
+    "tmdb": 22460,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-deewaar.webp"
+  },
+  {
+   "id": "film-hum-aapke-hain-koun",
+   "title": "Hum Aapke Hain Koun..!",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0110076",
+    "name": "Hum Aapke Hain Koun..!",
+    "year": 1994,
+    "tmdb": 46387,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-hum-aapke-hain-koun.webp"
+  },
+  {
+   "id": "film-dilwale-dulhania-le-jayenge",
+   "title": "Dilwale Dulhania Le Jayenge",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0112870",
+    "name": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "released": "1995-10-20",
+    "tmdb": 19404,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-dilwale-dulhania-le-jayenge.webp"
+  },
+  {
+   "id": "film-kuch-kuch-hota-hai",
+   "title": "Kuch Kuch Hota Hai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0172684",
+    "name": "Kuch Kuch Hota Hai",
+    "year": 1998,
+    "released": "1998-10-16",
+    "tmdb": 11854,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-kuch-kuch-hota-hai.webp"
+  },
+  {
+   "id": "film-mohabbatein",
+   "title": "Mohabbatein",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0213890",
+    "name": "Mohabbatein",
+    "year": 2000,
+    "released": "2000-10-27",
+    "tmdb": 11518,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-mohabbatein.webp"
+  },
+  {
+   "id": "film-hum-tum",
+   "title": "Hum Tum",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0378072",
+    "name": "Hum Tum",
+    "year": 2004,
+    "released": "2004-05-28",
+    "tmdb": 4253,
+    "genres": [
+     "Comedy",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-hum-tum.webp"
+  },
+  {
+   "id": "film-chhaava",
+   "title": "Chhaava",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27922706",
+    "name": "Chhaava",
+    "year": 2025,
+    "released": "2025-02-14",
+    "tmdb": 1196943
+   },
+   "poster": "film-chhaava.webp"
+  },
+  {
+   "id": "film-tanhaji-the-unsung-warrior",
+   "title": "Tanhaji: The Unsung Warrior",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8108274",
+    "name": "Tanhaji: The Unsung Warrior",
+    "year": 2020,
+    "tmdb": 584850
+   },
+   "poster": "film-tanhaji-the-unsung-warrior.webp"
+  },
+  {
+   "id": "film-secret-superstar",
+   "title": "Secret Superstar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6108090",
+    "name": "Secret Superstar",
+    "year": 2017,
+    "released": "2017-10-18",
+    "tmdb": 441889,
+    "genres": [
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-secret-superstar.webp"
+  },
+  {
+   "id": "film-pk",
+   "title": "PK",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2338151",
+    "name": "PK",
+    "year": 2014,
+    "released": "2014-12-19",
+    "tmdb": 297222,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-pk.webp"
+  },
+  {
+   "id": "film-taare-zameen-par",
+   "title": "Taare Zameen Par",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0986264",
+    "name": "Like Stars on Earth",
+    "year": 2007,
+    "released": "2007-12-21",
+    "tmdb": 7508,
+    "genres": [
+     "Family",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-taare-zameen-par.webp"
+  },
+  {
+   "id": "film-3-idiots",
+   "title": "3 Idiots",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1187043",
+    "name": "3 Idiots",
+    "year": 2009,
+    "released": "2009-12-23",
+    "tmdb": 20453,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-3-idiots.webp"
+  },
+  {
+   "id": "film-sultan",
+   "title": "Sultan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4832640",
+    "name": "Sultan",
+    "year": 2016,
+    "tmdb": 376812,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-sultan.webp"
+  },
+  {
+   "id": "film-salaar-part-1-ceasefire",
+   "title": "Salaar: Part 1 – Ceasefire",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13927994",
+    "name": "Salaar",
+    "year": 2023,
+    "released": "2023-09-28",
+    "tmdb": 770906,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-salaar-part-1-ceasefire.webp"
+  },
+  {
+   "id": "film-sanju",
+   "title": "Sanju",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6452574",
+    "name": "Sanju",
+    "year": 2018,
+    "released": "2018-06-29",
+    "tmdb": 496328
+   },
+   "poster": "film-sanju.webp"
+  },
+  {
+   "id": "film-dunki",
+   "title": "Dunki",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15428134",
+    "name": "Dunki",
+    "year": 2023,
+    "released": "2023-12-21",
+    "tmdb": 960876,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-dunki.webp"
+  },
+  {
+   "id": "film-andhadhun",
+   "title": "Andhadhun",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8108198",
+    "name": "Andhadhun",
+    "year": 2018,
+    "released": "2018-10-04",
+    "tmdb": 534780,
+    "genres": [
+     "Comedy",
+     "Thriller",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-andhadhun.webp"
+  },
+  {
+   "id": "film-hanuman-ansh",
+   "title": "Hanuman Ansh",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt39390582",
+    "name": "Hanuman Ansh",
+    "year": 2026,
+    "released": "2026-08-07",
+    "tmdb": 1709391
+   },
+   "poster": "film-hanuman-ansh.webp"
+  },
+  {
+   "id": "film-chennai-express",
+   "title": "Chennai Express",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2112124",
+    "name": "Chennai Express",
+    "year": 2013,
+    "released": "2013-08-08",
+    "tmdb": 205022,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-chennai-express.webp"
+  },
+  {
+   "id": "film-ra-one",
+   "title": "Ra.One",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1562871",
+    "name": "Ra.One",
+    "year": 2011,
+    "released": "2011-10-26",
+    "tmdb": 41517,
+    "genres": [
+     "Superhero",
+     "Sci-Fi",
+     "Comedy",
+     "Thriller"
+    ]
+   },
+   "poster": "film-ra-one.webp"
+  },
+  {
+   "id": "film-maharaja",
+   "title": "Maharaja",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26548265",
+    "name": "Maharaja",
+    "year": 2024,
+    "released": "2024-06-14",
+    "tmdb": 1118224,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime",
+     "Mystery"
+    ]
+   },
+   "poster": "film-maharaja.webp"
+  },
+  {
+   "id": "film-777-charlie",
+   "title": "777 Charlie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7466810",
+    "name": "777 Charlie",
+    "year": 2022,
+    "tmdb": 634120,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-777-charlie.webp"
+  },
+  {
+   "id": "film-amaran",
+   "title": "Amaran",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27118357",
+    "name": "Amaran",
+    "year": 2024,
+    "tmdb": 927342
+   },
+   "poster": "film-amaran.webp"
+  },
+  {
+   "id": "film-saaho",
+   "title": "Saaho",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6836936",
+    "name": "Saaho",
+    "year": 2019,
+    "tmdb": 454292,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-saaho.webp"
+  },
+  {
+   "id": "film-commando-a-one-man-army",
+   "title": "Commando: A One Man Army",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2658126",
+    "name": "Commando",
+    "year": 2013,
+    "tmdb": 185640,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-commando-a-one-man-army.webp"
+  },
+  {
+   "id": "film-commando-2-the-black-money-trail",
+   "title": "Commando 2: The Black Money Trail",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5954088",
+    "name": "Commando 2",
+    "year": 2017,
+    "released": "2017-01-06",
+    "tmdb": 444713,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-commando-2-the-black-money-trail.webp"
+  },
+  {
+   "id": "film-commando-3",
+   "title": "Commando 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8983168",
+    "name": "Commando 3",
+    "year": 2019,
+    "released": "2019-09-20",
+    "tmdb": 606599,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-commando-3.webp"
+  },
+  {
+   "id": "film-holiday-a-soldier-is-never-off-duty",
+   "title": "Holiday: A Soldier Is Never Off Duty",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2556308",
+    "name": "Holiday",
+    "year": 2014,
+    "tmdb": 273886,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-holiday-a-soldier-is-never-off-duty.webp"
+  },
+  {
+   "id": "film-rustom",
+   "title": "Rustom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5165344",
+    "name": "Rustom",
+    "year": 2016,
+    "released": "2016-08-12",
+    "tmdb": 392572,
+    "genres": [
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-rustom.webp"
+  },
+  {
+   "id": "film-khiladi-786",
+   "title": "Khiladi 786",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2166214",
+    "name": "Khiladi 786",
+    "year": 2012,
+    "tmdb": 147767,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-khiladi-786.webp"
+  },
+  {
+   "id": "film-andaz-apna-apna",
+   "title": "Andaz Apna Apna",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0109117",
+    "name": "Andaz Apna Apna",
+    "year": 1994,
+    "tmdb": 58128,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-andaz-apna-apna.webp"
+  },
+  {
+   "id": "film-aankhen",
+   "title": "Aankhen",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0306434",
+    "name": "Aankhen",
+    "year": 2002,
+    "tmdb": 21982,
+    "genres": [
+     "Crime"
+    ]
+   },
+   "poster": "film-aankhen.webp"
+  },
+  {
+   "id": "film-piku",
+   "title": "Piku",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3767372",
+    "name": "Piku",
+    "year": 2015,
+    "released": "2015-05-08",
+    "tmdb": 332835,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-piku.webp"
+  },
+  {
+   "id": "film-garam-masala",
+   "title": "Garam Masala",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0453671",
+    "name": "Garam Masala",
+    "year": 2005,
+    "tmdb": 19636,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-garam-masala.webp"
+  },
+  {
+   "id": "film-desi-boyz",
+   "title": "Desi Boyz",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1985981",
+    "name": "Desi Boyz",
+    "year": 2011,
+    "tmdb": 79990,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-desi-boyz.webp"
+  },
+  {
+   "id": "film-bhagam-bhag",
+   "title": "Bhagam Bhag",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0805184",
+    "name": "Bhagam Bhag",
+    "year": 2006,
+    "tmdb": 41188,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-bhagam-bhag.webp"
+  },
+  {
+   "id": "film-om-shanti-om",
+   "title": "Om Shanti Om",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1024943",
+    "name": "Om Shanti Om",
+    "year": 2007,
+    "released": "2007-11-09",
+    "tmdb": 8079,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ]
+   },
+   "poster": "film-om-shanti-om.webp"
+  },
+  {
+   "id": "film-singh-is-kinng",
+   "title": "Singh Is Kinng",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1146325",
+    "name": "Singh Is King",
+    "year": 2008,
+    "tmdb": 12273,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-singh-is-kinng.webp"
+  },
+  {
+   "id": "film-singh-is-bliing",
+   "title": "Singh Is Bliing",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3696192",
+    "name": "Singh Is Bliing",
+    "year": 2015,
+    "tmdb": 283827,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-singh-is-bliing.webp"
+  },
+  {
+   "id": "film-chandni-chowk-to-china",
+   "title": "Chandni Chowk to China",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1091229",
+    "name": "CC2C",
+    "year": 2009,
+    "released": "2009-01-15",
+    "tmdb": 20002,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Music"
+    ]
+   },
+   "poster": "film-chandni-chowk-to-china.webp"
+  },
+  {
+   "id": "film-de-dana-dan",
+   "title": "De Dana Dan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1255951",
+    "name": "De Dana Dan",
+    "year": 2009,
+    "released": "2009-11-27",
+    "tmdb": 25867,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-de-dana-dan.webp"
+  },
+  {
+   "id": "film-tees-maar-khan",
+   "title": "Tees Maar Khan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1572311",
+    "name": "Tees Maar Khan",
+    "year": 2010,
+    "tmdb": 46040,
+    "genres": [
+     "Comedy",
+     "Crime"
+    ]
+   },
+   "poster": "film-tees-maar-khan.webp"
+  },
+  {
+   "id": "film-happy-new-year",
+   "title": "Happy New Year",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2461132",
+    "name": "Happy New Year",
+    "year": 2014,
+    "released": "2014-10-23",
+    "tmdb": 277432,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-happy-new-year.webp"
+  },
+  {
+   "id": "film-thank-you",
+   "title": "Thank You",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1720254",
+    "name": "Thank You",
+    "year": 2011,
+    "tmdb": 61400,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-thank-you.webp"
+  },
+  {
+   "id": "film-rowdy-rathore",
+   "title": "Rowdy Rathore",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2077833",
+    "name": "Rowdy Rathore",
+    "year": 2012,
+    "tmdb": 102632,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-rowdy-rathore.webp"
+  },
+  {
+   "id": "film-joker-2012",
+   "title": "Joker",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1918886",
+    "name": "Joker",
+    "year": 2012,
+    "tmdb": 129507,
+    "genres": [
+     "Sci-Fi",
+     "Comedy"
+    ]
+   },
+   "poster": "film-joker-2012.webp"
+  },
+  {
+   "id": "film-special-26",
+   "title": "Special 26",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2377938",
+    "name": "Special 26",
+    "year": 2013,
+    "tmdb": 165904,
+    "genres": [
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-special-26.webp"
+  },
+  {
+   "id": "film-bell-bottom",
+   "title": "Bell Bottom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11260832",
+    "name": "Bellbottom",
+    "year": 2021,
+    "tmdb": 721048,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-bell-bottom.webp"
+  },
+  {
+   "id": "film-runway-34",
+   "title": "Runway 34",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11460992",
+    "name": "Runway 34",
+    "year": 2022,
+    "released": "2022-04-29",
+    "tmdb": 766116,
+    "genres": [
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-runway-34.webp"
+  },
+  {
+   "id": "film-boss",
+   "title": "Boss",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2571140",
+    "name": "Boss",
+    "year": 2013,
+    "tmdb": 228355,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Thriller"
+    ]
+   },
+   "poster": "film-boss.webp"
+  },
+  {
+   "id": "film-gabbar-is-back",
+   "title": "Gabbar Is Back",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2424988",
+    "name": "Gabbar Is Back",
+    "year": 2015,
+    "released": "2015-01-23",
+    "tmdb": 337876,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-gabbar-is-back.webp"
+  },
+  {
+   "id": "film-brothers",
+   "title": "Brothers",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3802576",
+    "name": "Brothers",
+    "year": 2015,
+    "released": "2015-08-14",
+    "tmdb": 330037,
+    "genres": [
+     "Thriller",
+     "Martial Arts",
+     "Drama"
+    ]
+   },
+   "poster": "film-brothers.webp"
+  },
+  {
+   "id": "film-dishoom",
+   "title": "Dishoom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3679060",
+    "name": "Dishoom",
+    "year": 2016,
+    "tmdb": 393441,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-dishoom.webp"
+  },
+  {
+   "id": "film-toilet-ek-prem-katha",
+   "title": "Toilet: Ek Prem Katha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5785170",
+    "name": "Toilet: A Love Story",
+    "year": 2017,
+    "released": "2017-08-11",
+    "tmdb": 441875,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-toilet-ek-prem-katha.webp"
+  },
+  {
+   "id": "film-pad-man",
+   "title": "Pad Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7218518",
+    "name": "Pad Man",
+    "year": 2018,
+    "released": "2018-02-09",
+    "tmdb": 447856,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-pad-man.webp"
+  },
+  {
+   "id": "film-gold",
+   "title": "Gold",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6173990",
+    "name": "Gold",
+    "year": 2018,
+    "tmdb": 478682
+   },
+   "poster": "film-gold.webp"
+  },
+  {
+   "id": "film-mission-mangal",
+   "title": "Mission Mangal",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9248972",
+    "name": "Mission Mangal",
+    "year": 2019,
+    "released": "2019-08-15",
+    "tmdb": 611594,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-mission-mangal.webp"
+  },
+  {
+   "id": "film-laxmii",
+   "title": "Laxmii",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10350922",
+    "name": "Laxmii",
+    "year": 2020,
+    "tmdb": 603673,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-laxmii.webp"
+  },
+  {
+   "id": "film-kanchana",
+   "title": "Kanchana",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2034026",
+    "name": "Kanchana: Muni 2",
+    "year": 2011,
+    "tmdb": 75064,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-kanchana.webp"
+  },
+  {
+   "id": "film-bachchhan-paandey",
+   "title": "Bachchhan Paandey",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10699086",
+    "name": "Bachchhan Paandey",
+    "year": 2022,
+    "released": "2022-03-18",
+    "tmdb": 715765
+   },
+   "poster": "film-bachchhan-paandey.webp"
+  },
+  {
+   "id": "film-heropanti",
+   "title": "Heropanti",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3142232",
+    "name": "Heropanti",
+    "year": 2014,
+    "released": "2014-05-22",
+    "tmdb": 271200,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-heropanti.webp"
+  },
+  {
+   "id": "film-a-flying-jatt",
+   "title": "A Flying Jatt",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5235880",
+    "name": "A Flying Jatt",
+    "year": 2016,
+    "released": "2016-08-25",
+    "tmdb": 396643,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-a-flying-jatt.webp"
+  },
+  {
+   "id": "film-zokkomon",
+   "title": "Zokkomon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1605790",
+    "name": "Zokkomon",
+    "year": 2011,
+    "released": "2011-04-17",
+    "tmdb": 138755,
+    "genres": [
+     "Superhero"
+    ]
+   },
+   "poster": "film-zokkomon.webp"
+  },
+  {
+   "id": "film-an-action-hero",
+   "title": "An Action Hero",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15600222",
+    "name": "An Action Hero",
+    "year": 2022,
+    "tmdb": 882826
+   },
+   "poster": "film-an-action-hero.webp"
+  },
+  {
+   "id": "film-samrat-prithviraj",
+   "title": "Samrat Prithviraj",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9637132",
+    "name": "Samrat Prithviraj",
+    "year": 2022,
+    "tmdb": 611598,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-samrat-prithviraj.webp"
+  },
+  {
+   "id": "film-mission-raniganj",
+   "title": "Mission Raniganj",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21262240",
+    "name": "Mission Raniganj",
+    "year": 2023,
+    "tmdb": 1131409
+   },
+   "poster": "film-mission-raniganj.webp"
+  },
+  {
+   "id": "film-soorarai-pottru",
+   "title": "Udaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10189514",
+    "name": "Soorarai Pottru",
+    "year": 2020,
+    "released": "2020-11-12",
+    "tmdb": 595228,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-soorarai-pottru.webp"
+  },
+  {
+   "id": "film-welcome",
+   "title": "Welcome",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0488798",
+    "name": "Welcome",
+    "year": 2007,
+    "released": "2007-12-21",
+    "tmdb": 20294,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-welcome.webp"
+  },
+  {
+   "id": "film-welcome-back",
+   "title": "Welcome Back",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3159708",
+    "name": "Welcome Back",
+    "year": 2015,
+    "released": "2015-01-23",
+    "tmdb": 357563,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-welcome-back.webp"
+  },
+  {
+   "id": "film-jolly-llb-3",
+   "title": "Jolly LLB 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27996020",
+    "name": "Jolly LLB 3",
+    "year": 2025,
+    "released": "2025-09-19",
+    "tmdb": 1015981
+   },
+   "poster": "film-jolly-llb-3.webp"
+  },
+  {
+   "id": "film-kesari",
+   "title": "Kesari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6264938",
+    "name": "Kesari",
+    "year": 2019,
+    "tmdb": 498448,
+    "genres": [
+     "Action",
+     "War"
+    ]
+   },
+   "poster": "film-kesari.webp"
+  },
+  {
+   "id": "film-kesari-chapter-2",
+   "title": "Kesari Chapter 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3562110",
+    "name": "Kesari Chapter 2: The Untold Story of Jallianwala Bagh",
+    "year": 2025,
+    "released": "2025-04-18",
+    "tmdb": 1137339
+   },
+   "poster": "film-kesari-chapter-2.webp"
+  },
+  {
+   "id": "film-omg-oh-my-god",
+   "title": "OMG – Oh My God!",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2283748",
+    "name": "OMG: Oh My God!",
+    "year": 2012,
+    "released": "2012-09-28",
+    "tmdb": 135718,
+    "genres": [
+     "Fantasy",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-omg-oh-my-god.webp"
+  },
+  {
+   "id": "film-omg-2",
+   "title": "OMG 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15732324",
+    "name": "OMG 2",
+    "year": 2023,
+    "released": "2023-08-11",
+    "tmdb": 888710
+   },
+   "poster": "film-omg-2.webp"
+  },
+  {
+   "id": "film-the-mummy",
+   "title": "The Mummy",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120616",
+    "name": "The Mummy",
+    "year": 1999,
+    "released": "1999-05-04",
+    "tmdb": 564,
+    "genres": [
+     "Action",
+     "Horror",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-mummy.webp"
+  },
+  {
+   "id": "film-fight-club",
+   "title": "Fight Club",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0137523",
+    "name": "Fight Club",
+    "year": 1999,
+    "released": "1999-09-10",
+    "tmdb": 550,
+    "genres": [
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-fight-club.webp"
+  },
+  {
+   "id": "film-hereditary",
+   "title": "Hereditary",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7784604",
+    "name": "Hereditary",
+    "year": 2018,
+    "released": "2018-01-21",
+    "tmdb": 493922,
+    "genres": [
+     "Horror",
+     "Drama"
+    ]
+   },
+   "poster": "film-hereditary.webp"
+  },
+  {
+   "id": "film-backrooms",
+   "title": "Backrooms",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26657236",
+    "name": "Backrooms",
+    "year": 2026,
+    "released": "2026-05-07",
+    "tmdb": 1083381,
+    "genres": [
+     "Adventure",
+     "Horror",
+     "Sci-Fi",
+     "Mystery"
+    ]
+   },
+   "poster": "film-backrooms.webp"
+  },
+  {
+   "id": "film-michael",
+   "title": "Michael",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11378946",
+    "name": "Michael",
+    "year": 2026,
+    "released": "2026-04-10",
+    "tmdb": 936075,
+    "genres": [
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-michael.webp"
+  },
+  {
+   "id": "film-obsession",
+   "title": "Obsession",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt37287335",
+    "name": "Obsession",
+    "year": 2025,
+    "released": "2025-09-05",
+    "tmdb": 1339713,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-obsession.webp"
+  },
+  {
+   "id": "film-bhoothnath",
+   "title": "Bhoothnath",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0991346",
+    "name": "Bhoothnath",
+    "year": 2008,
+    "released": "2008-05-09",
+    "tmdb": 15974,
+    "genres": [
+     "Horror",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-bhoothnath.webp"
+  },
+  {
+   "id": "film-bhoothnath-returns",
+   "title": "Bhoothnath Returns",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3531852",
+    "name": "Bhoothnath Returns",
+    "year": 2014,
+    "released": "2014-04-10",
+    "tmdb": 264085,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-bhoothnath-returns.webp"
+  },
+  {
+   "id": "film-dream-girl",
+   "title": "Dream Girl",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9248940",
+    "name": "Dream Girl",
+    "year": 2019,
+    "tmdb": 579224
+   },
+   "poster": "film-dream-girl.webp"
+  },
+  {
+   "id": "film-dream-girl-2",
+   "title": "Dream Girl 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22086334",
+    "name": "Dream Girl 2",
+    "year": 2023,
+    "released": "2023-08-25",
+    "tmdb": 1025067
+   },
+   "poster": "film-dream-girl-2.webp"
+  },
+  {
+   "id": "film-raid",
+   "title": "Raid",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7363076",
+    "name": "Raid",
+    "year": 2018,
+    "released": "2018-03-16",
+    "tmdb": 503838,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-raid.webp"
+  },
+  {
+   "id": "film-raid-2",
+   "title": "Raid 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt28089700",
+    "name": "Raid 2",
+    "year": 2025,
+    "released": "2025-05-01",
+    "tmdb": 1227128
+   },
+   "poster": "film-raid-2.webp"
+  },
+  {
+   "id": "film-shootout-at-lokhandwala",
+   "title": "Shootout at Lokhandwala",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0811066",
+    "name": "Shootout at Lokhandwala",
+    "year": 2007,
+    "tmdb": 20742,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-shootout-at-lokhandwala.webp"
+  },
+  {
+   "id": "film-shootout-at-wadala",
+   "title": "Shootout at Wadala",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2301155",
+    "name": "Shootout at Wadala",
+    "year": 2013,
+    "tmdb": 188640,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
+   },
+   "poster": "film-shootout-at-wadala.webp"
+  },
+  {
+   "id": "film-karan-arjun",
+   "title": "Karan Arjun",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0113526",
+    "name": "Karan Arjun",
+    "year": 1995,
+    "tmdb": 93519,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-karan-arjun.webp"
+  },
+  {
+   "id": "film-judwaa-2",
+   "title": "Judwaa 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5456546",
+    "name": "Judwaa 2",
+    "year": 2017,
+    "released": "2017-09-29",
+    "tmdb": 456565,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-judwaa-2.webp"
+  },
+  {
+   "id": "film-main-tera-hero",
+   "title": "Main Tera Hero",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2762334",
+    "name": "Main Tera Hero",
+    "year": 2014,
+    "released": "2014-04-03",
+    "tmdb": 262903
+   },
+   "poster": "film-main-tera-hero.webp"
+  },
+  {
+   "id": "film-hum-dil-de-chuke-sanam",
+   "title": "Hum Dil De Chuke Sanam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0150992",
+    "name": "Straight from the Heart",
+    "year": 1999,
+    "tmdb": 5319,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-hum-dil-de-chuke-sanam.webp"
+  },
+  {
+   "id": "film-all-the-best-fun-begins",
+   "title": "All the Best: Fun Begins",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1433905",
+    "name": "All the Best: Fun Begins",
+    "year": 2009,
+    "released": "2009-10-16",
+    "tmdb": 24603,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-all-the-best-fun-begins.webp"
+  },
+  {
+   "id": "film-hungama",
+   "title": "Hungama",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0371735",
+    "name": "Hungama",
+    "year": 2003,
+    "tmdb": 21184,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-hungama.webp"
+  },
+  {
+   "id": "film-hulchul",
+   "title": "Hulchul",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0437238",
+    "name": "Hulchul",
+    "year": 2004,
+    "released": "2004-11-26",
+    "tmdb": 20364,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-hulchul.webp"
+  },
+  {
+   "id": "film-mr-india",
+   "title": "Mr. India",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0093578",
+    "name": "Mr. India",
+    "year": 1987,
+    "tmdb": 41903,
+    "genres": [
+     "Superhero",
+     "Family"
+    ]
+   },
+   "poster": "film-mr-india.webp"
+  },
+  {
+   "id": "film-mom",
+   "title": "Mom",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5690142",
+    "name": "Mom",
+    "year": 2017,
+    "tmdb": 404604,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-mom.webp"
+  },
+  {
+   "id": "film-chhichhore",
+   "title": "Chhichhore",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9052870",
+    "name": "Chhichhore",
+    "year": 2019,
+    "tmdb": 596650,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-chhichhore.webp"
+  },
+  {
+   "id": "film-god-tussi-great-ho",
+   "title": "God Tussi Great Ho",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0476550",
+    "name": "God Tussi Great Ho",
+    "year": 2008,
+    "tmdb": 26153,
+    "genres": [
+     "Fantasy",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-god-tussi-great-ho.webp"
+  },
+  {
+   "id": "film-mere-brother-ki-dulhan",
+   "title": "Mere Brother Ki Dulhan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1740710",
+    "name": "Mere Brother Ki Dulhan",
+    "year": 2011,
+    "tmdb": 74458,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-mere-brother-ki-dulhan.webp"
+  },
+  {
+   "id": "film-wanted",
+   "title": "Wanted",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1084972",
+    "name": "Wanted",
+    "year": 2009,
+    "tmdb": 22717,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-wanted.webp"
+  },
+  {
+   "id": "film-veer",
+   "title": "Veer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1185412",
+    "name": "Veer",
+    "year": 2010,
+    "tmdb": 30886,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-veer.webp"
+  },
+  {
+   "id": "film-chillar-party",
+   "title": "Chillar Party",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1841542",
+    "name": "Children's Party",
+    "year": 2011,
+    "tmdb": 69891,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-chillar-party.webp"
+  },
+  {
+   "id": "film-kick",
+   "title": "Kick",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2372222",
+    "name": "Kick",
+    "year": 2014,
+    "tmdb": 280690,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-kick.webp"
+  },
+  {
+   "id": "film-jai-ho",
+   "title": "Jai Ho",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1188982",
+    "name": "Jai Ho",
+    "year": 2014,
+    "released": "2014-01-23",
+    "tmdb": 244237,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-jai-ho.webp"
+  },
+  {
+   "id": "film-tubelight",
+   "title": "Tubelight",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5882970",
+    "name": "Tubelight",
+    "year": 2017,
+    "released": "2017-06-23",
+    "tmdb": 441881,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-tubelight.webp"
+  },
+  {
+   "id": "film-bharat",
+   "title": "Bharat",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7721800",
+    "name": "Bharat",
+    "year": 2019,
+    "released": "2019-06-04",
+    "tmdb": 569594,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-bharat.webp"
+  },
+  {
+   "id": "film-radhe",
+   "title": "Radhe",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10888594",
+    "name": "Radhe",
+    "year": 2021,
+    "tmdb": 679844,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-radhe.webp"
+  },
+  {
+   "id": "film-bhoot-unkle",
+   "title": "Bhoot Unkle",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0897413",
+    "name": "Bhoot Unkle",
+    "year": 2006,
+    "tmdb": 316840,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-bhoot-unkle.webp"
+  },
+  {
+   "id": "film-bhoot-and-friends",
+   "title": "Bhoot and Friends",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1807978",
+    "name": "Bhoot and Friends",
+    "year": 2010,
+    "tmdb": 396466
+   },
+   "poster": "film-bhoot-and-friends.webp"
+  },
+  {
+   "id": "film-swades",
+   "title": "Swades",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0367110",
+    "name": "Swades",
+    "year": 2004,
+    "tmdb": 15774,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-swades.webp"
+  },
+  {
+   "id": "film-duplicate",
+   "title": "Duplicate",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0164550",
+    "name": "Duplicate",
+    "year": 1998,
+    "released": "1998-05-08",
+    "tmdb": 159090,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-duplicate.webp"
+  },
+  {
+   "id": "film-baadshah",
+   "title": "Baadshah",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0211934",
+    "name": "Baadshah",
+    "year": 1999,
+    "tmdb": 41902,
+    "genres": [
+     "Comedy",
+     "Crime",
+     "Romance"
+    ]
+   },
+   "poster": "film-baadshah.webp"
+  },
+  {
+   "id": "film-kabhi-khushi-kabhie-gham",
+   "title": "Kabhi Khushi Kabhie Gham...",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0248126",
+    "name": "Kabhi Khushi Kabhie Gham...",
+    "year": 2001,
+    "released": "2001-12-14",
+    "tmdb": 10757,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-kabhi-khushi-kabhie-gham.webp"
+  },
+  {
+   "id": "film-shakti-the-power",
+   "title": "Shakti: The Power",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0331639",
+    "name": "Shakthi: The Power",
+    "year": 2002,
+    "tmdb": 161179,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-shakti-the-power.webp"
+  },
+  {
+   "id": "film-kal-ho-naa-ho",
+   "title": "Kal Ho Naa Ho",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0347304",
+    "name": "Kal Ho Naa Ho",
+    "year": 2003,
+    "released": "2003-11-28",
+    "tmdb": 4254,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-kal-ho-naa-ho.webp"
+  },
+  {
+   "id": "film-chak-de-india",
+   "title": "Chak De! India",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0871510",
+    "name": "Chak De! India",
+    "year": 2007,
+    "released": "2007-08-10",
+    "tmdb": 14163,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-chak-de-india.webp"
+  },
+  {
+   "id": "film-dilwale",
+   "title": "Dilwale",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4535650",
+    "name": "Dilwale",
+    "year": 2015,
+    "released": "2015-12-18",
+    "tmdb": 370665,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-dilwale.webp"
+  },
+  {
+   "id": "film-raees",
+   "title": "Raees",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3405236",
+    "name": "Raees",
+    "year": 2017,
+    "released": "2017-02-02",
+    "tmdb": 363343,
+    "genres": [
+     "Action",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-raees.webp"
+  },
+  {
+   "id": "film-zero",
+   "title": "Zero",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6527426",
+    "name": "Zero",
+    "year": 2018,
+    "released": "2018-12-21",
+    "tmdb": 496076,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-zero.webp"
+  },
+  {
+   "id": "film-laal-singh-chaddha",
+   "title": "Laal Singh Chaddha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10028196",
+    "name": "Laal Singh Chaddha",
+    "year": 2022,
+    "released": "2022-08-11",
+    "tmdb": 601635,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-laal-singh-chaddha.webp"
+  },
+  {
+   "id": "film-brahmastra-part-one-shiva",
+   "title": "Brahmastra: Part One – Shiva",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6277462",
+    "name": "Brahmastra Part One: Shiva",
+    "year": 2022,
+    "released": "2022-09-09",
+    "tmdb": 496331,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "poster": "film-brahmastra-part-one-shiva.webp"
+  },
+  {
+   "id": "film-band-baaja-baaraat",
+   "title": "Band Baaja Baaraat",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1610452",
+    "name": "Band Baaja Baaraat",
+    "year": 2010,
+    "tmdb": 52696,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-band-baaja-baaraat.webp"
+  },
+  {
+   "id": "film-ladies-vs-ricky-bahl",
+   "title": "Ladies vs Ricky Bahl",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1954598",
+    "name": "Ladies vs. Ricky Bahl",
+    "year": 2011,
+    "tmdb": 82698,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-ladies-vs-ricky-bahl.webp"
+  },
+  {
+   "id": "film-lagaan",
+   "title": "Lagaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0169102",
+    "name": "Lagaan: Once Upon a Time in India",
+    "year": 2001,
+    "tmdb": 19666,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-lagaan.webp"
+  },
+  {
+   "id": "film-dil-chahta-hai",
+   "title": "Dil Chahta Hai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0292490",
+    "name": "Dil Chahta Hai",
+    "year": 2001,
+    "released": "2001-08-10",
+    "tmdb": 14752,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-dil-chahta-hai.webp"
+  },
+  {
+   "id": "film-zindagi-na-milegi-dobara",
+   "title": "Zindagi Na Milegi Dobara",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1562872",
+    "name": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "released": "2011-07-15",
+    "tmdb": 61202,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-zindagi-na-milegi-dobara.webp"
+  },
+  {
+   "id": "film-mangal-pandey-the-rising",
+   "title": "Mangal Pandey: The Rising",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0346457",
+    "name": "Mangal Pandey",
+    "year": 2005,
+    "released": "2005-08-12",
+    "tmdb": 20496,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-mangal-pandey-the-rising.webp"
+  },
+  {
+   "id": "film-rang-de-basanti",
+   "title": "Rang De Basanti",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0405508",
+    "name": "Rang De Basanti",
+    "year": 2006,
+    "released": "2006-06-29",
+    "tmdb": 7913,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-rang-de-basanti.webp"
+  },
+  {
+   "id": "film-ghajini",
+   "title": "Ghajini",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1166100",
+    "name": "Ghajini",
+    "year": 2008,
+    "tmdb": 14070,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-ghajini.webp"
+  },
+  {
+   "id": "film-laapataa-ladies",
+   "title": "Laapataa Ladies",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21626284",
+    "name": "Lost Ladies",
+    "year": 2023,
+    "released": "2023-09-08",
+    "tmdb": 1163194,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-laapataa-ladies.webp"
+  },
+  {
+   "id": "film-sitaare-zameen-par",
+   "title": "Sitaare Zameen Par",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27235410",
+    "name": "Sitaare Zameen Par",
+    "year": 2025,
+    "released": "2025-06-20",
+    "tmdb": 1190511,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-sitaare-zameen-par.webp"
+  },
+  {
+   "id": "film-satyameva-jayate",
+   "title": "Satyameva Jayate",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8202612",
+    "name": "Satyameva Jayate",
+    "year": 2018,
+    "tmdb": 531597,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-satyameva-jayate.webp"
+  },
+  {
+   "id": "film-kis-kisko-pyaar-karoon",
+   "title": "Kis Kisko Pyaar Karoon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4302956",
+    "name": "Kis Kisko Pyaar Karoon",
+    "year": 2015,
+    "released": "2015-09-25",
+    "tmdb": 358985,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-kis-kisko-pyaar-karoon.webp"
+  },
+  {
+   "id": "film-rab-ne-bana-di-jodi",
+   "title": "Rab Ne Bana Di Jodi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1182937",
+    "name": "Rab Ne Bana Di Jodi",
+    "year": 2008,
+    "released": "2008-12-11",
+    "tmdb": 14072,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-rab-ne-bana-di-jodi.webp"
+  },
+  {
+   "id": "film-matru-ki-bijlee-ka-mandola",
+   "title": "Matru Ki Bijlee Ka Mandola",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2106537",
+    "name": "Matru Ki Bijlee Ka Mandola",
+    "year": 2013,
+    "tmdb": 139521,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-matru-ki-bijlee-ka-mandola.webp"
+  },
+  {
+   "id": "film-sui-dhaaga",
+   "title": "Sui Dhaaga",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7147540",
+    "name": "Sui Dhaaga: Made in India",
+    "year": 2018,
+    "released": "2018-09-27",
+    "tmdb": 496327,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-sui-dhaaga.webp"
+  },
+  {
+   "id": "film-trapped",
+   "title": "Trapped",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6206564",
+    "name": "Trapped",
+    "year": 2016,
+    "tmdb": 431892,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-trapped.webp"
+  },
+  {
+   "id": "film-toaster",
+   "title": "Toaster",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt34498610",
+    "name": "Toaster",
+    "year": 2026,
+    "tmdb": 1416391
+   },
+   "poster": "film-toaster.webp"
+  },
+  {
+   "id": "film-mr-mrs-mahi",
+   "title": "Mr. & Mrs. Mahi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt16227342",
+    "name": "Mr. & Mrs. Mahi",
+    "year": 2024,
+    "tmdb": 901315
+   },
+   "poster": "film-mr-mrs-mahi.webp"
+  },
+  {
+   "id": "film-srikanth",
+   "title": "Srikanth",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt23790740",
+    "name": "Srikanth",
+    "year": 2024,
+    "tmdb": 1093971
+   },
+   "poster": "film-srikanth.webp"
+  },
+  {
+   "id": "film-the-white-tiger",
+   "title": "The White Tiger",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6571548",
+    "name": "The White Tiger",
+    "year": 2021,
+    "released": "2021-01-13",
+    "tmdb": 628534,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-the-white-tiger.webp"
+  },
+  {
+   "id": "film-ludo",
+   "title": "Ludo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7212754",
+    "name": "Ludo",
+    "year": 2020,
+    "tmdb": 658412,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-ludo.webp"
+  },
+  {
+   "id": "film-bareilly-ki-barfi",
+   "title": "Bareilly Ki Barfi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6967980",
+    "name": "Seeking True Love",
+    "year": 2017,
+    "released": "2017-07-21",
+    "tmdb": 467106,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-bareilly-ki-barfi.webp"
+  },
+  {
+   "id": "film-kai-po-che",
+   "title": "Kai Po Che!",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2213054",
+    "name": "Kai Po Che",
+    "year": 2013,
+    "tmdb": 168245
+   },
+   "poster": "film-kai-po-che.webp"
+  },
+  {
+   "id": "film-vicky-donor",
+   "title": "Vicky Donor",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2317337",
+    "name": "Vicky Donor",
+    "year": 2012,
+    "tmdb": 103243,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-vicky-donor.webp"
+  },
+  {
+   "id": "film-dum-laga-ke-haisha",
+   "title": "Dum Laga Ke Haisha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3495030",
+    "name": "Dum Laga Ke Haisha",
+    "year": 2015,
+    "tmdb": 325138,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-dum-laga-ke-haisha.webp"
+  },
+  {
+   "id": "film-article-15",
+   "title": "Article 15",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10324144",
+    "name": "Article 15",
+    "year": 2019,
+    "tmdb": 597089,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-article-15.webp"
+  },
+  {
+   "id": "film-gulabo-sitabo",
+   "title": "Gulabo Sitabo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10333912",
+    "name": "Gulabo Sitabo",
+    "year": 2020,
+    "tmdb": 611356,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-gulabo-sitabo.webp"
+  },
+  {
+   "id": "film-pati-patni-aur-woh",
+   "title": "Pati Patni Aur Woh",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9680136",
+    "name": "Pati Patni Aur Woh",
+    "year": 2019,
+    "tmdb": 590350,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-pati-patni-aur-woh.webp"
+  },
+  {
+   "id": "film-dil-bechara",
+   "title": "Dil Bechara",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8110330",
+    "name": "Dil Bechara",
+    "year": 2020,
+    "released": "2020-07-24",
+    "tmdb": 645484,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-dil-bechara.webp"
+  },
+  {
+   "id": "film-laal-kaptaan",
+   "title": "Laal Kaptaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9052960",
+    "name": "Laal Kaptaan",
+    "year": 2019,
+    "released": "2019-10-18",
+    "tmdb": 621003
+   },
+   "poster": "film-laal-kaptaan.webp"
+  },
+  {
+   "id": "film-omkara",
+   "title": "Omkara",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0488414",
+    "name": "Omkara",
+    "year": 2006,
+    "tmdb": 14705,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-omkara.webp"
+  },
+  {
+   "id": "film-sadak-2",
+   "title": "Sadak 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7886848",
+    "name": "Sadak 2",
+    "year": 2020,
+    "tmdb": 556270,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-sadak-2.webp"
+  },
+  {
+   "id": "film-son-of-sardaar",
+   "title": "Son of Sardaar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2178508",
+    "name": "Son of Sardaar",
+    "year": 2012,
+    "tmdb": 140896,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-son-of-sardaar.webp"
+  },
+  {
+   "id": "film-auron-mein-kahan-dum-tha",
+   "title": "Auron Mein Kahan Dum Tha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26659814",
+    "name": "Auron Mein Kahan Dum Tha",
+    "year": 2024,
+    "released": "2024-08-02",
+    "tmdb": 1083590,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-auron-mein-kahan-dum-tha.webp"
+  },
+  {
+   "id": "film-maidaan",
+   "title": "Maidaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10869778",
+    "name": "Maidaan",
+    "year": 2024,
+    "released": "2024-04-10",
+    "tmdb": 668340
+   },
+   "poster": "film-maidaan.webp"
+  },
+  {
+   "id": "film-shaitaan",
+   "title": "Shaitaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27744786",
+    "name": "Shaitaan",
+    "year": 2024,
+    "tmdb": 1187619
+   },
+   "poster": "film-shaitaan.webp"
+  },
+  {
+   "id": "film-bhuj-the-pride-of-india",
+   "title": "Bhuj: The Pride of India",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10062556",
+    "name": "Bhuj: The Pride of India",
+    "year": 2021,
+    "tmdb": 590397,
+    "genres": [
+     "War"
+    ]
+   },
+   "poster": "film-bhuj-the-pride-of-india.webp"
+  },
+  {
+   "id": "film-bol-bachchan",
+   "title": "Bol Bachchan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1728986",
+    "name": "Bol Bachchan",
+    "year": 2012,
+    "tmdb": 112936,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-bol-bachchan.webp"
+  },
+  {
+   "id": "film-eega",
+   "title": "Eega",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2258337",
+    "name": "Eega",
+    "year": 2012,
+    "released": "2012-07-05",
+    "tmdb": 148265,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Fantasy",
+     "Drama"
+    ]
+   },
+   "poster": "film-eega.webp"
+  },
+  {
+   "id": "film-mother-india",
+   "title": "Mother India",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0050188",
+    "name": "Mother India",
+    "year": 1957,
+    "released": "1957-02-14",
+    "tmdb": 917,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-mother-india.webp"
+  },
+  {
+   "id": "film-ishq",
+   "title": "Ishq",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0133024",
+    "name": "Ishq",
+    "year": 1997,
+    "tmdb": 29988,
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-ishq.webp"
+  },
+  {
+   "id": "film-taarzan-the-wonder-car",
+   "title": "Taarzan: The Wonder Car",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0435437",
+    "name": "Taarzan: The Wonder Car",
+    "year": 2004,
+    "tmdb": 277229,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-taarzan-the-wonder-car.webp"
+  },
+  {
+   "id": "film-i",
+   "title": "I",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2302966",
+    "name": "I",
+    "year": 2015,
+    "tmdb": 263471,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-i.webp"
+  },
+  {
+   "id": "film-rascals",
+   "title": "Rascals",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1830786",
+    "name": "Rascals",
+    "year": 2011,
+    "tmdb": 75896,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-rascals.webp"
+  },
+  {
+   "id": "film-satyagraha",
+   "title": "Satyagraha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2275802",
+    "name": "Satyagraha",
+    "year": 2013,
+    "tmdb": 217446,
+    "genres": [
+     "Thriller"
+    ]
+   },
+   "poster": "film-satyagraha.webp"
+  },
+  {
+   "id": "film-action-jackson",
+   "title": "Action Jackson",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0403935",
+    "name": "Action Jackson",
+    "year": 2014,
+    "released": "2014-06-06",
+    "tmdb": 308165,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-action-jackson.webp"
+  },
+  {
+   "id": "film-tumhari-sulu",
+   "title": "Tumhari Sulu",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6791730",
+    "name": "Tumhari Sulu",
+    "year": 2017,
+    "released": "2017-12-01",
+    "tmdb": 460844,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-tumhari-sulu.webp"
+  },
+  {
+   "id": "film-parmanu-the-story-of-pokhran",
+   "title": "Parmanu: The Story of Pokhran",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6826438",
+    "name": "Parmanu: The Story of Pokhran",
+    "year": 2018,
+    "tmdb": 465642,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-parmanu-the-story-of-pokhran.webp"
+  },
+  {
+   "id": "film-wazir",
+   "title": "Wazir",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0315642",
+    "name": "Wazir",
+    "year": 2016,
+    "tmdb": 275269,
+    "genres": [
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-wazir.webp"
+  },
+  {
+   "id": "film-romeo-akbar-walter",
+   "title": "Romeo Akbar Walter",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8550208",
+    "name": "Romeo Akbar Walter",
+    "year": 2019,
+    "tmdb": 585862,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-romeo-akbar-walter.webp"
+  },
+  {
+   "id": "film-batla-house",
+   "title": "Batla House",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8869978",
+    "name": "Batla House",
+    "year": 2019,
+    "tmdb": 550485,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-batla-house.webp"
+  },
+  {
+   "id": "film-pagalpanti",
+   "title": "Pagalpanti",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9495690",
+    "name": "Pagalpanti",
+    "year": 2019,
+    "released": "2019-11-08",
+    "tmdb": 649487,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-pagalpanti.webp"
+  },
+  {
+   "id": "film-mumbai-saga",
+   "title": "Mumbai Saga",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10483386",
+    "name": "Mumbai Saga",
+    "year": 2021,
+    "released": "2021-03-19",
+    "tmdb": 608746,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-mumbai-saga.webp"
+  },
+  {
+   "id": "film-vedaa",
+   "title": "Vedaa",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt28153480",
+    "name": "Vedaa",
+    "year": 2024,
+    "tmdb": 1148486
+   },
+   "poster": "film-vedaa.webp"
+  },
+  {
+   "id": "film-jersey",
+   "title": "Jersey",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5301942",
+    "name": "Jersey",
+    "year": 2022,
+    "released": "2022-04-22",
+    "tmdb": 679018
+   },
+   "poster": "film-jersey.webp"
+  },
+  {
+   "id": "film-chup-chup-ke",
+   "title": "Chup Chup Ke",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0464160",
+    "name": "Chup Chup Ke",
+    "year": 2006,
+    "tmdb": 19637,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-chup-chup-ke.webp"
+  },
+  {
+   "id": "film-jab-we-met",
+   "title": "Jab We Met",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1093370",
+    "name": "Jab We Met",
+    "year": 2007,
+    "tmdb": 11807,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-jab-we-met.webp"
+  },
+  {
+   "id": "film-r-rajkumar",
+   "title": "R... Rajkumar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2369154",
+    "name": "R... Rajkumar",
+    "year": 2013,
+    "tmdb": 240614,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-r-rajkumar.webp"
+  },
+  {
+   "id": "film-kabir-singh",
+   "title": "Kabir Singh",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8983202",
+    "name": "Kabir Singh",
+    "year": 2019,
+    "tmdb": 577328,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-kabir-singh.webp"
+  },
+  {
+   "id": "film-kaho-naa-pyaar-hai",
+   "title": "Kaho Naa... Pyaar Hai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0234000",
+    "name": "Kaho Naa... Pyaar Hai",
+    "year": 2000,
+    "tmdb": 16987,
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-kaho-naa-pyaar-hai.webp"
+  },
+  {
+   "id": "film-bang-bang",
+   "title": "Bang Bang!",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2905838",
+    "name": "Bang Bang",
+    "year": 2014,
+    "released": "2014-10-02",
+    "tmdb": 283589,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-bang-bang.webp"
+  },
+  {
+   "id": "film-kaabil",
+   "title": "Kaabil",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5460276",
+    "name": "Kaabil",
+    "year": 2017,
+    "released": "2017-01-25",
+    "tmdb": 403867,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-kaabil.webp"
+  },
+  {
+   "id": "film-super-30",
+   "title": "Super 30",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7485048",
+    "name": "Super 30",
+    "year": 2019,
+    "released": "2019-07-12",
+    "tmdb": 534075
+   },
+   "poster": "film-super-30.webp"
+  },
+  {
+   "id": "film-anand",
+   "title": "Anand",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0066763",
+    "name": "Anand",
+    "year": 1971,
+    "tmdb": 26237,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-anand.webp"
+  },
+  {
+   "id": "film-sholay",
+   "title": "Sholay",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0073707",
+    "name": "Sholay",
+    "year": 1975,
+    "released": "1975-08-15",
+    "tmdb": 12259,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-sholay.webp"
+  },
+  {
+   "id": "film-amar-akbar-anthony",
+   "title": "Amar Akbar Anthony",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0075669",
+    "name": "Amar Akbar Anthony",
+    "year": 1977,
+    "tmdb": 38022,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-amar-akbar-anthony.webp"
+  },
+  {
+   "id": "film-hum",
+   "title": "Hum",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0102071",
+    "name": "Hum",
+    "year": 1991,
+    "tmdb": 65954,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-hum.webp"
+  },
+  {
+   "id": "film-mulk",
+   "title": "Mulk",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7618184",
+    "name": "Mulk",
+    "year": 2018,
+    "released": "2018-05-13",
+    "tmdb": 526090,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-mulk.webp"
+  },
+  {
+   "id": "film-kabali",
+   "title": "Kabali",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5071886",
+    "name": "Kabali",
+    "year": 2016,
+    "released": "2016-07-22",
+    "tmdb": 366080
+   },
+   "poster": "film-kabali.webp"
+  },
+  {
+   "id": "film-darbar",
+   "title": "Darbar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9635540",
+    "name": "Darbar",
+    "year": 2020,
+    "tmdb": 594139,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-darbar.webp"
+  },
+  {
+   "id": "film-petta",
+   "title": "Petta",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8959820",
+    "name": "Petta",
+    "year": 2019,
+    "tmdb": 534993,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-petta.webp"
+  },
+  {
+   "id": "film-lingaa",
+   "title": "Lingaa",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4020624",
+    "name": "Lingaa",
+    "year": 2014,
+    "released": "2014-12-12",
+    "tmdb": 300425,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-lingaa.webp"
+  },
+  {
+   "id": "film-sivaji-the-boss",
+   "title": "Sivaji: The Boss",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0479751",
+    "name": "Sivaji",
+    "year": 2007,
+    "released": "2007-06-15",
+    "tmdb": 24049,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-sivaji-the-boss.webp"
+  },
+  {
+   "id": "film-nayak-the-real-hero",
+   "title": "Nayak: The Real Hero",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0291376",
+    "name": "Nayak: The Real Hero",
+    "year": 2001,
+    "released": "2001-09-07",
+    "tmdb": 33457,
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-nayak-the-real-hero.webp"
+  },
+  {
+   "id": "film-creature-3d",
+   "title": "Creature 3D",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3619854",
+    "name": "Creature",
+    "year": 2014,
+    "released": "2014-09-12",
+    "tmdb": 292830,
+    "genres": [
+     "Horror",
+     "Monster"
+    ]
+   },
+   "poster": "film-creature-3d.webp"
+  },
+  {
+   "id": "film-tumbbad",
+   "title": "Tumbbad",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8239946",
+    "name": "Tumbbad",
+    "year": 2018,
+    "released": "2018-10-12",
+    "tmdb": 538858,
+    "genres": [
+     "Adventure",
+     "Horror",
+     "Fantasy",
+     "Drama"
+    ]
+   },
+   "poster": "film-tumbbad.webp"
+  },
+  {
+   "id": "film-darna-zaroori-hai",
+   "title": "Darna Zaroori Hai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0476649",
+    "name": "Darna Zaroori Hai",
+    "year": 2005,
+    "tmdb": 31983,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-darna-zaroori-hai.webp"
+  },
+  {
+   "id": "film-chain-kulii-ki-main-kulii",
+   "title": "Chain Kulii Ki Main Kulii",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1016159",
+    "name": "Chain Kulii Ki Main Kulii",
+    "year": 2007,
+    "tmdb": 463315,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-chain-kulii-ki-main-kulii.webp"
+  },
+  {
+   "id": "film-manjummel-boys",
+   "title": "Manjummel Boys",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26458038",
+    "name": "Manjummel Boys",
+    "year": 2024,
+    "released": "2024-02-22",
+    "tmdb": 1069945,
+    "genres": [
+     "Thriller"
+    ]
+   },
+   "poster": "film-manjummel-boys.webp"
+  },
+  {
+   "id": "film-aavesham",
+   "title": "Aavesham",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26660021",
+    "name": "Aavesham",
+    "year": 2024,
+    "released": "2024-04-11",
+    "tmdb": 1084812
+   },
+   "poster": "film-aavesham.webp"
+  },
+  {
+   "id": "film-indra",
+   "title": "Indra: The Tiger",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0319557",
+    "name": "Indra",
+    "year": 2002,
+    "tmdb": 25882,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-indra.webp"
+  },
+  {
+   "id": "film-mass",
+   "title": "Meri Jung: One-Man Army",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0445033",
+    "name": "Mass",
+    "year": 2004,
+    "tmdb": 81088,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-mass.webp"
+  },
+  {
+   "id": "film-magadheera",
+   "title": "Magadheera",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1447500",
+    "name": "Magadheera",
+    "year": 2009,
+    "released": "2009-07-30",
+    "tmdb": 23790,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-magadheera.webp"
+  },
+  {
+   "id": "film-arundhati",
+   "title": "Arundhati",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1361809",
+    "name": "Arundhati",
+    "year": 2009,
+    "tmdb": 31629,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-arundhati.webp"
+  },
+  {
+   "id": "film-aamdani-atthanni-kharcha-rupaiya",
+   "title": "Aamdani Atthanni Kharcha Rupaiya",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0305173",
+    "name": "Aamdani Atthanni Kharcha Rupaiya",
+    "year": 2001,
+    "tmdb": 25801,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-aamdani-atthanni-kharcha-rupaiya.webp"
+  },
+  {
+   "id": "film-dhol",
+   "title": "Dhol",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0995035",
+    "name": "Dhol",
+    "year": 2007,
+    "tmdb": 19418,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-dhol.webp"
+  },
+  {
+   "id": "film-the-burning-train",
+   "title": "The Burning Train",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0158534",
+    "name": "The Burning Train",
+    "year": 1980,
+    "tmdb": 168498
+   },
+   "poster": "film-the-burning-train.webp"
+  },
+  {
+   "id": "film-race-gurram",
+   "title": "Main Hoon Lucky: The Racer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3142764",
+    "name": "Race Gurram",
+    "year": 2014,
+    "released": "2014-04-10",
+    "tmdb": 262227,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-race-gurram.webp"
+  },
+  {
+   "id": "film-bengal-tiger",
+   "title": "Bengal Tiger",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5266218",
+    "name": "Bengal Tiger",
+    "year": 2015,
+    "tmdb": 363152,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-bengal-tiger.webp"
+  },
+  {
+   "id": "film-bullet-raja",
+   "title": "Bullet Raja",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2551378",
+    "name": "Bullett Raja",
+    "year": 2013,
+    "tmdb": 220495,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
+   },
+   "poster": "film-bullet-raja.webp"
+  },
+  {
+   "id": "film-theri",
+   "title": "Theri",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5440700",
+    "name": "Theri",
+    "year": 2016,
+    "released": "2016-04-14",
+    "tmdb": 370076,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-theri.webp"
+  },
+  {
+   "id": "film-saamy",
+   "title": "Saamy",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0376144",
+    "name": "Saamy",
+    "year": 2003,
+    "tmdb": 49029,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-saamy.webp"
+  },
+  {
+   "id": "film-maari",
+   "title": "Maari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4859246",
+    "name": "Maari",
+    "year": 2015,
+    "tmdb": 311166,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-maari.webp"
+  },
+  {
+   "id": "film-24",
+   "title": "24: The Time Story",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4981966",
+    "name": "24",
+    "year": 2016,
+    "tmdb": 368006,
+    "genres": [
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-24.webp"
+  },
+  {
+   "id": "film-sonu-ke-titu-ki-sweety",
+   "title": "Sonu Ke Titu Ki Sweety",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7581902",
+    "name": "Sonu Ke Titu Ki Sweety",
+    "year": 2018,
+    "released": "2018-02-23",
+    "tmdb": 498598,
+    "genres": [
+     "Comedy",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-sonu-ke-titu-ki-sweety.webp"
+  },
+  {
+   "id": "film-khaleja",
+   "title": "Jigar Kaleja",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1582519",
+    "name": "Khaleja",
+    "year": 2010,
+    "released": "2010-10-07",
+    "tmdb": 56986,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-khaleja.webp"
+  },
+  {
+   "id": "film-tevar",
+   "title": "Tevar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3398048",
+    "name": "Tevar",
+    "year": 2015,
+    "released": "2015-01-09",
+    "tmdb": 312809,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-tevar.webp"
+  },
+  {
+   "id": "film-srimanthudu",
+   "title": "The Real Tevar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4727512",
+    "name": "Srimanthudu",
+    "year": 2015,
+    "released": "2015-08-07",
+    "tmdb": 353533,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-srimanthudu.webp"
+  },
+  {
+   "id": "film-spyder",
+   "title": "Spyder",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6522546",
+    "name": "Spyder",
+    "year": 2017,
+    "released": "2017-09-27",
+    "tmdb": 452447,
+    "genres": [
+     "Spy"
+    ]
+   },
+   "poster": "film-spyder.webp"
+  },
+  {
+   "id": "film-sunny-sanskari-ki-tulsi-kumari",
+   "title": "Sunny Sanskari Ki Tulsi Kumari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt30742355",
+    "name": "Sunny Sanskari Ki Tulsi Kumari",
+    "year": 2025,
+    "tmdb": 1248454
+   },
+   "poster": "film-sunny-sanskari-ki-tulsi-kumari.webp"
+  },
+  {
+   "id": "film-ghost-stories",
+   "title": "Ghost Stories",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10230404",
+    "name": "Ghost Stories",
+    "year": 2020,
+    "released": "2020-01-01",
+    "tmdb": 601643
+   },
+   "poster": "film-ghost-stories.webp"
+  },
+  {
+   "id": "film-gunjan-saxena-the-kargil-girl",
+   "title": "Gunjan Saxena: The Kargil Girl",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10350626",
+    "name": "Gunjan Saxena: The Kargil Girl",
+    "year": 2020,
+    "tmdb": 645489,
+    "genres": [
+     "Drama",
+     "War"
+    ]
+   },
+   "poster": "film-gunjan-saxena-the-kargil-girl.webp"
+  },
+  {
+   "id": "film-mili",
+   "title": "Mili",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15257644",
+    "name": "Mili",
+    "year": 2022,
+    "released": "2022-11-04",
+    "tmdb": 908397
+   },
+   "poster": "film-mili.webp"
+  },
+  {
+   "id": "film-param-sundari",
+   "title": "Param Sundari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33996113",
+    "name": "Param Sundari",
+    "year": 2025,
+    "released": "2025-08-29",
+    "tmdb": 1226354,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-param-sundari.webp"
+  },
+  {
+   "id": "film-gunday",
+   "title": "Gunday",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2574698",
+    "name": "Gunday",
+    "year": 2014,
+    "released": "2014-02-13",
+    "tmdb": 250551,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-gunday.webp"
+  },
+  {
+   "id": "film-panipat",
+   "title": "Panipat",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8176040",
+    "name": "Panipat",
+    "year": 2019,
+    "tmdb": 577332
+   },
+   "poster": "film-panipat.webp"
+  },
+  {
+   "id": "film-mubarakan",
+   "title": "Mubarakan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6272828",
+    "name": "Mubarakan",
+    "year": 2017,
+    "tmdb": 463063
+   },
+   "poster": "film-mubarakan.webp"
+  },
+  {
+   "id": "film-sinister",
+   "title": "Sinister",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1922777",
+    "name": "Sinister",
+    "year": 2012,
+    "released": "2012-03-11",
+    "tmdb": 82507,
+    "genres": [
+     "Horror",
+     "Mystery"
+    ]
+   },
+   "poster": "film-sinister.webp"
+  },
+  {
+   "id": "film-sinister-2",
+   "title": "Sinister 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2752772",
+    "name": "Sinister 2",
+    "year": 2015,
+    "released": "2015-08-20",
+    "tmdb": 283445,
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Crime",
+     "Mystery"
+    ]
+   },
+   "poster": "film-sinister-2.webp"
+  },
+  {
+   "id": "film-black-adam",
+   "title": "Black Adam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6443346",
+    "name": "Black Adam",
+    "year": 2022,
+    "released": "2022-10-19",
+    "tmdb": 436270,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-black-adam.webp"
+  },
+  {
+   "id": "film-independence-day",
+   "title": "Independence Day",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0116629",
+    "name": "Independence Day",
+    "year": 1996,
+    "released": "1996-09-19",
+    "tmdb": 602,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-independence-day.webp"
+  },
+  {
+   "id": "film-war-of-the-worlds",
+   "title": "War of the Worlds",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0407304",
+    "name": "War of the Worlds",
+    "year": 2005,
+    "released": "2005-06-29",
+    "tmdb": 74,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-war-of-the-worlds.webp"
+  },
+  {
+   "id": "film-oblivion",
+   "title": "Oblivion",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1483013",
+    "name": "Oblivion",
+    "year": 2013,
+    "released": "2013-03-26",
+    "tmdb": 75612,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-oblivion.webp"
+  },
+  {
+   "id": "film-rampage",
+   "title": "Rampage",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2231461",
+    "name": "Rampage",
+    "year": 2018,
+    "released": "2018-04-11",
+    "tmdb": 427641,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-rampage.webp"
+  },
+  {
+   "id": "film-bloodshot",
+   "title": "Bloodshot",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1634106",
+    "name": "Bloodshot",
+    "year": 2020,
+    "released": "2020-03-05",
+    "tmdb": 338762,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-bloodshot.webp"
+  },
+  {
+   "id": "film-san-andreas",
+   "title": "San Andreas",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2126355",
+    "name": "San Andreas",
+    "year": 2015,
+    "released": "2015-05-28",
+    "tmdb": 254128,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-san-andreas.webp"
+  },
+  {
+   "id": "film-skyscraper",
+   "title": "Skyscraper",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5758778",
+    "name": "Skyscraper",
+    "year": 2018,
+    "released": "2018-07-11",
+    "tmdb": 447200,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-skyscraper.webp"
+  },
+  {
+   "id": "film-jungle-cruise",
+   "title": "Jungle Cruise",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0870154",
+    "name": "Jungle Cruise",
+    "year": 2021,
+    "released": "2021-07-29",
+    "tmdb": 451048,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-jungle-cruise.webp"
+  },
+  {
+   "id": "film-agneepath",
+   "title": "Agneepath",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1849718",
+    "name": "Agneepath",
+    "year": 2012,
+    "tmdb": 84858,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-agneepath.webp"
+  },
+  {
+   "id": "film-vikram-vedha",
+   "title": "Vikram Vedha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6148156",
+    "name": "Vikram Vedha",
+    "year": 2017,
+    "released": "2017-07-21",
+    "tmdb": 432139,
+    "genres": [
+     "Action",
+     "Crime"
+    ]
+   },
+   "poster": "film-vikram-vedha.webp"
+  },
+  {
+   "id": "film-himmatwala",
+   "title": "Himmatwala",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2344678",
+    "name": "Himmatwala",
+    "year": 2013,
+    "tmdb": 180680,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-himmatwala.webp"
+  },
+  {
+   "id": "film-professor",
+   "title": "Professor",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0056379",
+    "name": "Professor",
+    "year": 1962,
+    "tmdb": 316821,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-professor.webp"
+  },
+  {
+   "id": "film-bruce-almighty",
+   "title": "Bruce Almighty",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0315327",
+    "name": "Bruce Almighty",
+    "year": 2003,
+    "released": "2003-05-23",
+    "tmdb": 310,
+    "genres": [
+     "Fantasy",
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-bruce-almighty.webp"
+  },
+  {
+   "id": "film-evan-almighty",
+   "title": "Evan Almighty",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0413099",
+    "name": "Evan Almighty",
+    "year": 2007,
+    "released": "2007-06-22",
+    "tmdb": 2698,
+    "genres": [
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-evan-almighty.webp"
+  },
+  {
+   "id": "film-the-mask",
+   "title": "The Mask",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0110475",
+    "name": "The Mask",
+    "year": 1994,
+    "released": "1994-07-29",
+    "tmdb": 854,
+    "genres": [
+     "Superhero",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-the-mask.webp"
+  },
+  {
+   "id": "film-son-of-the-mask",
+   "title": "Son of the Mask",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0362165",
+    "name": "Son of the Mask",
+    "year": 2005,
+    "released": "2005-02-18",
+    "tmdb": 10214,
+    "genres": [
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-son-of-the-mask.webp"
+  },
+  {
+   "id": "film-extraction",
+   "title": "Extraction",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8936646",
+    "name": "Extraction",
+    "year": 2020,
+    "released": "2020-04-24",
+    "tmdb": 545609,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-extraction.webp"
+  },
+  {
+   "id": "film-extraction-2",
+   "title": "Extraction 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12263384",
+    "name": "Extraction II",
+    "year": 2023,
+    "released": "2023-06-13",
+    "tmdb": 697843,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-extraction-2.webp"
+  },
+  {
+   "id": "film-johnny-english",
+   "title": "Johnny English",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0274166",
+    "name": "Johnny English",
+    "year": 2003,
+    "released": "2003-04-10",
+    "tmdb": 9486,
+    "genres": [
+     "Action",
+     "Spy"
+    ]
+   },
+   "poster": "film-johnny-english.webp"
+  },
+  {
+   "id": "film-johnny-english-reborn",
+   "title": "Johnny English Reborn",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1634122",
+    "name": "Johnny English Reborn",
+    "year": 2011,
+    "released": "2011-10-06",
+    "tmdb": 58233,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Spy"
+    ]
+   },
+   "poster": "film-johnny-english-reborn.webp"
+  },
+  {
+   "id": "film-johnny-english-strikes-again",
+   "title": "Johnny English Strikes Again",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6921996",
+    "name": "Johnny English Strikes Again",
+    "year": 2018,
+    "released": "2018-09-14",
+    "tmdb": 463272,
+    "genres": [
+     "Comedy",
+     "Spy"
+    ]
+   },
+   "poster": "film-johnny-english-strikes-again.webp"
+  },
+  {
+   "id": "film-bean",
+   "title": "Bean",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0118689",
+    "name": "Bean",
+    "year": 1997,
+    "released": "1997-07-03",
+    "tmdb": 1281,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-bean.webp"
+  },
+  {
+   "id": "film-mr-bean-s-holiday",
+   "title": "Mr. Bean's Holiday",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0453451",
+    "name": "Mr. Bean's Holiday",
+    "year": 2007,
+    "released": "2007-03-29",
+    "tmdb": 1268,
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-mr-bean-s-holiday.webp"
+  },
+  {
+   "id": "film-the-expendables",
+   "title": "The Expendables",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1320253",
+    "name": "The Expendables",
+    "year": 2010,
+    "released": "2010-08-03",
+    "tmdb": 27578,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-expendables.webp"
+  },
+  {
+   "id": "film-the-expendables-2",
+   "title": "The Expendables 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1764651",
+    "name": "The Expendables 2",
+    "year": 2012,
+    "released": "2012-08-08",
+    "tmdb": 76163,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-expendables-2.webp"
+  },
+  {
+   "id": "film-the-expendables-3",
+   "title": "The Expendables 3",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2333784",
+    "name": "The Expendables 3",
+    "year": 2014,
+    "released": "2014-08-04",
+    "tmdb": 138103,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-expendables-3.webp"
+  },
+  {
+   "id": "film-john-wick",
+   "title": "John Wick",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2911666",
+    "name": "John Wick",
+    "year": 2014,
+    "released": "2014-10-24",
+    "tmdb": 245891,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-john-wick.webp"
+  },
+  {
+   "id": "film-john-wick-chapter-2",
+   "title": "John Wick: Chapter 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4425200",
+    "name": "John Wick: Chapter 2",
+    "year": 2017,
+    "released": "2017-02-10",
+    "tmdb": 324552,
+    "genres": [
+     "Action",
+     "Horror",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-john-wick-chapter-2.webp"
+  },
+  {
+   "id": "film-john-wick-chapter-3-parabellum",
+   "title": "John Wick: Chapter 3 – Parabellum",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6146586",
+    "name": "John Wick: Chapter 3 - Parabellum",
+    "year": 2019,
+    "released": "2019-05-15",
+    "tmdb": 458156,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-john-wick-chapter-3-parabellum.webp"
+  },
+  {
+   "id": "film-john-wick-chapter-4",
+   "title": "John Wick: Chapter 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10366206",
+    "name": "John Wick: Chapter 4",
+    "year": 2023,
+    "released": "2023-03-22",
+    "tmdb": 603692,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-john-wick-chapter-4.webp"
+  },
+  {
+   "id": "film-ballerina",
+   "title": "Ballerina",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7181546",
+    "name": "Ballerina",
+    "year": 2025,
+    "released": "2025-06-05",
+    "tmdb": 541671,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-ballerina.webp"
+  },
+  {
+   "id": "film-alvin-and-the-chipmunks",
+   "title": "Alvin and the Chipmunks",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0952640",
+    "name": "Alvin and the Chipmunks",
+    "year": 2007,
+    "released": "2007-12-20",
+    "tmdb": 6477,
+    "genres": [
+     "Animation",
+     "Action",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-alvin-and-the-chipmunks.webp"
+  },
+  {
+   "id": "film-stuart-little",
+   "title": "Stuart Little",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0164912",
+    "name": "Stuart Little",
+    "year": 1999,
+    "released": "1999-12-17",
+    "tmdb": 10137,
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-stuart-little.webp"
+  },
+  {
+   "id": "film-alive",
+   "title": "#Alive",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10620868",
+    "name": "#Alive",
+    "year": 2020,
+    "released": "2020-06-24",
+    "tmdb": 614696
+   },
+   "poster": "film-alive.webp"
+  },
+  {
+   "id": "film-enter-the-dragon",
+   "title": "Enter the Dragon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0070034",
+    "name": "Enter the Dragon",
+    "year": 1973,
+    "released": "1973-07-26",
+    "tmdb": 9461,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-enter-the-dragon.webp"
+  },
+  {
+   "id": "film-fist-of-fury",
+   "title": "Fist of Fury",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0068767",
+    "name": "Fist of Fury",
+    "year": 1972,
+    "released": "1972-03-22",
+    "tmdb": 11713,
+    "genres": [
+     "Action",
+     "Martial Arts",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-fist-of-fury.webp"
+  },
+  {
+   "id": "film-the-way-of-the-dragon",
+   "title": "The Way of the Dragon",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0068935",
+    "name": "The Way of the Dragon",
+    "year": 1972,
+    "released": "1972-12-30",
+    "tmdb": 9462,
+    "genres": [
+     "Action",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-the-way-of-the-dragon.webp"
+  },
+  {
+   "id": "film-modern-times",
+   "title": "Modern Times",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0027977",
+    "name": "Modern Times",
+    "year": 1936,
+    "released": "1936-02-05",
+    "tmdb": 3082,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-modern-times.webp"
+  },
+  {
+   "id": "film-city-lights",
+   "title": "City Lights",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0021749",
+    "name": "City Lights",
+    "year": 1931,
+    "released": "1931-01-30",
+    "tmdb": 901,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-city-lights.webp"
+  },
+  {
+   "id": "film-no-hard-feelings",
+   "title": "No Hard Feelings",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15671028",
+    "name": "No Hard Feelings",
+    "year": 2023,
+    "released": "2023-06-21",
+    "tmdb": 884605,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-no-hard-feelings.webp"
+  },
+  {
+   "id": "film-bullet-train",
+   "title": "Bullet Train",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12593682",
+    "name": "Bullet Train",
+    "year": 2022,
+    "released": "2022-07-18",
+    "tmdb": 718930,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Thriller"
+    ]
+   },
+   "poster": "film-bullet-train.webp"
+  },
+  {
+   "id": "film-300",
+   "title": "300",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0416449",
+    "name": "300",
+    "year": 2006,
+    "released": "2007-03-09",
+    "tmdb": 1271,
+    "genres": [
+     "Action",
+     "Drama",
+     "War"
+    ]
+   },
+   "poster": "film-300.webp"
+  },
+  {
+   "id": "film-the-transporter",
+   "title": "The Transporter",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0293662",
+    "name": "The Transporter",
+    "year": 2002,
+    "released": "2002-10-10",
+    "tmdb": 4108,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-the-transporter.webp"
+  },
+  {
+   "id": "film-the-meg",
+   "title": "The Meg",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4779682",
+    "name": "The Meg",
+    "year": 2018,
+    "released": "2018-08-09",
+    "tmdb": 345940,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-the-meg.webp"
+  },
+  {
+   "id": "film-gran-turismo",
+   "title": "Gran Turismo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4495098",
+    "name": "Gran Turismo",
+    "year": 2023,
+    "released": "2023-08-09",
+    "tmdb": 980489,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-gran-turismo.webp"
+  },
+  {
+   "id": "film-predator",
+   "title": "Predator",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0093773",
+    "name": "Predator",
+    "year": 1987,
+    "released": "1987-06-12",
+    "tmdb": 106,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-predator.webp"
+  },
+  {
+   "id": "film-aliens-in-the-attic",
+   "title": "Aliens in the Attic",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0775552",
+    "name": "Aliens in the Attic",
+    "year": 2009,
+    "released": "2009-07-31",
+    "tmdb": 20856,
+    "genres": [
+     "Sci-Fi",
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-aliens-in-the-attic.webp"
+  },
+  {
+   "id": "film-real-steel",
+   "title": "Real Steel",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0433035",
+    "name": "Real Steel",
+    "year": 2011,
+    "released": "2011-09-06",
+    "tmdb": 39254,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-real-steel.webp"
+  },
+  {
+   "id": "film-edge-of-tomorrow",
+   "title": "Edge of Tomorrow",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1631867",
+    "name": "Edge of Tomorrow",
+    "year": 2014,
+    "released": "2014-05-29",
+    "tmdb": 137113,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-edge-of-tomorrow.webp"
+  },
+  {
+   "id": "film-the-martian",
+   "title": "The Martian",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3659388",
+    "name": "The Martian",
+    "year": 2015,
+    "released": "2015-10-01",
+    "tmdb": 286217,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-martian.webp"
+  },
+  {
+   "id": "film-first-man",
+   "title": "First Man",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1213641",
+    "name": "First Man",
+    "year": 2018,
+    "released": "2018-10-11",
+    "tmdb": 369972,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-first-man.webp"
+  },
+  {
+   "id": "film-project-hail-mary",
+   "title": "Project Hail Mary",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt12042730",
+    "name": "Project Hail Mary",
+    "year": 2026,
+    "released": "2026-03-18",
+    "tmdb": 687163,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-project-hail-mary.webp"
+  },
+  {
+   "id": "film-the-maze-runner",
+   "title": "The Maze Runner",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1790864",
+    "name": "The Maze Runner",
+    "year": 2014,
+    "released": "2014-09-18",
+    "tmdb": 198663,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Fantasy",
+     "Thriller"
+    ]
+   },
+   "poster": "film-the-maze-runner.webp"
+  },
+  {
+   "id": "film-hancock",
+   "title": "Hancock",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0448157",
+    "name": "Hancock",
+    "year": 2008,
+    "released": "2008-06-16",
+    "tmdb": 8960,
+    "genres": [
+     "Superhero",
+     "Action",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-hancock.webp"
+  },
+  {
+   "id": "film-battleship",
+   "title": "Battleship",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1440129",
+    "name": "Battleship",
+    "year": 2012,
+    "released": "2012-04-03",
+    "tmdb": 44833,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "War"
+    ]
+   },
+   "poster": "film-battleship.webp"
+  },
+  {
+   "id": "film-zombieland",
+   "title": "Zombieland",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1156398",
+    "name": "Zombieland",
+    "year": 2009,
+    "released": "2009-09-25",
+    "tmdb": 19908,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   },
+   "poster": "film-zombieland.webp"
+  },
+  {
+   "id": "film-lucy",
+   "title": "Lucy",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2872732",
+    "name": "Lucy",
+    "year": 2014,
+    "released": "2014-07-25",
+    "tmdb": 240832,
+    "genres": [
+     "Action",
+     "Sci-Fi",
+     "Drama"
+    ]
+   },
+   "poster": "film-lucy.webp"
+  },
+  {
+   "id": "film-lara-croft-tomb-raider",
+   "title": "Lara Croft: Tomb Raider",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0146316",
+    "name": "Lara Croft: Tomb Raider",
+    "year": 2001,
+    "released": "2001-06-11",
+    "tmdb": 1995,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-lara-croft-tomb-raider.webp"
+  },
+  {
+   "id": "film-salt",
+   "title": "Salt",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0944835",
+    "name": "Salt",
+    "year": 2010,
+    "released": "2010-07-19",
+    "tmdb": 27576,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy",
+     "Mystery"
+    ]
+   },
+   "poster": "film-salt.webp"
+  },
+  {
+   "id": "film-gravity",
+   "title": "Gravity",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1454468",
+    "name": "Gravity",
+    "year": 2013,
+    "released": "2013-08-28",
+    "tmdb": 49047,
+    "genres": [
+     "Horror",
+     "Sci-Fi",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-gravity.webp"
+  },
+  {
+   "id": "film-tomorrowland",
+   "title": "Tomorrowland",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1964418",
+    "name": "Tomorrowland",
+    "year": 2015,
+    "released": "2015-05-21",
+    "tmdb": 158852,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-tomorrowland.webp"
+  },
+  {
+   "id": "film-charlie-s-angels",
+   "title": "Charlie's Angels",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0160127",
+    "name": "Charlie's Angels",
+    "year": 2000,
+    "released": "2000-10-22",
+    "tmdb": 4327,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Martial Arts"
+    ]
+   },
+   "poster": "film-charlie-s-angels.webp"
+  },
+  {
+   "id": "film-speed",
+   "title": "Speed",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0111257",
+    "name": "Speed",
+    "year": 1994,
+    "released": "1994-06-10",
+    "tmdb": 1637,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-speed.webp"
+  },
+  {
+   "id": "film-charlie-and-the-chocolate-factory",
+   "title": "Charlie and the Chocolate Factory",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0367594",
+    "name": "Charlie and the Chocolate Factory",
+    "year": 2005,
+    "released": "2005-07-10",
+    "tmdb": 118,
+    "genres": [
+     "Fantasy",
+     "Comedy",
+     "Family",
+     "Music"
+    ]
+   },
+   "poster": "film-charlie-and-the-chocolate-factory.webp"
+  },
+  {
+   "id": "film-saw-vi",
+   "title": "Saw VI",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1233227",
+    "name": "Saw VI",
+    "year": 2009,
+    "released": "2009-10-22",
+    "tmdb": 22804,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-saw-vi.webp"
+  },
+  {
+   "id": "film-the-truman-show",
+   "title": "The Truman Show",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0120382",
+    "name": "The Truman Show",
+    "year": 1998,
+    "released": "1998-06-01",
+    "tmdb": 37165,
+    "genres": [
+     "Sci-Fi",
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-the-truman-show.webp"
+  },
+  {
+   "id": "film-us",
+   "title": "Us",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6857112",
+    "name": "Us",
+    "year": 2019,
+    "released": "2019-03-20",
+    "tmdb": 458723,
+    "genres": [
+     "Action",
+     "Horror",
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-us.webp"
+  },
+  {
+   "id": "film-weapons",
+   "title": "Weapons",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26581740",
+    "name": "Weapons",
+    "year": 2025,
+    "released": "2025-01-09",
+    "tmdb": 1078605,
+    "genres": [
+     "Horror",
+     "Thriller",
+     "Mystery",
+     "Drama"
+    ]
+   },
+   "poster": "film-weapons.webp"
+  },
+  {
+   "id": "film-escape-plan",
+   "title": "Escape Plan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1211956",
+    "name": "Escape Plan",
+    "year": 2013,
+    "released": "2013-07-18",
+    "tmdb": 107846,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-escape-plan.webp"
+  },
+  {
+   "id": "web-mr-bean",
+   "title": "Mr. Bean",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-mr-bean.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 1719,
+    "name": "Mr. Bean",
+    "year": 1990,
+    "net": "ITV1",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-man-vs-bee",
+   "title": "Man vs Bee",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-man-vs-bee.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 52430,
+    "name": "Man vs Bee",
+    "year": 2022,
+    "net": "Netflix",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-man-vs-baby",
+   "title": "Man vs Baby",
+   "kind": "web",
+   "status": "watched",
+   "group": "hollywood",
+   "poster": "web-man-vs-baby.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 82740,
+    "name": "Man vs Baby",
+    "year": 2025,
+    "net": "Netflix",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "film-hungama-2",
+   "title": "Hungama 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8983220",
+    "name": "Hungama 2",
+    "year": 2021,
+    "released": "2021-07-23",
+    "tmdb": 658075,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-hungama-2.webp"
+  },
+  {
+   "id": "film-abcd-any-body-can-dance",
+   "title": "ABCD: Any Body Can Dance",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2321163",
+    "name": "ABCD (Any Body Can Dance)",
+    "year": 2013,
+    "released": "2013-05-12",
+    "tmdb": 157293,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ]
+   },
+   "poster": "film-abcd-any-body-can-dance.webp"
+  },
+  {
+   "id": "film-abcd-2",
+   "title": "ABCD 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3679000",
+    "name": "Any Body Can Dance 2",
+    "year": 2015,
+    "released": "2015-06-19",
+    "tmdb": 336790,
+    "genres": [
+     "Music"
+    ]
+   },
+   "poster": "film-abcd-2.webp"
+  },
+  {
+   "id": "film-street-dancer-3d",
+   "title": "Street Dancer 3D",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9648672",
+    "name": "Street Dancer 3D",
+    "year": 2020,
+    "released": "2020-01-30",
+    "tmdb": 644712
+   },
+   "poster": "film-street-dancer-3d.webp"
+  },
+  {
+   "id": "film-hindi-medium",
+   "title": "Hindi Medium",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5764096",
+    "name": "Hindi Medium",
+    "year": 2017,
+    "released": "2017-05-18",
+    "tmdb": 456570,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-hindi-medium.webp"
+  },
+  {
+   "id": "film-angrezi-medium",
+   "title": "Angrezi Medium",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8907986",
+    "name": "Angrezi Medium",
+    "year": 2020,
+    "released": "2020-03-13",
+    "tmdb": 606717,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-angrezi-medium.webp"
+  },
+  {
+   "id": "film-a-minecraft-movie",
+   "title": "A Minecraft Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3566834",
+    "name": "A Minecraft Movie",
+    "year": 2025,
+    "released": "2025-04-02",
+    "tmdb": 950387,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-a-minecraft-movie.webp"
+  },
+  {
+   "id": "film-mirzapur-the-movie",
+   "title": "Mirzapur: The Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt34339725",
+    "name": "Mirzapur: The Movie",
+    "year": 2026,
+    "tmdb": 1378537
+   },
+   "poster": "film-mirzapur-the-movie.webp"
+  },
+  {
+   "id": "film-chashme-baddoor",
+   "title": "Chashme Baddoor",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2229848",
+    "name": "Chashme Baddoor",
+    "year": 2013,
+    "tmdb": 180853,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-chashme-baddoor.webp"
+  },
+  {
+   "id": "film-luv-shuv-tey-chicken-khurana",
+   "title": "Luv Shuv Tey Chicken Khurana",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2186933",
+    "name": "Luv Shuv Tey Chicken Khurana",
+    "year": 2012,
+    "tmdb": 138370,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-luv-shuv-tey-chicken-khurana.webp"
+  },
+  {
+   "id": "film-beast",
+   "title": "Beast",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11301946",
+    "name": "Beast",
+    "year": 2022,
+    "tmdb": 800383,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-beast.webp"
+  },
+  {
+   "id": "film-master",
+   "title": "Master",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10579952",
+    "name": "Master",
+    "year": 2021,
+    "released": "2021-01-13",
+    "tmdb": 626392,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-master.webp"
+  },
+  {
+   "id": "film-83",
+   "title": "83",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7518786",
+    "name": "'83",
+    "year": 2021,
+    "released": "2021-12-23",
+    "tmdb": 601337,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-83.webp"
+  },
+  {
+   "id": "film-shubh-mangal-zyada-saavdhan",
+   "title": "Shubh Mangal Zyada Saavdhan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10309906",
+    "name": "Shubh Mangal Zyada Saavdhan",
+    "year": 2020,
+    "tmdb": 606535,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-shubh-mangal-zyada-saavdhan.webp"
+  },
+  {
+   "id": "film-chhapaak",
+   "title": "Chhapaak",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt9614460",
+    "name": "Chhapaak",
+    "year": 2020,
+    "tmdb": 590404
+   },
+   "poster": "film-chhapaak.webp"
+  },
+  {
+   "id": "film-thappad",
+   "title": "Thappad",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10964430",
+    "name": "Thappad",
+    "year": 2020,
+    "released": "2020-02-28",
+    "tmdb": 668435,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-thappad.webp"
+  },
+  {
+   "id": "film-uri-the-surgical-strike",
+   "title": "Uri: The Surgical Strike",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8291224",
+    "name": "Uri: The Surgical Strike",
+    "year": 2019,
+    "released": "2019-01-11",
+    "tmdb": 554600,
+    "genres": [
+     "Action",
+     "Drama",
+     "War"
+    ]
+   },
+   "poster": "film-uri-the-surgical-strike.webp"
+  },
+  {
+   "id": "film-sye-raa-narasimha-reddy",
+   "title": "Sye Raa Narasimha Reddy",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7283064",
+    "name": "Sye Raa Narasimha Reddy",
+    "year": 2019,
+    "tmdb": 496495
+   },
+   "poster": "film-sye-raa-narasimha-reddy.webp"
+  },
+  {
+   "id": "film-padmaavat",
+   "title": "Padmaavat",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5935704",
+    "name": "Padmaavat",
+    "year": 2018,
+    "released": "2018-01-25",
+    "tmdb": 432527,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-padmaavat.webp"
+  },
+  {
+   "id": "film-m-s-dhoni-the-untold-story",
+   "title": "M.S. Dhoni: The Untold Story",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4169250",
+    "name": "M.S. Dhoni: The Untold Story",
+    "year": 2016,
+    "tmdb": 388333
+   },
+   "poster": "film-m-s-dhoni-the-untold-story.webp"
+  },
+  {
+   "id": "film-bhaag-milkha-bhaag",
+   "title": "Bhaag Milkha Bhaag",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2356180",
+    "name": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "released": "2013-07-11",
+    "tmdb": 206324,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-bhaag-milkha-bhaag.webp"
+  },
+  {
+   "id": "film-fan",
+   "title": "Fan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3495026",
+    "name": "Fan",
+    "year": 2016,
+    "released": "2016-04-14",
+    "tmdb": 377985,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-fan.webp"
+  },
+  {
+   "id": "film-prem-ratan-dhan-payo",
+   "title": "Prem Ratan Dhan Payo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3595298",
+    "name": "Prem Ratan Dhan Payo",
+    "year": 2015,
+    "released": "2015-11-11",
+    "tmdb": 362136,
+    "genres": [
+     "Action",
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-prem-ratan-dhan-payo.webp"
+  },
+  {
+   "id": "film-partner",
+   "title": "Partner",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0807758",
+    "name": "Partner",
+    "year": 2007,
+    "tmdb": 27298,
+    "genres": [
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-partner.webp"
+  },
+  {
+   "id": "film-dhamaal-4",
+   "title": "Dhamaal 4",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27548557",
+    "name": "Dhamaal 4",
+    "year": 2026,
+    "released": "2026-07-10",
+    "tmdb": 1303331,
+    "genres": [
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-dhamaal-4.webp"
+  },
+  {
+   "id": "film-main-hoon-na",
+   "title": "Main Hoon Na",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0347473",
+    "name": "Main Hoon Na",
+    "year": 2004,
+    "released": "2004-04-30",
+    "tmdb": 14134,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama",
+     "Music"
+    ]
+   },
+   "poster": "film-main-hoon-na.webp"
+  },
+  {
+   "id": "film-do-dooni-chaar",
+   "title": "Do Dooni Chaar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1714832",
+    "name": "Do Dooni Chaar",
+    "year": 2010,
+    "released": "2010-10-08",
+    "tmdb": 53284,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-do-dooni-chaar.webp"
+  },
+  {
+   "id": "film-malamaal-weekly",
+   "title": "Malamaal Weekly",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0476805",
+    "name": "Malamaal Weekly",
+    "year": 2006,
+    "tmdb": 20494,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-malamaal-weekly.webp"
+  },
+  {
+   "id": "film-english-vinglish",
+   "title": "English Vinglish",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2181931",
+    "name": "English Vinglish",
+    "year": 2012,
+    "released": "2012-10-05",
+    "tmdb": 118628,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-english-vinglish.webp"
+  },
+  {
+   "id": "film-sardar-udham",
+   "title": "Sardar Udham",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10280296",
+    "name": "Sardar Udham",
+    "year": 2021,
+    "tmdb": 598826
+   },
+   "poster": "film-sardar-udham.webp"
+  },
+  {
+   "id": "film-bhoot-part-one-the-haunted-ship",
+   "title": "Bhoot – Part One: The Haunted Ship",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10463030",
+    "name": "Bhoot: Part One - The Haunted Ship",
+    "year": 2020,
+    "tmdb": 616880,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-bhoot-part-one-the-haunted-ship.webp"
+  },
+  {
+   "id": "film-besharam",
+   "title": "Besharam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2576450",
+    "name": "Besharam",
+    "year": 2013,
+    "tmdb": 218779,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-besharam.webp"
+  },
+  {
+   "id": "film-rocket-singh-salesman-of-the-year",
+   "title": "Rocket Singh: Salesman of the Year",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1434447",
+    "name": "Rocket Singh: Salesman of the Year",
+    "year": 2009,
+    "tmdb": 26815,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-rocket-singh-salesman-of-the-year.webp"
+  },
+  {
+   "id": "film-aankhen-1993",
+   "title": "Aankhen",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0106204",
+    "name": "Aankhen",
+    "year": 1993,
+    "tmdb": 96147,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-aankhen-1993.webp"
+  },
+  {
+   "id": "film-hero-no-1",
+   "title": "Hero No. 1",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0119285",
+    "name": "Hero No. 1",
+    "year": 1997,
+    "tmdb": 30613,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-hero-no-1.webp"
+  },
+  {
+   "id": "film-raja-babu",
+   "title": "Raja Babu",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0110942",
+    "name": "Raja Babu",
+    "year": 1994,
+    "tmdb": 211819,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-raja-babu.webp"
+  },
+  {
+   "id": "film-jana-nayagan",
+   "title": "Jana Nayagan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33379543",
+    "name": "Jana Nayagan",
+    "year": 2026,
+    "tmdb": 1235877
+   },
+   "poster": "film-jana-nayagan.webp"
+  },
+  {
+   "id": "film-captain-miller",
+   "title": "Captain Miller",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22170036",
+    "name": "Captain Miller",
+    "year": 2024,
+    "released": "2024-01-12",
+    "tmdb": 962074
+   },
+   "poster": "film-captain-miller.webp"
+  },
+  {
+   "id": "film-raayan",
+   "title": "Raayan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt26233598",
+    "name": "Raayan",
+    "year": 2024,
+    "released": "2024-07-26",
+    "tmdb": 1136418
+   },
+   "poster": "film-raayan.webp"
+  },
+  {
+   "id": "film-idli-kadai",
+   "title": "Idli Kadai",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33029024",
+    "name": "Idli Kadai",
+    "year": 2025,
+    "tmdb": 1323880
+   },
+   "poster": "film-idli-kadai.webp"
+  },
+  {
+   "id": "film-vaathi",
+   "title": "Sir",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15427980",
+    "name": "Vaathi",
+    "year": 2023,
+    "tmdb": 918864
+   },
+   "poster": "film-vaathi.webp"
+  },
+  {
+   "id": "film-daruvu",
+   "title": "Jeene Nahi Doonga",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2304573",
+    "name": "Daruvu",
+    "year": 2012,
+    "tmdb": 152875,
+    "genres": [
+     "Fantasy",
+     "Comedy"
+    ]
+   },
+   "poster": "film-daruvu.webp"
+  },
+  {
+   "id": "film-venghai",
+   "title": "Meri Taqat Mera Faisla",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1987021",
+    "name": "Venghai",
+    "year": 2011,
+    "tmdb": 69509,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-venghai.webp"
+  },
+  {
+   "id": "film-entertainment",
+   "title": "Entertainment",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2978626",
+    "name": "It's Entertainment",
+    "year": 2014,
+    "released": "2014-08-08",
+    "tmdb": 278347,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-entertainment.webp"
   }
  ],
  "franchises": [
@@ -12401,7 +19600,8 @@
      "items": [
       "film-dhamaal",
       "film-double-dhamaal",
-      "film-total-dhamaal"
+      "film-total-dhamaal",
+      "film-dhamaal-4"
      ]
     }
    ]
@@ -12546,7 +19746,8 @@
      "name": "",
      "items": [
       "film-jolly-llb",
-      "film-jolly-llb-2"
+      "film-jolly-llb-2",
+      "film-jolly-llb-3"
      ]
     }
    ]
@@ -12863,7 +20064,8 @@
       "film-justice-league",
       "film-aquaman",
       "film-wonder-woman-1984",
-      "film-zack-snyder-s-justice-league"
+      "film-zack-snyder-s-justice-league",
+      "film-black-adam"
      ]
     }
    ]
@@ -13577,13 +20779,16 @@
      "items": [
       "film-one-hundred-and-one-dalmatians",
       "film-space-jam",
+      "film-stuart-little",
       "film-monster-house",
       "film-my-friend-ganesha",
       "film-return-of-hanuman",
       "film-ratatouille",
+      "film-alvin-and-the-chipmunks",
       "film-ghatothkach",
       "film-wall-e",
       "film-bolt",
+      "film-up",
       "film-toonpur-ka-superhero",
       "film-megamind",
       "film-tangled",
@@ -13797,12 +21002,683 @@
     {
      "name": "",
      "items": [
+      "film-city-lights",
+      "film-modern-times",
+      "film-the-godfather",
+      "film-commando",
+      "film-predator",
+      "film-speed",
+      "film-the-shawshank-redemption",
+      "film-independence-day",
+      "film-titanic",
+      "film-the-truman-show",
+      "film-the-mummy",
+      "film-fight-club",
+      "film-charlie-s-angels",
+      "film-lara-croft-tomb-raider",
+      "film-the-transporter",
+      "film-i-robot",
+      "film-war-of-the-worlds",
+      "film-charlie-and-the-chocolate-factory",
+      "film-the-pursuit-of-happyness",
+      "film-300",
+      "film-i-am-legend",
+      "film-hancock",
+      "film-aliens-in-the-attic",
+      "film-zombieland",
+      "film-saw-vi",
+      "film-2012",
       "film-inception",
+      "film-salt",
+      "film-real-steel",
+      "film-battleship",
+      "film-prometheus",
+      "film-life-of-pi",
+      "film-oblivion",
+      "film-after-earth",
+      "film-escape-plan",
+      "film-gravity",
+      "film-the-wolf-of-wall-street",
+      "film-edge-of-tomorrow",
+      "film-hercules",
+      "film-lucy",
+      "film-the-maze-runner",
       "film-interstellar",
+      "film-tomorrowland",
+      "film-san-andreas",
+      "film-the-martian",
+      "film-the-revenant",
       "film-dunkirk",
+      "film-hereditary",
+      "film-rampage",
+      "film-skyscraper",
+      "film-the-meg",
+      "film-first-man",
+      "film-bohemian-rhapsody",
+      "film-us",
+      "film-ford-v-ferrari",
+      "film-1917",
+      "film-bloodshot",
       "film-tenet",
+      "film-jungle-cruise",
+      "film-top-gun-maverick",
+      "film-bullet-train",
+      "film-no-hard-feelings",
       "film-oppenheimer",
+      "film-gran-turismo",
+      "film-weapons",
+      "film-a-minecraft-movie",
+      "film-sinners",
+      "film-f1",
+      "film-obsession",
+      "film-project-hail-mary",
+      "film-michael",
+      "film-backrooms",
       "film-the-odyssey"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "creed",
+   "name": "Creed",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-creed",
+      "film-creed-ii",
+      "film-creed-iii"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rush-hour",
+   "name": "Rush Hour",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-rush-hour",
+      "film-rush-hour-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "asian-standalone",
+   "name": "Standalone",
+   "group": "asian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-fist-of-fury",
+      "film-the-way-of-the-dragon",
+      "film-enter-the-dragon",
+      "film-drunken-master",
+      "film-shaolin-soccer",
+      "film-kung-fu-hustle",
+      "film-cj7",
+      "film-train-to-busan",
+      "film-alive",
+      "film-the-great-flood"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-36th-chamber-of-shaolin",
+   "name": "The 36th Chamber of Shaolin",
+   "group": "asian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-the-36th-chamber-of-shaolin",
+      "film-return-to-the-36th-chamber",
+      "film-disciples-of-the-36th-chamber"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indian-standalone",
+   "name": "Standalone",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-mother-india",
+      "film-professor",
+      "film-anand",
+      "film-deewaar",
+      "film-sholay",
+      "film-amar-akbar-anthony",
+      "film-the-burning-train",
+      "film-mr-india",
+      "film-hum",
+      "film-aankhen-1993",
+      "film-hum-aapke-hain-koun",
+      "film-andaz-apna-apna",
+      "film-raja-babu",
+      "film-karan-arjun",
+      "film-dilwale-dulhania-le-jayenge",
+      "film-ishq",
+      "film-hero-no-1",
+      "film-duplicate",
+      "film-kuch-kuch-hota-hai",
+      "film-hum-dil-de-chuke-sanam",
+      "film-baadshah",
+      "film-kaho-naa-pyaar-hai",
+      "film-mohabbatein",
+      "film-lagaan",
+      "film-aamdani-atthanni-kharcha-rupaiya",
+      "film-dil-chahta-hai",
+      "film-nayak-the-real-hero",
+      "film-kabhi-khushi-kabhie-gham",
+      "film-aankhen",
+      "film-shakti-the-power",
+      "film-indra",
+      "film-saamy",
+      "film-kal-ho-naa-ho",
+      "film-swades",
+      "film-taarzan-the-wonder-car",
+      "film-mass",
+      "film-main-hoon-na",
+      "film-hum-tum",
+      "film-hulchul",
+      "film-garam-masala",
+      "film-darna-zaroori-hai",
+      "film-mangal-pandey-the-rising",
+      "film-bhagam-bhag",
+      "film-bhoot-unkle",
+      "film-omkara",
+      "film-chup-chup-ke",
+      "film-malamaal-weekly",
+      "film-rang-de-basanti",
+      "film-jab-we-met",
+      "film-chain-kulii-ki-main-kulii",
+      "film-dhol",
+      "film-partner",
+      "film-sivaji-the-boss",
+      "film-chak-de-india",
+      "film-om-shanti-om",
+      "film-taare-zameen-par",
+      "film-singh-is-kinng",
+      "film-god-tussi-great-ho",
+      "film-ghajini",
+      "film-rab-ne-bana-di-jodi",
+      "film-wanted",
+      "film-arundhati",
+      "film-rocket-singh-salesman-of-the-year",
+      "film-chandni-chowk-to-china",
+      "film-magadheera",
+      "film-all-the-best-fun-begins",
+      "film-de-dana-dan",
+      "film-3-idiots",
+      "film-tees-maar-khan",
+      "film-veer",
+      "film-bhoot-and-friends",
+      "film-band-baaja-baaraat",
+      "film-khaleja",
+      "film-do-dooni-chaar",
+      "film-bodyguard",
+      "film-ready",
+      "film-desi-boyz",
+      "film-thank-you",
+      "film-kanchana",
+      "film-mere-brother-ki-dulhan",
+      "film-chillar-party",
+      "film-ladies-vs-ricky-bahl",
+      "film-rascals",
+      "film-venghai",
+      "film-zokkomon",
+      "film-zindagi-na-milegi-dobara",
+      "film-ra-one",
+      "film-khiladi-786",
+      "film-rowdy-rathore",
+      "film-joker-2012",
+      "film-vicky-donor",
+      "film-son-of-sardaar",
+      "film-bol-bachchan",
+      "film-agneepath",
+      "film-luv-shuv-tey-chicken-khurana",
+      "film-daruvu",
+      "film-eega",
+      "film-english-vinglish",
+      "film-special-26",
+      "film-boss",
+      "film-matru-ki-bijlee-ka-mandola",
+      "film-kai-po-che",
+      "film-satyagraha",
+      "film-r-rajkumar",
+      "film-bullet-raja",
+      "film-himmatwala",
+      "film-chashme-baddoor",
+      "film-besharam",
+      "film-bhaag-milkha-bhaag",
+      "film-chennai-express",
+      "film-holiday-a-soldier-is-never-off-duty",
+      "film-kick",
+      "film-jai-ho",
+      "film-gunday",
+      "film-main-tera-hero",
+      "film-race-gurram",
+      "film-heropanti",
+      "film-action-jackson",
+      "film-entertainment",
+      "film-creature-3d",
+      "film-bang-bang",
+      "film-happy-new-year",
+      "film-lingaa",
+      "film-pk",
+      "film-singh-is-bliing",
+      "film-dum-laga-ke-haisha",
+      "film-i",
+      "film-bengal-tiger",
+      "film-maari",
+      "film-tevar",
+      "film-gabbar-is-back",
+      "film-piku",
+      "film-bajrangi-bhaijaan",
+      "film-srimanthudu",
+      "film-brothers",
+      "film-kis-kisko-pyaar-karoon",
+      "film-prem-ratan-dhan-payo",
+      "film-dilwale",
+      "film-sultan",
+      "film-dishoom",
+      "film-trapped",
+      "film-wazir",
+      "film-24",
+      "film-m-s-dhoni-the-untold-story",
+      "film-theri",
+      "film-fan",
+      "film-kabali",
+      "film-rustom",
+      "film-a-flying-jatt",
+      "film-dangal",
+      "film-mom",
+      "film-mubarakan",
+      "film-kaabil",
+      "film-raees",
+      "film-tubelight",
+      "film-bareilly-ki-barfi",
+      "film-vikram-vedha",
+      "film-toilet-ek-prem-katha",
+      "film-spyder",
+      "film-judwaa-2",
+      "film-secret-superstar",
+      "film-tumhari-sulu",
+      "film-gold",
+      "film-satyameva-jayate",
+      "film-parmanu-the-story-of-pokhran",
+      "film-padmaavat",
+      "film-pad-man",
+      "film-sonu-ke-titu-ki-sweety",
+      "film-mulk",
+      "film-sanju",
+      "film-sui-dhaaga",
+      "film-andhadhun",
+      "film-tumbbad",
+      "film-zero",
+      "film-saaho",
+      "film-chhichhore",
+      "film-article-15",
+      "film-pati-patni-aur-woh",
+      "film-romeo-akbar-walter",
+      "film-batla-house",
+      "film-kabir-singh",
+      "film-petta",
+      "film-panipat",
+      "film-sye-raa-narasimha-reddy",
+      "film-uri-the-surgical-strike",
+      "film-bharat",
+      "film-super-30",
+      "film-mission-mangal",
+      "film-laal-kaptaan",
+      "film-pagalpanti",
+      "film-tanhaji-the-unsung-warrior",
+      "film-laxmii",
+      "film-ludo",
+      "film-gulabo-sitabo",
+      "film-sadak-2",
+      "film-darbar",
+      "film-gunjan-saxena-the-kargil-girl",
+      "film-shubh-mangal-zyada-saavdhan",
+      "film-chhapaak",
+      "film-bhoot-part-one-the-haunted-ship",
+      "film-ghost-stories",
+      "film-thappad",
+      "film-dil-bechara",
+      "film-soorarai-pottru",
+      "film-bell-bottom",
+      "film-radhe",
+      "film-bhuj-the-pride-of-india",
+      "film-sardar-udham",
+      "film-the-white-tiger",
+      "film-master",
+      "film-mumbai-saga",
+      "film-83",
+      "film-777-charlie",
+      "film-an-action-hero",
+      "film-samrat-prithviraj",
+      "film-beast",
+      "film-bachchhan-paandey",
+      "film-rrr",
+      "film-jersey",
+      "film-runway-34",
+      "film-laal-singh-chaddha",
+      "film-brahmastra-part-one-shiva",
+      "film-mili",
+      "film-mission-raniganj",
+      "film-vaathi",
+      "film-jawan",
+      "film-laapataa-ladies",
+      "film-salaar-part-1-ceasefire",
+      "film-animal",
+      "film-dunki",
+      "film-amaran",
+      "film-mr-mrs-mahi",
+      "film-srikanth",
+      "film-shaitaan",
+      "film-vedaa",
+      "film-captain-miller",
+      "film-manjummel-boys",
+      "film-maidaan",
+      "film-aavesham",
+      "film-maharaja",
+      "film-kalki-2898-ad",
+      "film-raayan",
+      "film-auron-mein-kahan-dum-tha",
+      "film-sunny-sanskari-ki-tulsi-kumari",
+      "film-idli-kadai",
+      "film-chhaava",
+      "film-sitaare-zameen-par",
+      "film-param-sundari",
+      "film-toaster",
+      "film-mirzapur-the-movie",
+      "film-jana-nayagan",
+      "film-hanuman-ansh",
+      "film-ramayana"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "commando",
+   "name": "Commando",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-commando-a-one-man-army",
+      "film-commando-2-the-black-money-trail",
+      "film-commando-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welcome",
+   "name": "Welcome",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-welcome",
+      "film-welcome-back"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kesari",
+   "name": "Kesari",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-kesari",
+      "film-kesari-chapter-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "omg",
+   "name": "OMG",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-omg-oh-my-god",
+      "film-omg-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bhoothnath",
+   "name": "Bhoothnath",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-bhoothnath",
+      "film-bhoothnath-returns"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dream-girl",
+   "name": "Dream Girl",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-dream-girl",
+      "film-dream-girl-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "raid",
+   "name": "Raid",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-raid",
+      "film-raid-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shootout",
+   "name": "Shootout",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-shootout-at-lokhandwala",
+      "film-shootout-at-wadala"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sinister",
+   "name": "Sinister",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-sinister",
+      "film-sinister-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bruce-almighty",
+   "name": "Bruce Almighty",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-bruce-almighty",
+      "film-evan-almighty"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-mask",
+   "name": "The Mask",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-the-mask",
+      "film-son-of-the-mask"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extraction",
+   "name": "Extraction",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-extraction",
+      "film-extraction-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "johnny-english",
+   "name": "Johnny English",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-johnny-english",
+      "film-johnny-english-reborn",
+      "film-johnny-english-strikes-again"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mr-bean",
+   "name": "Mr. Bean",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-bean",
+      "film-mr-bean-s-holiday"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "the-expendables",
+   "name": "The Expendables",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-the-expendables",
+      "film-the-expendables-2",
+      "film-the-expendables-3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "john-wick",
+   "name": "John Wick",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-john-wick",
+      "film-john-wick-chapter-2",
+      "film-john-wick-chapter-3-parabellum",
+      "film-john-wick-chapter-4",
+      "film-ballerina"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hungama",
+   "name": "Hungama",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-hungama",
+      "film-hungama-2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "abcd",
+   "name": "ABCD",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-abcd-any-body-can-dance",
+      "film-abcd-2",
+      "film-street-dancer-3d"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hindi-medium",
+   "name": "Hindi Medium",
+   "group": "indian",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-hindi-medium",
+      "film-angrezi-medium"
      ]
     }
    ]
