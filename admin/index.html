@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=8">
 <link rel="stylesheet" href="/assets/admin.css?v=6">
-<script type="module" src="/assets/admin.js?v=14"></script>
+<script type="module" src="/assets/admin.js?v=15"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -52,10 +52,10 @@
 
 <section data-app hidden>
   <p class="adm-who"><span data-who></span> <button class="linklike" type="button" data-forget>Forget the token on this device</button></p>
-  <nav class="adm-jump" aria-label="Admin sections"><a href="#f-h">Add a title</a><a href="#fr-h">Franchises</a><a href="#im-h">Import</a><a href="#l-h">On the site</a></nav>
+  <nav class="adm-jump" aria-label="Admin sections"><a href="#add">Add a title</a><a href="#movies">Movies</a><a href="#import">Import</a><a href="#on-site">On the site</a></nav>
 
-  <form class="adm-card adm-form" data-form novalidate aria-labelledby="f-h">
-    <div class="adm-form-top"><h1 id="f-h" data-form-h>Add a title</h1><button class="btn" type="button" data-cancel-edit hidden>Cancel edit</button></div>
+  <form class="adm-card adm-form" data-form novalidate aria-labelledby="add">
+    <div class="adm-form-top"><h1 id="add" data-form-h>Add a title</h1><button class="btn" type="button" data-cancel-edit hidden>Cancel edit</button></div>
     <fieldset class="seg"><legend>What it is</legend>
       <label><input type="radio" name="kind" value="anime" checked><span>Anime series</span></label>
       <label><input type="radio" name="kind" value="movie"><span>Anime movie</span></label>
@@ -96,9 +96,9 @@
     <div class="fb-actions"><button class="btn btn-main" type="submit" data-save>Add to Binge Log</button><button class="btn" type="button" data-clear>Clear</button><p class="form-status" role="status" aria-live="polite" data-status></p></div>
   </form>
 
-  <section class="adm-card adm-fr" aria-labelledby="fr-h">
-    <h2 id="fr-h">Franchises</h2>
-    <p class="help">Your own shelves. Each sits in a group (Marvel, DC, Animated, Hollywood and so on, like the Web series groups); on the site every group lists its franchises A to Z. Split a franchise into sections and put in any titles from any tab, in the order you want them watched. A title can sit in several. Watch order follows the order here; Release order sorts each section by date. Movies show on the site only inside a franchise.</p>
+  <section class="adm-card adm-fr" aria-labelledby="movies">
+    <h2 id="movies">Movies</h2>
+    <p class="help">Your own shelves, shown on the site's Movies tab. Each sits in a group (Marvel, DC, Animated, Hollywood and so on, like the Web series groups); on the site every group lists its franchises A to Z. Split a franchise into sections and put in any titles from any tab. A title can sit in several. The site lists each section's movies in release order, whatever the order here. Movies show on the site only inside a franchise.</p>
     <div class="adm-fr-pick"><label class="sel"><span>Edit</span><select data-fr-pick aria-label="Franchise to edit"></select></label><button class="btn" type="button" data-fr-new>New franchise</button></div>
     <div class="adm-fr-ed" data-fr-ed hidden>
       <div class="field"><label for="fr-name">Name</label><input id="fr-name" data-fr-name maxlength="80" autocomplete="off" aria-describedby="fr-name-err"><p class="err" id="fr-name-err" hidden>Name the franchise.</p></div>
@@ -111,8 +111,8 @@
     </div>
   </section>
 
-  <section class="adm-card adm-im" aria-labelledby="im-h">
-    <h2 id="im-h">Import</h2>
+  <section class="adm-card adm-im" aria-labelledby="import">
+    <h2 id="import">Import</h2>
     <p class="help">Bring in a list from another site. The file is read in this browser, and nothing is saved until you tick titles and press Add. Titles already on Binge Log are matched and left out.</p>
     <fieldset class="seg"><legend>From</legend>
       <label><input type="radio" name="im-src" value="json" checked><span>Binge Log JSON</span></label>
@@ -137,8 +137,8 @@
     </div>
   </section>
 
-  <section class="adm-list" aria-labelledby="l-h">
-    <div class="adm-list-top"><h2 id="l-h">On the site <span class="c" data-total></span></h2>
+  <section class="adm-list" aria-labelledby="on-site">
+    <div class="adm-list-top"><h2 id="on-site">On the site <span class="c" data-total></span></h2>
       <div class="adm-filters"><input type="search" data-lq placeholder="Find a title" aria-label="Find a title on the site">
         <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
     <p class="form-status" role="status" aria-live="polite" data-list-status></p>

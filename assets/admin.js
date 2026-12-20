@@ -568,7 +568,7 @@ form.addEventListener('submit', async e => {
 
   const frTarget = kind === 'film' ? F.fr.value : ''; // "franchise-id|section path", or empty; movies only
   if (kind === 'film' && !frTarget && !(was && frPlaces(was.id).length)) { // no Movies tab: a film shows only inside a franchise (Harsh, 19 Dec 2026)
-    say(fstatus, 'A movie shows on the site only inside a franchise. Pick one under Franchise, or make the franchise first under Franchises.', 'bad'); F.fr.focus(); return;
+    say(fstatus, 'A movie shows on the site only inside a franchise. Pick one under Franchise, or make the franchise first under Movies.', 'bad'); F.fr.focus(); return;
   }
   saveBtn.disabled = true;
   let files = [], later = false;
@@ -739,7 +739,7 @@ function frPlaces(id) {
 }
 function frHelp(id) {
   const inn = id ? frPlaces(id) : [];
-  $('[data-fr-help]').textContent = inn.length ? 'In ' + inn.join(', ') + '. Picking another place moves it there: a movie sits in one place only.' : 'Picking one adds the title to the end of that section. Change its place under Franchises.';
+  $('[data-fr-help]').textContent = inn.length ? 'In ' + inn.join(', ') + '. Picking another place moves it there: a movie sits in one place only.' : 'Picking one adds the title to the end of that section. Change its place under Movies.';
 }
 function fillFrSelect() {
   const sel = F.fr, keep = sel.value;
