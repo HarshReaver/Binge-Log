@@ -1,6 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=7';
-import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=3';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=8';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=4';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -43,7 +43,7 @@ document.addEventListener('error', e => {
 /* ---------- state ---------- */
 const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
-  movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
+  movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['series', 'By series'], ['list', 'List order'], ['az', 'A to Z'], ['year', 'Release year']] },
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
   // Franchises: shelves in groups like Web series, A to Z inside each group, titles in watch order. Movies live only here:
   // no Movies tab, since he does not log standalone films (Harsh, 19 Dec 2026). No progress counts: a list, not a course.
@@ -192,11 +192,42 @@ function render() {
     arr = current;
   } else if (t === 'web' && s === 'group') {
     grouped = true; current = [];
+    // "order by year then by group" (Harsh, 20 Dec 2026): each group runs oldest first, but a series and its follow-ups stay together
+    // in release order where the first of them falls ("ben 10, alien force, ultimate alien, then omniverse in order"). A follow-up is a
+    // title that starts with another title of the same group plus a colon, dash or space (Ben 10: Alien Force, Tom and Jerry Tales).
+    // A series whose source gives no year keeps its list place after the dated ones.
+    const yr = it => (it.info && it.info.year) || 9999, byYear = (a, b) => yr(a) - yr(b) || a.i - b.i;
+    const chrono = list => {
+      const low = it => it.title.toLowerCase(), short = list.slice().sort((a, b) => low(a).length - low(b).length), blocks = new Map();
+      list.forEach(it => {
+        const root = short.find(o => low(o).length < low(it).length && low(it).startsWith(low(o)) && /^[\s:–-]/.test(low(it).slice(low(o).length))) || it;
+        if (!blocks.has(root)) blocks.set(root, []);
+        blocks.get(root).push(it);
+      });
+      return [...blocks.values()].map(b => b.sort(byYear)).sort((x, y) => byYear(x[0], y[0])).flat();
+    };
     Object.keys(GROUPS).forEach((g, n) => {
-      const list = arr.filter(x => x.group === g);
+      const list = chrono(arr.filter(x => x.group === g));
       if (!list.length) return;
       current.push(...list);
       html += section(g, GROUPS[g], list, { open: n === 0, unit, small: true });
+    });
+  } else if (t === 'movies' && s === 'series') {
+    // "should we create sections in anime movies like pokemon, doraemon, naruto, and other movies" (Harsh, 20 Dec 2026): a series with two
+    // or more movies in this tab gets a section, as a franchise needs two films for a shelf on Movies; the rest share Other movies, on top
+    // as Standalone is there, oldest first. A section keeps the list's order (Doraemon and Shinchan run in their Indian release order, his
+    // ask) and the sections follow one another by their first movie's year. Sizes count the whole tab, so a genre filter moves nothing.
+    grouped = true; current = [];
+    const yr = it => (it.info && it.info.year) || 9999, size = new Map(), by = new Map(), other = [];
+    items.filter(TABS[t].has).forEach(it => { if (it.series) size.set(it.series, (size.get(it.series) || 0) + 1); });
+    arr.forEach(it => {
+      if (size.get(it.series) > 1) { if (!by.has(it.series)) by.set(it.series, []); by.get(it.series).push(it); } else other.push(it);
+    });
+    const first = list => Math.min(...list.map(yr));
+    other.sort((a, b) => yr(a) - yr(b) || a.i - b.i);
+    [['Other movies', other], ...[...by].sort((x, y) => first(x[1]) - first(y[1]) || x[1][0].i - y[1][0].i)].filter(([, list]) => list.length).forEach(([name, list], n) => {
+      current.push(...list);
+      html += section('s-' + slug(name), name, list, { open: n === 0, unit, small: true });
     });
   } else if ((t === 'next' && s === 'list') || (t === 'ongoing' && s === 'recent')) {
     grouped = true; current = [];
@@ -261,7 +292,9 @@ function srcLine(it, info) {
     if (!t) return '';
     t = t[0].toUpperCase() + t.slice(1);
   } else {
-    t = P === S ? `Poster and details from ${esc(S)}${alias}` : `Details from ${esc(S)}${alias}` + (P ? `; poster from ${esc(P)}` : '');
+    // A year the source lacks (TVmaze lists some Indian shows undated), taken by hand from another, names that source in yearFrom
+    const YS = info.year && SOURCE_NAME[info.yearFrom];
+    t = (P === S ? `Poster and details from ${esc(S)}${alias}` : `Details from ${esc(S)}${alias}` + (P ? `; poster from ${esc(P)}` : '')) + (YS && YS !== S ? `; year from ${esc(YS)}` : '');
   }
   return `<p class="d-src">${t}.</p>`;
 }
@@ -279,7 +312,7 @@ function unitOf(arr) {
 function hay(it) {
   if (!it._hay) {
     const info = it.info || {};
-    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : it.status === 'ongoing' ? 'ongoing' : '', (frOf.get(it.id) || []).map(f => f.name).join(' ')].join(' '));
+    it._hay = fold([it.title, info.name, it.note, GROUPS[it.group], it.series, info.net, (info.genres || []).join(' '), when(it), KIND[it.kind], it.status === 'next' ? 'to watch' : it.status === 'ongoing' ? 'ongoing' : '', (frOf.get(it.id) || []).map(f => f.name).join(' ')].join(' '));
   }
   return it._hay;
 }

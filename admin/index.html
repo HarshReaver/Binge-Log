@@ -14,7 +14,7 @@
 <script>try{var t=localStorage.getItem("bl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="stylesheet" href="/assets/style.css?v=8">
 <link rel="stylesheet" href="/assets/admin.css?v=6">
-<script type="module" src="/assets/admin.js?v=11"></script>
+<script type="module" src="/assets/admin.js?v=12"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -67,7 +67,8 @@
       <label><input type="radio" name="status" value="next"><span>To watch</span></label>
       <p class="help seg-help">Ongoing: you have watched everything out so far and more is coming (a new season or film).</p>
     </fieldset>
-    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"><option value="hollywood">Other Hollywood</option><option value="animated">Animated</option><option value="indian" selected>Indian</option><option value="mcu">Marvel (MCU)</option><option value="asian">Asian originals</option></select></div>
+    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"></select></div>
+    <div class="field" data-seriesbox hidden><label for="f-series">Series</label><input id="f-series" name="series" list="f-series-list" autocomplete="off" spellcheck="false" maxlength="60" aria-describedby="f-series-help"><datalist id="f-series-list"></datalist><p class="help" id="f-series-help">Movies of one anime, such as Naruto, share a section on the site once two of them are in the list. Leave it empty for a one-off.</p></div>
     <div class="field"><label for="f-title">Title</label>
       <div class="adm-title"><div class="combo"><input id="f-title" name="title" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="f-sugg" autocomplete="off" spellcheck="false" aria-describedby="f-title-help f-title-err f-dupe" required>
         <ul class="sugg" id="f-sugg" role="listbox" aria-label="Suggestions" hidden></ul></div>

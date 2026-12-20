@@ -1,7 +1,9 @@
 // Shared by the public page (app.js) and the admin page (admin.js).
 export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Web series' };
-export const GROUPS = { hollywood: 'Other Hollywood', animated: 'Animated', indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
+// Cartoons (Ben 10, Ultimate Spider-Man) sit apart from Animated (Arcane, Invincible): "i don't want animated and cartoons in one".
+// Kids' TV holds live-action childhood shows (M.A.D., Best of Luck Nikki, Takeshi's Castle), his pick over their origin groups (20 Dec 2026).
+export const GROUPS = { hollywood: 'Other Hollywood', animated: 'Animated', cartoons: 'Cartoons', kids: "Kids' TV", indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
 export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
 

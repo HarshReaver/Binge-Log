@@ -2,7 +2,7 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=7';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=8';
 import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=2';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
@@ -209,6 +209,9 @@ async function start() {
 
 /* ---------- the form ---------- */
 const F = form.elements;
+// Web series groups come from GROUPS, as the franchise groups come from FR_GROUPS, so a new one (Cartoons, 20 Dec 2026) reaches this list:
+// a group missing here would make a save move the series to the first option. Indian stays the default for a new series.
+F.group.innerHTML = Object.entries(GROUPS).map(([k, v]) => `<option value="${k}"${k === 'indian' ? ' selected' : ''}>${esc(v)}</option>`).join('');
 function setPrec(sel, input) {
   const p = sel.value, v = input.value;
   input.type = p === 'day' ? 'date' : p === 'month' ? 'month' : 'number';
@@ -229,6 +232,8 @@ function readDate(sel, input) {
 function syncForm() {
   const kind = F.kind.value, status = F.status.value;
   $('[data-groupbox]').hidden = kind !== 'web';
+  $('[data-seriesbox]').hidden = kind !== 'movie'; // an anime movie's series: two or more make a section on the site (Harsh, 20 Dec 2026)
+  if (kind === 'movie') $('#f-series-list').innerHTML = [...new Set(((data && data.items) || []).filter(x => x.kind === 'movie' && x.series).map(x => x.series))].sort().map(n => `<option value="${esc(n)}"></option>`).join('');
   $('[data-frbox]').hidden = kind !== 'film'; // franchises hold movies only (Harsh, 19 Dec 2026)
   $('[data-datebox]').hidden = status === 'next';
   $('[data-tobox]').hidden = status !== 'watched' && status !== 'ongoing'; // ongoing: the day you caught up
@@ -532,6 +537,7 @@ form.addEventListener('submit', async e => {
   }
   const it = { id: was ? was.id : newId(kind, status, title), title, kind, status };
   if (kind === 'web') it.group = F.group.value;
+  const seriesName = F.series.value.trim(); if (kind === 'movie' && seriesName) it.series = seriesName;
   if (from) it.from = from;
   if (to) it.to = to;
   const note = F.note.value.trim(); if (note) it.note = note;
@@ -592,7 +598,7 @@ const rows = $('[data-rows]'), lq = $('[data-lq]'), lf = $('[data-lf]');
 function rowHTML(it) {
   const src = made.get(it.id) || posterSrc(it, true);
   const pic = it.poster ? `<img class="thumb" src="${esc(src)}" width="40" height="60" alt="" loading="lazy" data-letter="${esc(letter(it.title))}">` : `<span class="thumb ph" aria-hidden="true">${esc(letter(it.title))}</span>`;
-  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : null, when(it) || null, it.note || null,
+  const meta = [it.status === 'next' ? 'To watch' : it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : null, KIND[it.kind], it.kind === 'web' ? GROUPS[it.group] : it.kind === 'movie' && it.series ? it.series : null, when(it) || null, it.note || null,
     !it.poster && !it.noPoster ? (it.posterTried ? 'no poster found' : 'poster on its way') : null].filter(Boolean).join(' · ');
   const acts = [`<button class="btn" type="button" data-act="edit">Edit</button>`];
   if (it.status === 'next') acts.push(`<button class="btn" type="button" data-act="start">Start watching</button>`);
@@ -628,6 +634,7 @@ function loadIntoForm(it, patch) {
   form.querySelector(`input[name=status][value=${v.status}]`).checked = true;
   syncForm();
   if (v.group) F.group.value = v.group;
+  F.series.value = v.series || '';
   F.title.value = v.title; F.note.value = v.note || '';
   putDate(F.fromPrec, F.from, v.from || ''); putDate(F.toPrec, F.to, v.to || '');
   frHelp(it.id);

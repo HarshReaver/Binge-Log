@@ -670,13 +670,12 @@
    }
   },
   {
-   "id": "anime-baki-and-baki-hanma",
-   "title": "Baki and Baki Hanma",
+   "id": "anime-baki",
+   "title": "Baki",
    "kind": "anime",
    "status": "watched",
    "from": "2022-05-03",
-   "to": "2023-08-30",
-   "poster": "anime-baki-and-baki-hanma.webp",
+   "poster": "anime-baki.webp",
    "info": {
     "src": "anilist",
     "id": 97888,
@@ -685,6 +684,28 @@
     "format": "ONA",
     "eps": 26,
     "year": 2018,
+    "genres": [
+     "Action",
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "anime-baki-hanma",
+   "title": "Baki Hanma",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2022",
+   "to": "2023-08-30",
+   "poster": "anime-baki-hanma.webp",
+   "info": {
+    "src": "anilist",
+    "id": 124195,
+    "mal": 42940,
+    "name": "Baki Hanma",
+    "format": "ONA",
+    "eps": 12,
+    "year": 2021,
     "genres": [
      "Action",
      "Sports"
@@ -1690,7 +1711,8 @@
      "Fantasy",
      "Sci-Fi"
     ]
-   }
+   },
+   "series": "Pokémon"
   },
   {
    "id": "movie-pokemon-the-movie-2000",
@@ -1712,7 +1734,8 @@
      "Drama",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Pokémon"
   },
   {
    "id": "movie-pokemon-spell-of-the-unown",
@@ -1734,7 +1757,8 @@
      "Drama",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Pokémon"
   },
   {
    "id": "movie-pokemon-4ever",
@@ -1757,7 +1781,8 @@
      "Drama",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Pokémon"
   },
   {
    "id": "movie-pokemon-jirachi-wish-maker",
@@ -1780,7 +1805,8 @@
      "Drama",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Pokémon"
   },
   {
    "id": "movie-spirited-away",
@@ -1869,7 +1895,32 @@
      "Mystery",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Demon Slayer"
+  },
+  {
+   "id": "movie-demon-slayer-infinity-castle",
+   "title": "Demon Slayer: Infinity Castle",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-demon-slayer-infinity-castle.webp",
+   "info": {
+    "src": "anilist",
+    "id": 178788,
+    "mal": 59192,
+    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2025,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ]
+   },
+   "series": "Demon Slayer"
   },
   {
    "id": "movie-cowboy-bebop-the-movie",
@@ -1891,7 +1942,8 @@
      "Mystery",
      "Sci-Fi"
     ]
-   }
+   },
+   "series": "Cowboy Bebop"
   },
   {
    "id": "movie-jujutsu-kaisen-0",
@@ -1911,7 +1963,8 @@
      "Action",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Jujutsu Kaisen"
   },
   {
    "id": "movie-my-hero-academia-two-heroes",
@@ -1933,7 +1986,51 @@
      "Drama",
      "Sci-Fi"
     ]
-   }
+   },
+   "series": "My Hero Academia"
+  },
+  {
+   "id": "movie-my-hero-academia-heroes-rising",
+   "title": "My Hero Academia: Heroes Rising",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-hero-academia-heroes-rising.webp",
+   "info": {
+    "src": "anilist",
+    "id": 108553,
+    "mal": 39565,
+    "name": "My Hero Academia: Heroes Rising",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2019,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ]
+   },
+   "series": "My Hero Academia"
+  },
+  {
+   "id": "movie-my-hero-academia-world-heroes-mission",
+   "title": "My Hero Academia: World Heroes' Mission",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-my-hero-academia-world-heroes-mission.webp",
+   "info": {
+    "src": "anilist",
+    "id": 126659,
+    "mal": 44200,
+    "name": "My Hero Academia: World Heroes' Mission",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2021,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi"
+    ]
+   },
+   "series": "My Hero Academia"
   },
   {
    "id": "movie-steins-gate-load-region-of-deja-vu",
@@ -1955,48 +2052,8 @@
      "Sci-Fi",
      "Thriller"
     ]
-   }
-  },
-  {
-   "id": "movie-my-hero-academia-world-heroes-mission",
-   "title": "My Hero Academia: World Heroes' Mission",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-my-hero-academia-world-heroes-mission.webp",
-   "info": {
-    "src": "anilist",
-    "id": 126659,
-    "mal": 44200,
-    "name": "My Hero Academia: World Heroes' Mission",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2021,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Sci-Fi"
-    ]
-   }
-  },
-  {
-   "id": "movie-my-hero-academia-heroes-rising",
-   "title": "My Hero Academia: Heroes Rising",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-my-hero-academia-heroes-rising.webp",
-   "info": {
-    "src": "anilist",
-    "id": 108553,
-    "mal": 39565,
-    "name": "My Hero Academia: Heroes Rising",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2019,
-    "genres": [
-     "Action",
-     "Sci-Fi"
-    ]
-   }
+   },
+   "series": "Steins;Gate"
   },
   {
    "id": "movie-hunter-x-hunter-phantom-rouge",
@@ -2017,7 +2074,53 @@
      "Adventure",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Hunter x Hunter"
+  },
+  {
+   "id": "movie-hunter-x-hunter-the-last-mission",
+   "title": "Hunter x Hunter: The Last Mission",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-hunter-x-hunter-the-last-mission.webp",
+   "info": {
+    "src": "anilist",
+    "id": 19951,
+    "mal": 19951,
+    "name": "Hunter x Hunter: The Last Mission",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   },
+   "series": "Hunter x Hunter"
+  },
+  {
+   "id": "movie-evangelion-death-and-rebirth",
+   "title": "Evangelion: Death and Rebirth",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-evangelion-death-and-rebirth.webp",
+   "info": {
+    "src": "anilist",
+    "id": 31,
+    "mal": 31,
+    "name": "Neon Genesis Evangelion: Death & Rebirth",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1997,
+    "genres": [
+     "Drama",
+     "Mecha",
+     "Psychological",
+     "Sci-Fi"
+    ]
+   },
+   "series": "Evangelion"
   },
   {
    "id": "movie-the-end-of-evangelion",
@@ -2040,50 +2143,8 @@
      "Psychological",
      "Sci-Fi"
     ]
-   }
-  },
-  {
-   "id": "movie-hunter-x-hunter-the-last-mission",
-   "title": "Hunter x Hunter: The Last Mission",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-hunter-x-hunter-the-last-mission.webp",
-   "info": {
-    "src": "anilist",
-    "id": 19951,
-    "mal": 19951,
-    "name": "Hunter x Hunter: The Last Mission",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2013,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Fantasy"
-    ]
-   }
-  },
-  {
-   "id": "movie-evangelion-death-and-rebirth",
-   "title": "Evangelion: Death and Rebirth",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-evangelion-death-and-rebirth.webp",
-   "info": {
-    "src": "anilist",
-    "id": 31,
-    "mal": 31,
-    "name": "Neon Genesis Evangelion: Death & Rebirth",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 1997,
-    "genres": [
-     "Drama",
-     "Mecha",
-     "Psychological",
-     "Sci-Fi"
-    ]
-   }
+   },
+   "series": "Evangelion"
   },
   {
    "id": "movie-whisper-of-the-heart",
@@ -2150,7 +2211,8 @@
      "Drama",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-legend-of-the-stone-of-gelel",
@@ -2174,7 +2236,8 @@
      "Fantasy",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-guardians-of-the-crescent-moon-kingdom",
@@ -2194,7 +2257,8 @@
      "Action",
      "Adventure"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-shippuden-the-movie",
@@ -2216,7 +2280,8 @@
      "Comedy",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-shippuden-bonds",
@@ -2236,7 +2301,8 @@
      "Action",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-shippuden-the-will-of-fire",
@@ -2256,7 +2322,8 @@
      "Action",
      "Comedy"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-shippuden-the-lost-tower",
@@ -2276,7 +2343,8 @@
      "Action",
      "Comedy"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-naruto-blood-prison",
@@ -2297,7 +2365,8 @@
      "Adventure",
      "Mystery"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-road-to-ninja-naruto-the-movie",
@@ -2317,7 +2386,8 @@
      "Action",
      "Adventure"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-the-last-naruto-the-movie",
@@ -2341,7 +2411,8 @@
      "Romance",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-boruto-naruto-the-movie",
@@ -2362,7 +2433,8 @@
      "Adventure",
      "Comedy"
     ]
-   }
+   },
+   "series": "Naruto"
   },
   {
    "id": "movie-baki-hanma-vs-kengan-ashura",
@@ -2403,7 +2475,8 @@
      "Adventure",
      "Fantasy"
     ]
-   }
+   },
+   "series": "Black Clover"
   },
   {
    "id": "movie-the-boy-and-the-heron",
@@ -2465,7 +2538,8 @@
      "Drama",
      "Sports"
     ]
-   }
+   },
+   "series": "Blue Lock"
   },
   {
    "id": "movie-my-neighbor-totoro",
@@ -2510,7 +2584,8 @@
      "Slice of Life",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Spy x Family"
   },
   {
    "id": "movie-haikyuu-the-dumpster-battle",
@@ -2531,7 +2606,8 @@
      "Drama",
      "Sports"
     ]
-   }
+   },
+   "series": "Haikyuu!!"
   },
   {
    "id": "movie-bleach-memories-of-nobody",
@@ -2553,30 +2629,8 @@
      "Drama",
      "Supernatural"
     ]
-   }
-  },
-  {
-   "id": "movie-demon-slayer-infinity-castle",
-   "title": "Demon Slayer: Infinity Castle",
-   "kind": "movie",
-   "status": "watched",
-   "poster": "movie-demon-slayer-infinity-castle.webp",
-   "info": {
-    "src": "anilist",
-    "id": 178788,
-    "mal": 59192,
-    "name": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-    "format": "MOVIE",
-    "eps": 1,
-    "year": 2025,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Drama",
-     "Fantasy",
-     "Supernatural"
-    ]
-   }
+   },
+   "series": "Bleach"
   },
   {
    "id": "movie-chainsaw-man-the-movie-reze-arc",
@@ -2599,7 +2653,8 @@
      "Romance",
      "Supernatural"
     ]
-   }
+   },
+   "series": "Chainsaw Man"
   },
   {
    "id": "web-kota-factory",
@@ -3316,7 +3371,8 @@
    "info": {
     "src": "wikipedia",
     "name": "Werewolf by Night",
-    "page": "https://en.wikipedia.org/wiki/Werewolf_by_Night"
+    "page": "https://en.wikipedia.org/wiki/Werewolf_by_Night",
+    "year": 2022
    }
   },
   {
@@ -3329,7 +3385,8 @@
    "info": {
     "src": "wikipedia",
     "name": "The Guardians of the Galaxy Holiday Special",
-    "page": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special"
+    "page": "https://en.wikipedia.org/wiki/The_Guardians_of_the_Galaxy_Holiday_Special",
+    "year": 2022
    }
   },
   {
@@ -3397,7 +3454,7 @@
    "title": "Ultimate Spider-Man",
    "kind": "web",
    "status": "watched",
-   "group": "animated",
+   "group": "cartoons",
    "poster": "web-ultimate-spider-man.webp",
    "info": {
     "src": "tvmaze",
@@ -3495,7 +3552,7 @@
    "title": "Ben 10",
    "kind": "web",
    "status": "watched",
-   "group": "animated",
+   "group": "cartoons",
    "poster": "web-ben-10.webp",
    "info": {
     "src": "tvmaze",
@@ -3515,7 +3572,7 @@
    "title": "Ben 10: Alien Force",
    "kind": "web",
    "status": "watched",
-   "group": "animated",
+   "group": "cartoons",
    "poster": "web-ben-10-alien-force.webp",
    "info": {
     "src": "tvmaze",
@@ -3534,7 +3591,7 @@
    "title": "Ben 10: Ultimate Alien",
    "kind": "web",
    "status": "watched",
-   "group": "animated",
+   "group": "cartoons",
    "poster": "web-ben-10-ultimate-alien.webp",
    "info": {
     "src": "tvmaze",
@@ -3554,7 +3611,7 @@
    "title": "Ben 10: Omniverse",
    "kind": "web",
    "status": "watched",
-   "group": "animated",
+   "group": "cartoons",
    "poster": "web-ben-10-omniverse.webp",
    "info": {
     "src": "tvmaze",
@@ -4425,7 +4482,8 @@
      "Fantasy",
      "Slice of Life"
     ]
-   }
+   },
+   "series": "Violet Evergarden"
   },
   {
    "id": "next-movie-violet-evergarden-eternity-and-the-auto-memory-doll",
@@ -4446,7 +4504,8 @@
      "Fantasy",
      "Slice of Life"
     ]
-   }
+   },
+   "series": "Violet Evergarden"
   },
   {
    "id": "next-movie-the-first-slam-dunk",
@@ -4465,7 +4524,8 @@
     "genres": [
      "Sports"
     ]
-   }
+   },
+   "series": "Slam Dunk"
   },
   {
    "id": "next-movie-howl-s-moving-castle",
@@ -4572,7 +4632,8 @@
      "Fantasy",
      "Sci-Fi"
     ]
-   }
+   },
+   "series": "Dragon Ball"
   },
   {
    "id": "next-movie-a-silent-voice",
@@ -20036,6 +20097,1883 @@
     "tmdb": 896166
    },
    "poster": "film-monster.webp"
+  },
+  {
+   "id": "web-avengers-assemble",
+   "title": "Avengers Assemble",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-avengers-assemble.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2540,
+    "name": "Marvel's Avengers Assemble",
+    "year": 2013,
+    "net": "Disney XD",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-hulk-and-the-agents-of-smash",
+   "title": "Hulk and the Agents of S.M.A.S.H.",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-hulk-and-the-agents-of-smash.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3193,
+    "name": "Marvel's Hulk and the Agents of S.M.A.S.H.",
+    "year": 2013,
+    "net": "Disney XD",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-iron-man-armored-adventures",
+   "title": "Iron Man: Armored Adventures",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-iron-man-armored-adventures.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 6893,
+    "name": "Iron Man: Armored Adventures",
+    "year": 2009,
+    "net": "Nicktoons",
+    "genres": [
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-courage-the-cowardly-dog",
+   "title": "Courage the Cowardly Dog",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-courage-the-cowardly-dog.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 1956,
+    "name": "Courage the Cowardly Dog",
+    "year": 1999,
+    "net": "Cartoon Network",
+    "genres": [
+     "Adventure",
+     "Children",
+     "Horror"
+    ]
+   }
+  },
+  {
+   "id": "web-teen-titans-go",
+   "title": "Teen Titans Go!",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-teen-titans-go.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 706,
+    "name": "Teen Titans Go!",
+    "year": 2013,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-kick-buttowski-suburban-daredevil",
+   "title": "Kick Buttowski: Suburban Daredevil",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-kick-buttowski-suburban-daredevil.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 18765,
+    "name": "Kick Buttowski: Suburban Daredevil",
+    "year": 2010,
+    "net": "Disney XD",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "web-the-avengers-earths-mightiest-heroes",
+   "title": "The Avengers: Earth's Mightiest Heroes",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-avengers-earths-mightiest-heroes.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 671,
+    "name": "The Avengers: Earth's Mightiest Heroes!",
+    "year": 2010,
+    "net": "Disney XD",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-the-grim-adventures-of-billy-and-mandy",
+   "title": "The Grim Adventures of Billy & Mandy",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-grim-adventures-of-billy-and-mandy.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 7345,
+    "name": "The Grim Adventures of Billy & Mandy",
+    "year": 2001,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-generator-rex",
+   "title": "Generator Rex",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-generator-rex.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 8317,
+    "name": "Generator Rex",
+    "year": 2010,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-mr-bean-the-animated-series",
+   "title": "Mr. Bean: The Animated Series",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-mr-bean-the-animated-series.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 5251,
+    "name": "Mr. Bean",
+    "year": 2002,
+    "net": "CITV",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-tom-and-jerry",
+   "title": "Tom and Jerry",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-tom-and-jerry.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt37522729",
+    "name": "Tom and Jerry",
+    "year": 1965
+   }
+  },
+  {
+   "id": "web-tom-and-jerry-tales",
+   "title": "Tom and Jerry Tales",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-tom-and-jerry-tales.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 7358,
+    "name": "Tom and Jerry Tales",
+    "year": 2006,
+    "net": "The CW",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-adventure-time",
+   "title": "Adventure Time",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-adventure-time.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 290,
+    "name": "Adventure Time",
+    "year": 2008,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-johnny-test",
+   "title": "Johnny Test",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-johnny-test.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 12444,
+    "name": "Johnny Test",
+    "year": 2005,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-spider-man-and-his-amazing-friends",
+   "title": "Spider-Man and His Amazing Friends",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-spider-man-and-his-amazing-friends.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 4052,
+    "name": "Spider-Man and His Amazing Friends",
+    "year": 1981,
+    "net": "NBC",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-the-pink-panther-show",
+   "title": "The Pink Panther Show",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-pink-panther-show.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 6966,
+    "name": "The Pink Panther Show",
+    "year": 1964,
+    "net": "NBC",
+    "genres": [
+     "Comedy",
+     "Children",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-mickey-mouse-clubhouse",
+   "title": "Mickey Mouse Clubhouse",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-mickey-mouse-clubhouse.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 710,
+    "name": "Mickey Mouse Clubhouse",
+    "year": 2006,
+    "net": "Disney Channel",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-redakai-conquer-the-kairu",
+   "title": "Redakai: Conquer the Kairu",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-redakai-conquer-the-kairu.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 12227,
+    "name": "Redakai: Conquer the Kairu",
+    "year": 2011,
+    "net": "Cartoon Network",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-super-robot-monkey-team-hyperforce-go",
+   "title": "Super Robot Monkey Team Hyperforce Go!",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-super-robot-monkey-team-hyperforce-go.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 19439,
+    "name": "Super Robot Monkey Team Hyperforce Go",
+    "year": 2004,
+    "net": "Freeform",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-oggy-and-the-cockroaches",
+   "title": "Oggy and the Cockroaches",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-oggy-and-the-cockroaches.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2560,
+    "name": "Oggy et les Cafards",
+    "year": 1999,
+    "net": "Gulli",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-the-daltons",
+   "title": "The Daltons",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-daltons.webp",
+   "info": {
+    "src": "wikipedia",
+    "name": "The Daltons (2010 TV series)",
+    "page": "https://en.wikipedia.org/wiki/The_Daltons_(2010_TV_series)",
+    "year": 2010
+   }
+  },
+  {
+   "id": "web-infinity-nado",
+   "title": "Infinity Nado",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-infinity-nado.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt13812966",
+    "name": "Infinity Nado",
+    "year": 2012
+   }
+  },
+  {
+   "id": "web-dinofroz",
+   "title": "Dinofroz",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-dinofroz.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 60534,
+    "name": "Dinofroz",
+    "year": 2012,
+    "net": "Disney Channel",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-johnny-bravo",
+   "title": "Johnny Bravo",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-johnny-bravo.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3932,
+    "name": "Johnny Bravo",
+    "year": 1997,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-the-amazing-world-of-gumball",
+   "title": "The Amazing World of Gumball",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-amazing-world-of-gumball.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3134,
+    "name": "The Amazing World of Gumball",
+    "year": 2011,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-phineas-and-ferb",
+   "title": "Phineas and Ferb",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-phineas-and-ferb.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 672,
+    "name": "Phineas and Ferb",
+    "year": 2007,
+    "net": "Disney Channel",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-marvels-guardians-of-the-galaxy",
+   "title": "Marvel's Guardians of the Galaxy",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-marvels-guardians-of-the-galaxy.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2476,
+    "name": "Marvel's Guardians of the Galaxy",
+    "year": 2015,
+    "net": "Disney XD",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-american-dragon-jake-long",
+   "title": "American Dragon: Jake Long",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-american-dragon-jake-long.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 10007,
+    "name": "American Dragon: Jake Long",
+    "year": 2005,
+    "net": "Disney Channel",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "movie-doraemon-nobitas-little-space-war",
+   "title": "Doraemon: Nobita's Little Space War",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobitas-little-space-war.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2669,
+    "mal": 2669,
+    "name": "Doraemon: Nobita's Little Star Wars",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1985,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobitas-great-adventure-to-the-south-seas",
+   "title": "Doraemon: Nobita's Great Adventure to the South Seas",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobitas-great-adventure-to-the-south-seas.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2664,
+    "mal": 2664,
+    "name": "Doraemon: Nobita's South Sea Adventure",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1998,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobita-and-the-steel-troops-the-new-age",
+   "title": "Doraemon: Nobita and the Steel Troops—The New Age",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobita-and-the-steel-troops-the-new-age.webp",
+   "info": {
+    "src": "anilist",
+    "id": 10534,
+    "mal": 10534,
+    "name": "Doraemon: Shin Nobita to Tetsujin Heidan - Habatake Tenshi-tachi",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2011,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobitas-dinosaur",
+   "title": "Doraemon: Nobita's Dinosaur",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobitas-dinosaur.webp",
+   "info": {
+    "src": "anilist",
+    "id": 3727,
+    "mal": 3727,
+    "name": "Doraemon: Nobita's Dinosaur",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1980,
+    "genres": [
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobitas-dorabian-nights",
+   "title": "Doraemon: Nobita's Dorabian Nights",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobitas-dorabian-nights.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2670,
+    "mal": 2670,
+    "name": "Doraemon: Nobita in Dorabian Nights",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1991,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobitas-three-magical-swordsmen",
+   "title": "Doraemon: Nobita's Three Magical Swordsmen",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobitas-three-magical-swordsmen.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2676,
+    "mal": 2676,
+    "name": "Doraemon: Nobita's Fantastical Three Musketeers",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1994,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobita-aur-jadooi-tapu",
+   "title": "Doraemon: Nobita Aur Jadooi Tapu",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobita-aur-jadooi-tapu.webp",
+   "info": {
+    "src": "anilist",
+    "id": 11053,
+    "mal": 11053,
+    "name": "Doraemon: Nobita to Kiseki no Shima - Animal Adventure",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2012,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-khel-khilona-bhool-bhulaiya",
+   "title": "Doraemon: Khel Khilona Bhool Bhulaiya",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-khel-khilona-bhool-bhulaiya.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2659,
+    "mal": 2659,
+    "name": "Doraemon: Nobita to Buriki no Meikyuu",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1993,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-nobita-in-jannat-no-1",
+   "title": "Doraemon: Nobita in Jannat No. 1",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-nobita-in-jannat-no-1.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2661,
+    "mal": 2661,
+    "name": "Doraemon: Nobita and the Kingdom of Clouds",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1992,
+    "genres": [
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-adventures-of-koya-koya-planet",
+   "title": "Doraemon: Adventures of Koya Koya Planet",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-adventures-of-koya-koya-planet.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6930,
+    "mal": 6930,
+    "name": "Doraemon: The New Record of Nobita - Spaceblazer",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2009,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-galaxy-super-express",
+   "title": "Doraemon: Galaxy Super Express",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-galaxy-super-express.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2675,
+    "mal": 2675,
+    "name": "Doraemon: Nobita's Galactic Express",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1996,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-doraemon-gadget-museum-ka-rahasya",
+   "title": "Doraemon: Gadget Museum Ka Rahasya",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-doraemon-gadget-museum-ka-rahasya.webp",
+   "info": {
+    "src": "anilist",
+    "id": 15925,
+    "mal": 15925,
+    "name": "Doraemon: Nobita no Himitsu Dougu Museum",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2013,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "series": "Doraemon"
+  },
+  {
+   "id": "movie-shinchan-treasures-of-the-buri-buri-kingdom",
+   "title": "Shinchan: Treasures of the Buri Buri Kingdom",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-treasures-of-the-buri-buri-kingdom.webp",
+   "info": {
+    "src": "anilist",
+    "id": 3745,
+    "mal": 3745,
+    "name": "Crayon Shin-chan: The Hidden Treasure of the Buri Buri Kingdom",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1994,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-action-kamen-vs-higure-rakshas",
+   "title": "Shinchan: Action Kamen vs Higure Rakshas",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-action-kamen-vs-higure-rakshas.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8358,
+    "mal": 8358,
+    "name": "Crayon Shin-chan: Action Mask vs. Leotard Devil",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1993,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-bungle-in-the-jungle",
+   "title": "Shinchan: Bungle in the Jungle",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-bungle-in-the-jungle.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8362,
+    "mal": 8362,
+    "name": "Crayon Shin-chan: Jungle That Invites Storm",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2000,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-adventures-in-henderland",
+   "title": "Shinchan: Adventures in Henderland",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-adventures-in-henderland.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8359,
+    "mal": 8359,
+    "name": "Crayon Shin-chan: Great Adventure In Henderland",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1996,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Ecchi",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-dark-tama-tama-thrilling-chase",
+   "title": "Shinchan: Dark Tama Tama Thrilling Chase",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-dark-tama-tama-thrilling-chase.webp",
+   "info": {
+    "src": "anilist",
+    "id": 6460,
+    "mal": 6460,
+    "name": "Crayon Shin-chan: Pursuit of the Balls of Darkness",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 1997,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-the-spy",
+   "title": "Shinchan: The Spy",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-the-spy.webp",
+   "info": {
+    "src": "anilist",
+    "id": 10116,
+    "mal": 10116,
+    "name": "Crayon Shin-chan: Arashi wo Yobu Ougon no Spy Daisakusen",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2011,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "movie-shinchan-villain-aur-dulhan",
+   "title": "Shinchan: Villain Aur Dulhan",
+   "kind": "movie",
+   "status": "watched",
+   "poster": "movie-shinchan-villain-aur-dulhan.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8369,
+    "mal": 8369,
+    "name": "Crayon Shin-chan: Chou Jikuu! Arashi wo Yobu Ora no Hanayome",
+    "format": "MOVIE",
+    "eps": 1,
+    "year": 2010,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Slice of Life"
+    ]
+   },
+   "series": "Shinchan"
+  },
+  {
+   "id": "web-keymon-ache",
+   "title": "Keymon Ache",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-keymon-ache.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt10443562",
+    "name": "Keymon Ache",
+    "year": 2011
+   }
+  },
+  {
+   "id": "web-roll-no-21",
+   "title": "Roll No. 21",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-roll-no-21.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 76107,
+    "name": "Roll No. 21",
+    "year": 2010,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Adventure"
+    ],
+    "yearFrom": "wikipedia"
+   }
+  },
+  {
+   "id": "web-mighty-raju",
+   "title": "Mighty Raju",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-mighty-raju.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt6491030",
+    "name": "Mighty Raju",
+    "year": 2010
+   }
+  },
+  {
+   "id": "web-pakdam-pakdai",
+   "title": "Pakdam Pakdai",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-pakdam-pakdai.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 73065,
+    "name": "Pakdam Pakdai",
+    "year": 2019,
+    "net": "Nickelodeon",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-bandbudh-aur-budbak",
+   "title": "Bandbudh Aur Budbak",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-bandbudh-aur-budbak.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 76106,
+    "name": "Bandbudh Aur Budbak",
+    "year": 2015,
+    "net": "ZeeQ",
+    "genres": [],
+    "yearFrom": "wikipedia"
+   }
+  },
+  {
+   "id": "web-lamput",
+   "title": "Lamput",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-lamput.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 72208,
+    "name": "Lamput",
+    "year": 2016,
+    "net": "Cartoon Network",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-chorr-police",
+   "title": "Chorr Police",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-chorr-police.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt6412122",
+    "name": "Chorr Police",
+    "year": 2009
+   }
+  },
+  {
+   "id": "web-kid-krrish",
+   "title": "Kid Krrish",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-kid-krrish.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt6543276",
+    "name": "Kid Krrish",
+    "year": 2013
+   }
+  },
+  {
+   "id": "web-krish-trish-and-baltiboy",
+   "title": "Krish, Trish and Baltiboy",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-krish-trish-and-baltiboy.webp",
+   "info": {
+    "src": "wikipedia",
+    "name": "Krish, Trish and Baltiboy",
+    "page": "https://en.wikipedia.org/wiki/Krish,_Trish_and_Baltiboy",
+    "year": 2009
+   }
+  },
+  {
+   "id": "web-horrid-henry",
+   "title": "Horrid Henry",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-horrid-henry.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 12892,
+    "name": "Horrid Henry",
+    "year": 2006,
+    "net": "CITV",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-slugterra",
+   "title": "Slugterra",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-slugterra.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 19735,
+    "name": "Slugterra",
+    "year": 2012,
+    "net": "Disney XD",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "web-supa-strikas",
+   "title": "Supa Strikas",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-supa-strikas.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 83999,
+    "name": "Supa Strikas",
+    "year": 2008,
+    "net": "SABC",
+    "genres": [
+     "Sports"
+    ]
+   }
+  },
+  {
+   "id": "web-zig-and-sharko",
+   "title": "Zig & Sharko",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-zig-and-sharko.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 45968,
+    "name": "Zig et Sharko",
+    "year": 2010,
+    "net": "Canal+",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-vikram-aur-munja",
+   "title": "Vikram Aur Munja",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-vikram-aur-munja.webp",
+   "posterFrom": "own"
+  },
+  {
+   "id": "film-oggy-and-the-cockroaches-the-movie",
+   "title": "Oggy and the Cockroaches: The Movie",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt3032300",
+    "name": "Oggy and the Cockroaches: The Movie",
+    "year": 2013,
+    "released": "2013-08-07",
+    "tmdb": 205048,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-oggy-and-the-cockroaches-the-movie.webp"
+  },
+  {
+   "id": "web-mad",
+   "title": "M.A.D.",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-mad.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 55584,
+    "name": "M.A.D.",
+    "year": 2005,
+    "net": "Pogo",
+    "genres": [
+     "Children",
+     "Music",
+     "DIY"
+    ],
+    "yearFrom": "wikipedia"
+   }
+  },
+  {
+   "id": "web-art-attack",
+   "title": "Art Attack",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-art-attack.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt45722465",
+    "name": "Art Attack India",
+    "year": 2010
+   }
+  },
+  {
+   "id": "web-mister-maker",
+   "title": "Mister Maker",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-mister-maker.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 47456,
+    "name": "Mister Maker",
+    "year": 2007,
+    "net": "CBeebies",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-faq",
+   "title": "F.A.Q.",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-faq.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 55593,
+    "name": "F.A.Q.",
+    "year": null,
+    "net": "Pogo",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-takeshis-castle",
+   "title": "Takeshi's Castle",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-takeshis-castle.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt0375466",
+    "name": "Takeshi's Castle",
+    "year": 1986
+   }
+  },
+  {
+   "id": "web-best-of-luck-nikki",
+   "title": "Best of Luck Nikki",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-best-of-luck-nikki.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 55591,
+    "name": "Best of Luck Nikki",
+    "year": 2011,
+    "net": "Disney Channel",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-hero-bhakti-hi-shakti-hai",
+   "title": "Hero – Bhakti Hi Shakti Hai",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-hero-bhakti-hi-shakti-hai.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt11255560",
+    "name": "Hero – Bhakti Hi Shakti Hai",
+    "year": 2005
+   }
+  },
+  {
+   "id": "film-next-avengers-heroes-of-tomorrow",
+   "title": "Next Avengers: Heroes of Tomorrow",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1259998",
+    "name": "Next Avengers: Heroes of Tomorrow",
+    "year": 2008,
+    "tmdb": 14613
+   },
+   "poster": "film-next-avengers-heroes-of-tomorrow.webp"
+  },
+  {
+   "id": "web-shaun-the-sheep",
+   "title": "Shaun the Sheep",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-shaun-the-sheep.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 704,
+    "name": "Shaun the Sheep",
+    "year": 2007,
+    "net": "BBC iPlayer",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-larva",
+   "title": "Larva",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-larva.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 22983,
+    "name": "Larva",
+    "year": 2011,
+    "net": "KBS1",
+    "genres": [
+     "Comedy"
+    ]
+   }
+  },
+  {
+   "id": "web-chuggington",
+   "title": "Chuggington",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-chuggington.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 12097,
+    "name": "Chuggington",
+    "year": 2008,
+    "net": "CBeebies",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-thomas-and-friends",
+   "title": "Thomas & Friends",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-thomas-and-friends.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 6458,
+    "name": "Thomas & Friends",
+    "year": 1984,
+    "net": "5",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "film-fight-club-members-only",
+   "title": "Fight Club – Members Only",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0456413",
+    "name": "Fight Club: Members Only",
+    "year": 2006,
+    "tmdb": 347807,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-fight-club-members-only.webp"
+  },
+  {
+   "id": "film-ghanchakkar",
+   "title": "Ghanchakkar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2246724",
+    "name": "Ghanchakkar",
+    "year": 2013,
+    "tmdb": 192097,
+    "genres": [
+     "Thriller",
+     "Crime"
+    ]
+   },
+   "poster": "film-ghanchakkar.webp"
+  },
+  {
+   "id": "film-bumm-bumm-bole",
+   "title": "Bumm Bumm Bole",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1629241",
+    "name": "Bumm Bumm Bole",
+    "year": 2010,
+    "tmdb": 37729
+   },
+   "poster": "film-bumm-bumm-bole.webp"
+  },
+  {
+   "id": "film-krishna-cottage",
+   "title": "Krishna Cottage",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0408976",
+    "name": "Krishna Cottage",
+    "year": 2004,
+    "released": "2004-04-16",
+    "tmdb": 211105,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-krishna-cottage.webp"
+  },
+  {
+   "id": "film-mumbai-meri-jaan",
+   "title": "Mumbai Meri Jaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1266583",
+    "name": "Mumbai Meri Jaan",
+    "year": 2008,
+    "tmdb": 16537,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-mumbai-meri-jaan.webp"
+  },
+  {
+   "id": "web-kid-vs-kat",
+   "title": "Kid vs. Kat",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-kid-vs-kat.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 6564,
+    "name": "Kid vs Kat",
+    "year": 2008,
+    "net": "YTV",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "film-stanley-ka-dabba",
+   "title": "Stanley Ka Dabba",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1907761",
+    "name": "Stanley Ka Dabba",
+    "year": 2011,
+    "tmdb": 68256,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-stanley-ka-dabba.webp"
+  },
+  {
+   "id": "film-nil-battey-sannata",
+   "title": "Nil Battey Sannata",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5005684",
+    "name": "The New Classmate",
+    "year": 2015,
+    "released": "2016-04-22",
+    "tmdb": 361249,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-nil-battey-sannata.webp"
+  },
+  {
+   "id": "film-hichki",
+   "title": "Hichki",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6588966",
+    "name": "Hichki",
+    "year": 2018,
+    "released": "2018-03-22",
+    "tmdb": 493623,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-hichki.webp"
+  },
+  {
+   "id": "film-kill",
+   "title": "Kill",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt28259207",
+    "name": "Kill",
+    "year": 2023,
+    "released": "2023-09-07",
+    "tmdb": 1160018,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-kill.webp"
+  },
+  {
+   "id": "film-12th-fail",
+   "title": "12th Fail",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt23849204",
+    "name": "12th Fail",
+    "year": 2023,
+    "released": "2023-10-27",
+    "tmdb": 1163258
+   },
+   "poster": "film-12th-fail.webp"
+  },
+  {
+   "id": "film-i-am-kalam",
+   "title": "I Am Kalam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1805263",
+    "name": "I Am Kalam",
+    "year": 2010,
+    "tmdb": 71562,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-i-am-kalam.webp"
+  },
+  {
+   "id": "film-babys-day-out",
+   "title": "Baby's Day Out",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0109190",
+    "name": "Baby's Day Out",
+    "year": 1994,
+    "released": "1994-07-01",
+    "tmdb": 11212,
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-babys-day-out.webp"
+  },
+  {
+   "id": "film-raabta",
+   "title": "Raabta",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5542802",
+    "name": "Raabta",
+    "year": 2017,
+    "released": "2017-02-10",
+    "tmdb": 456562,
+    "genres": [
+     "Romance"
+    ]
+   },
+   "poster": "film-raabta.webp"
+  },
+  {
+   "id": "film-kedarnath",
+   "title": "Kedarnath",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7027278",
+    "name": "Kedarnath",
+    "year": 2018,
+    "released": "2018-11-23",
+    "tmdb": 465656
+   },
+   "poster": "film-kedarnath.webp"
+  },
+  {
+   "id": "film-sonchiriya",
+   "title": "Sonchiriya",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8108200",
+    "name": "Sonchiriya",
+    "year": 2019,
+    "tmdb": 535144,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-sonchiriya.webp"
+  },
+  {
+   "id": "film-panga",
+   "title": "Panga",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8983166",
+    "name": "Panga",
+    "year": 2020,
+    "tmdb": 656007
+   },
+   "poster": "film-panga.webp"
+  },
+  {
+   "id": "film-lucky-baskhar",
+   "title": "Lucky Baskhar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27540542",
+    "name": "Lucky Baskhar",
+    "year": 2024,
+    "released": "2024-10-31",
+    "tmdb": 1239511,
+    "genres": [
+     "Crime",
+     "Drama"
+    ]
+   },
+   "poster": "film-lucky-baskhar.webp"
+  },
+  {
+   "id": "film-sita-ramam",
+   "title": "Sita Ramam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt20850406",
+    "name": "Sita Ramam",
+    "year": 2022,
+    "released": "2022-08-05",
+    "tmdb": 894803,
+    "genres": [
+     "Romance"
+    ]
+   },
+   "poster": "film-sita-ramam.webp"
+  },
+  {
+   "id": "film-king-of-kotha",
+   "title": "King of Kotha",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15134398",
+    "name": "King of Kotha",
+    "year": 2023,
+    "released": "2023-08-24",
+    "tmdb": 855117,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-king-of-kotha.webp"
+  },
+  {
+   "id": "film-lucknow-central",
+   "title": "Lucknow Central",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5697870",
+    "name": "Lucknow Central",
+    "year": 2017,
+    "released": "2017-09-15",
+    "tmdb": 471919,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-lucknow-central.webp"
+  },
+  {
+   "id": "film-yevadu",
+   "title": "Yevadu",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2211173",
+    "name": "Yevadu",
+    "year": 2014,
+    "released": "2014-01-11",
+    "tmdb": 215248,
+    "genres": [
+     "Action",
+     "Comedy"
+    ]
+   },
+   "poster": "film-yevadu.webp"
+  },
+  {
+   "id": "film-hindustani",
+   "title": "Hindustani",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0116630",
+    "name": "Indian",
+    "year": 1996,
+    "tmdb": 31521,
+    "genres": [
+     "Action",
+     "Drama"
+    ]
+   },
+   "poster": "film-hindustani.webp"
+  },
+  {
+   "id": "film-vishwanath-and-sons",
+   "title": "Vishwanath & Sons",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt35836025",
+    "name": "Vishwanath and Sons",
+    "year": 2026,
+    "released": "2026-08-14",
+    "tmdb": 1408162
+   },
+   "poster": "film-vishwanath-and-sons.webp"
+  },
+  {
+   "id": "film-sardar-2",
+   "title": "Sardar 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt28541577",
+    "name": "Sardar 2",
+    "year": 2026,
+    "released": "2026-09-10",
+    "tmdb": 1317872
+   },
+   "poster": "film-sardar-2.webp"
+  },
+  {
+   "id": "film-ramaa-the-saviour",
+   "title": "Ramaa: The Saviour",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1279105",
+    "name": "Ramaa: The Saviour",
+    "year": 2010,
+    "tmdb": 117359,
+    "genres": [
+     "Fantasy"
+    ]
+   },
+   "poster": "film-ramaa-the-saviour.webp"
+  },
+  {
+   "id": "film-toofaan",
+   "title": "Toofaan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt11045422",
+    "name": "Toofaan",
+    "year": 2021,
+    "tmdb": 679024
+   },
+   "poster": "film-toofaan.webp"
+  },
+  {
+   "id": "film-the-real-jackpot",
+   "title": "The Real Jackpot",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2905768",
+    "name": "Sahasam",
+    "year": 2013,
+    "tmdb": 208417,
+    "genres": [
+     "Action"
+    ]
+   },
+   "poster": "film-the-real-jackpot.webp"
+  },
+  {
+   "id": "film-ramaiya-vastavaiya",
+   "title": "Ramaiya Vastavaiya",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2357926",
+    "name": "Ramaiya Vastavaiya",
+    "year": 2013,
+    "tmdb": 208036,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-ramaiya-vastavaiya.webp"
   }
  ],
  "franchises": [
@@ -20423,6 +22361,7 @@
       "film-fantastic-four",
       "film-ghost-rider",
       "film-fantastic-four-rise-of-the-silver-surfer",
+      "film-next-avengers-heroes-of-tomorrow",
       "film-ghost-rider-spirit-of-vengeance"
      ]
     }
@@ -21306,7 +23245,8 @@
       "film-guillermo-del-toros-pinocchio",
       "film-the-super-mario-bros-movie",
       "film-flow",
-      "film-the-wild-robot"
+      "film-the-wild-robot",
+      "film-oggy-and-the-cockroaches-the-movie"
      ]
     }
    ]
@@ -21573,7 +23513,8 @@
       "film-michael",
       "film-backrooms",
       "film-the-odyssey",
-      "film-resident-evil"
+      "film-resident-evil",
+      "film-babys-day-out"
      ]
     }
    ]
@@ -21928,7 +23869,34 @@
       "film-gajab-raat",
       "film-kara",
       "film-hanuman-ansh",
-      "film-ramayana"
+      "film-ramayana",
+      "film-fight-club-members-only",
+      "film-ghanchakkar",
+      "film-bumm-bumm-bole",
+      "film-krishna-cottage",
+      "film-mumbai-meri-jaan",
+      "film-stanley-ka-dabba",
+      "film-nil-battey-sannata",
+      "film-hichki",
+      "film-kill",
+      "film-12th-fail",
+      "film-i-am-kalam",
+      "film-raabta",
+      "film-kedarnath",
+      "film-sonchiriya",
+      "film-panga",
+      "film-lucky-baskhar",
+      "film-sita-ramam",
+      "film-king-of-kotha",
+      "film-lucknow-central",
+      "film-yevadu",
+      "film-hindustani",
+      "film-vishwanath-and-sons",
+      "film-sardar-2",
+      "film-ramaa-the-saviour",
+      "film-toofaan",
+      "film-the-real-jackpot",
+      "film-ramaiya-vastavaiya"
      ]
     }
    ]
