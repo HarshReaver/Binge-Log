@@ -9902,7 +9902,8 @@
     "genres": [
      "Action",
      "Comedy"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-total-dhamaal.webp"
   },
@@ -13256,7 +13257,8 @@
      "Comedy",
      "Drama",
      "Romance"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-kuch-kuch-hota-hai.webp"
   },
@@ -15253,7 +15255,8 @@
      "Drama",
      "Music",
      "Romance"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-kabhi-khushi-kabhie-gham.webp"
   },
@@ -15291,7 +15294,8 @@
      "Comedy",
      "Drama",
      "Romance"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-kal-ho-naa-ho.webp"
   },
@@ -15331,7 +15335,8 @@
      "Comedy",
      "Drama",
      "Romance"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-dilwale.webp"
   },
@@ -17063,7 +17068,7 @@
   },
   {
    "id": "film-24",
-   "title": "24: The Time Story",
+   "title": "24: Time Story",
    "kind": "film",
    "status": "watched",
    "info": {
@@ -19293,7 +19298,8 @@
     "genres": [
      "Comedy",
      "Drama"
-    ]
+    ],
+    "releasedFrom": "wikipedia"
    },
    "poster": "film-english-vinglish.webp"
   },
@@ -19542,6 +19548,494 @@
     ]
    },
    "poster": "film-entertainment.webp"
+  },
+  {
+   "id": "film-inspector-zende",
+   "title": "Inspector Zende",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt35076553",
+    "name": "Inspector Zende",
+    "year": 2025,
+    "tmdb": 1404864
+   },
+   "poster": "film-inspector-zende.webp"
+  },
+  {
+   "id": "film-jewel-thief-the-heist-begins",
+   "title": "Jewel Thief – The Heist Begins",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27843798",
+    "name": "Jewel Thief: The Heist Begins",
+    "year": 2025,
+    "tmdb": 1225915
+   },
+   "poster": "film-jewel-thief-the-heist-begins.webp"
+  },
+  {
+   "id": "film-dhoom-dhaam",
+   "title": "Dhoom Dhaam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21194868",
+    "name": "Dhoom Dhaam",
+    "year": 2025,
+    "released": "2025-02-14",
+    "tmdb": 1201012
+   },
+   "poster": "film-dhoom-dhaam.webp"
+  },
+  {
+   "id": "film-khuda-haafiz",
+   "title": "Khuda Haafiz",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt7363104",
+    "name": "Khuda Haafiz",
+    "year": 2020,
+    "tmdb": 719949,
+    "genres": [
+     "Thriller",
+     "Romance"
+    ]
+   },
+   "poster": "film-khuda-haafiz.webp"
+  },
+  {
+   "id": "film-kaun-pravin-tambe",
+   "title": "Kaun Pravin Tambe?",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt18568902",
+    "name": "Kaun Pravin Tambe?",
+    "year": 2022,
+    "tmdb": 946652
+   },
+   "poster": "film-kaun-pravin-tambe.webp"
+  },
+  {
+   "id": "film-cuttputlli",
+   "title": "Cuttputlli",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15315164",
+    "name": "Cuttputlli",
+    "year": 2022,
+    "released": "2022-09-02",
+    "tmdb": 956757
+   },
+   "poster": "film-cuttputlli.webp"
+  },
+  {
+   "id": "film-1920-london",
+   "title": "1920 London",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5638500",
+    "name": "1920 London",
+    "year": 2016,
+    "released": "2016-05-06",
+    "tmdb": 392222,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-1920-london.webp"
+  },
+  {
+   "id": "film-ferrari-ki-sawaari",
+   "title": "Ferrari Ki Sawaari",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2122340",
+    "name": "Ferrari Ki Sawaari",
+    "year": 2012,
+    "tmdb": 118032,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-ferrari-ki-sawaari.webp"
+  },
+  {
+   "id": "film-joram",
+   "title": "Joram",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt23864864",
+    "name": "Joram",
+    "year": 2023,
+    "tmdb": 1063708
+   },
+   "poster": "film-joram.webp"
+  },
+  {
+   "id": "film-budhia-singh-born-to-run",
+   "title": "Budhia Singh – Born to Run",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5805252",
+    "name": "Budhia Singh: Born to Run",
+    "year": 2016,
+    "released": "2016-08-05",
+    "tmdb": 403858
+   },
+   "poster": "film-budhia-singh-born-to-run.webp"
+  },
+  {
+   "id": "film-gajab-raat",
+   "title": "Gajab Raat",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt39631280",
+    "name": "Gajab Raat",
+    "year": 2026
+   },
+   "poster": "film-gajab-raat.webp"
+  },
+  {
+   "id": "film-unstoppable",
+   "title": "Unstoppable",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0477080",
+    "name": "Unstoppable",
+    "year": 2010,
+    "released": "2010-10-26",
+    "tmdb": 44048,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-unstoppable.webp"
+  },
+  {
+   "id": "film-spectral",
+   "title": "Spectral",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2106651",
+    "name": "Spectral",
+    "year": 2016,
+    "released": "2016-12-09",
+    "tmdb": 324670,
+    "genres": [
+     "Sci-Fi",
+     "Thriller"
+    ]
+   },
+   "poster": "film-spectral.webp"
+  },
+  {
+   "id": "film-without-remorse",
+   "title": "Tom Clancy's Without Remorse",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0499097",
+    "name": "Without Remorse",
+    "year": 2021,
+    "released": "2021-04-30",
+    "tmdb": 567189,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Spy"
+    ]
+   },
+   "poster": "film-without-remorse.webp"
+  },
+  {
+   "id": "film-world-war-z",
+   "title": "World War Z",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0816711",
+    "name": "World War Z",
+    "year": 2013,
+    "released": "2013-06-02",
+    "tmdb": 72190,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-world-war-z.webp"
+  },
+  {
+   "id": "film-resident-evil",
+   "title": "Resident Evil",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt35538033",
+    "name": "Resident Evil",
+    "year": 2026,
+    "released": "2026-09-15",
+    "tmdb": 1423191,
+    "genres": [
+     "Horror",
+     "Sci-Fi"
+    ]
+   },
+   "poster": "film-resident-evil.webp"
+  },
+  {
+   "id": "film-bullet-train-explosion",
+   "title": "Bullet Train Explosion",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt33452974",
+    "name": "Bullet Train Explosion",
+    "year": 2025,
+    "released": "2025-04-23",
+    "tmdb": 1276073
+   },
+   "poster": "film-bullet-train-explosion.webp"
+  },
+  {
+   "id": "film-outside",
+   "title": "Outside",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt32389619",
+    "name": "Outside",
+    "year": 2024,
+    "tmdb": 1306764,
+    "genres": [
+     "Horror",
+     "Thriller"
+    ]
+   },
+   "poster": "film-outside.webp"
+  },
+  {
+   "id": "film-paan-singh-tomar",
+   "title": "Paan Singh Tomar",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1620933",
+    "name": "Paan Singh Tomar",
+    "year": 2012,
+    "tmdb": 96398
+   },
+   "poster": "film-paan-singh-tomar.webp"
+  },
+  {
+   "id": "film-chandu-champion",
+   "title": "Chandu Champion",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt27470893",
+    "name": "Chandu Champion",
+    "year": 2024,
+    "tmdb": 1020951
+   },
+   "poster": "film-chandu-champion.webp"
+  },
+  {
+   "id": "film-luka-chuppi",
+   "title": "Luka Chuppi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt8908002",
+    "name": "Luka Chuppi",
+    "year": 2019,
+    "released": "2019-03-01",
+    "tmdb": 585062,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ]
+   },
+   "poster": "film-luka-chuppi.webp"
+  },
+  {
+   "id": "film-dhamaka",
+   "title": "Dhamaka",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13510660",
+    "name": "Dhamaka",
+    "year": 2021,
+    "released": "2021-11-19",
+    "tmdb": 767377,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-dhamaka.webp"
+  },
+  {
+   "id": "film-the-lunchbox",
+   "title": "The Lunchbox",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2350496",
+    "name": "The Lunchbox",
+    "year": 2013,
+    "released": "2013-05-19",
+    "tmdb": 191714,
+    "genres": [
+     "Drama",
+     "Romance"
+    ]
+   },
+   "poster": "film-the-lunchbox.webp"
+  },
+  {
+   "id": "film-blackmail",
+   "title": "Blackmail",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt6972140",
+    "name": "Blackmail",
+    "year": 2018,
+    "released": "2018-04-06",
+    "tmdb": 512098,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-blackmail.webp"
+  },
+  {
+   "id": "film-jugjugg-jeeyo",
+   "title": "JugJugg Jeeyo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13449624",
+    "name": "Jug Jugg Jeeyo",
+    "year": 2022,
+    "released": "2022-06-24",
+    "tmdb": 765019,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-jugjugg-jeeyo.webp"
+  },
+  {
+   "id": "film-crew",
+   "title": "Crew",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt21383812",
+    "name": "Crew",
+    "year": 2024,
+    "released": "2024-03-29",
+    "tmdb": 1045931,
+    "genres": [
+     "Comedy",
+     "Drama"
+    ]
+   },
+   "poster": "film-crew.webp"
+  },
+  {
+   "id": "film-thudarum",
+   "title": "Thudarum",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt31969600",
+    "name": "Thudarum",
+    "year": 2025,
+    "released": "2025-04-25",
+    "tmdb": 1261125,
+    "genres": [
+     "Action",
+     "Thriller"
+    ]
+   },
+   "poster": "film-thudarum.webp"
+  },
+  {
+   "id": "film-kara",
+   "title": "Kara",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt37458112",
+    "name": "Kara",
+    "year": 2026,
+    "released": "2026-04-30",
+    "tmdb": 1433117
+   },
+   "poster": "film-kara.webp"
+  },
+  {
+   "id": "film-monster",
+   "title": "Monster",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt15816392",
+    "name": "Monster",
+    "year": 2022,
+    "tmdb": 896166
+   },
+   "poster": "film-monster.webp"
   }
  ],
  "franchises": [
@@ -21030,12 +21524,14 @@
       "film-2012",
       "film-inception",
       "film-salt",
+      "film-unstoppable",
       "film-real-steel",
       "film-battleship",
       "film-prometheus",
       "film-life-of-pi",
       "film-oblivion",
       "film-after-earth",
+      "film-world-war-z",
       "film-escape-plan",
       "film-gravity",
       "film-the-wolf-of-wall-street",
@@ -21048,6 +21544,7 @@
       "film-san-andreas",
       "film-the-martian",
       "film-the-revenant",
+      "film-spectral",
       "film-dunkirk",
       "film-hereditary",
       "film-rampage",
@@ -21060,6 +21557,7 @@
       "film-1917",
       "film-bloodshot",
       "film-tenet",
+      "film-without-remorse",
       "film-jungle-cruise",
       "film-top-gun-maverick",
       "film-bullet-train",
@@ -21074,7 +21572,8 @@
       "film-project-hail-mary",
       "film-michael",
       "film-backrooms",
-      "film-the-odyssey"
+      "film-the-odyssey",
+      "film-resident-evil"
      ]
     }
    ]
@@ -21125,6 +21624,8 @@
       "film-cj7",
       "film-train-to-busan",
       "film-alive",
+      "film-outside",
+      "film-bullet-train-explosion",
       "film-the-great-flood"
      ]
     }
@@ -21249,6 +21750,8 @@
       "film-agneepath",
       "film-luv-shuv-tey-chicken-khurana",
       "film-daruvu",
+      "film-ferrari-ki-sawaari",
+      "film-paan-singh-tomar",
       "film-eega",
       "film-english-vinglish",
       "film-special-26",
@@ -21261,6 +21764,7 @@
       "film-himmatwala",
       "film-chashme-baddoor",
       "film-besharam",
+      "film-the-lunchbox",
       "film-bhaag-milkha-bhaag",
       "film-chennai-express",
       "film-holiday-a-soldier-is-never-off-duty",
@@ -21299,7 +21803,9 @@
       "film-m-s-dhoni-the-untold-story",
       "film-theri",
       "film-fan",
+      "film-1920-london",
       "film-kabali",
+      "film-budhia-singh-born-to-run",
       "film-rustom",
       "film-a-flying-jatt",
       "film-dangal",
@@ -21321,6 +21827,7 @@
       "film-padmaavat",
       "film-pad-man",
       "film-sonu-ke-titu-ki-sweety",
+      "film-blackmail",
       "film-mulk",
       "film-sanju",
       "film-sui-dhaaga",
@@ -21338,6 +21845,7 @@
       "film-panipat",
       "film-sye-raa-narasimha-reddy",
       "film-uri-the-surgical-strike",
+      "film-luka-chuppi",
       "film-bharat",
       "film-super-30",
       "film-mission-mangal",
@@ -21353,6 +21861,7 @@
       "film-shubh-mangal-zyada-saavdhan",
       "film-chhapaak",
       "film-bhoot-part-one-the-haunted-ship",
+      "film-khuda-haafiz",
       "film-ghost-stories",
       "film-thappad",
       "film-dil-bechara",
@@ -21364,20 +21873,26 @@
       "film-the-white-tiger",
       "film-master",
       "film-mumbai-saga",
+      "film-dhamaka",
       "film-83",
       "film-777-charlie",
       "film-an-action-hero",
       "film-samrat-prithviraj",
       "film-beast",
+      "film-kaun-pravin-tambe",
+      "film-monster",
       "film-bachchhan-paandey",
       "film-rrr",
       "film-jersey",
       "film-runway-34",
+      "film-jugjugg-jeeyo",
       "film-laal-singh-chaddha",
+      "film-cuttputlli",
       "film-brahmastra-part-one-shiva",
       "film-mili",
       "film-mission-raniganj",
       "film-vaathi",
+      "film-joram",
       "film-jawan",
       "film-laapataa-ladies",
       "film-salaar-part-1-ceasefire",
@@ -21388,8 +21903,10 @@
       "film-srikanth",
       "film-shaitaan",
       "film-vedaa",
+      "film-chandu-champion",
       "film-captain-miller",
       "film-manjummel-boys",
+      "film-crew",
       "film-maidaan",
       "film-aavesham",
       "film-maharaja",
@@ -21398,12 +21915,18 @@
       "film-auron-mein-kahan-dum-tha",
       "film-sunny-sanskari-ki-tulsi-kumari",
       "film-idli-kadai",
+      "film-inspector-zende",
+      "film-jewel-thief-the-heist-begins",
       "film-chhaava",
+      "film-dhoom-dhaam",
+      "film-thudarum",
       "film-sitaare-zameen-par",
       "film-param-sundari",
       "film-toaster",
       "film-mirzapur-the-movie",
       "film-jana-nayagan",
+      "film-gajab-raat",
+      "film-kara",
       "film-hanuman-ansh",
       "film-ramayana"
      ]

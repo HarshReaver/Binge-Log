@@ -253,8 +253,11 @@ function srcLine(it, info) {
   const alias = info.name && bare(info.name) !== bare(it.title) ? `, where it is listed as "${esc(info.name)}"` : '';
   let t;
   if (it.kind === 'film') { // a film: IMDb (or Wikipedia) gives the match and the poster, Wikidata the facts it has
-    const wd = [info.released && 'release date', (info.genres || []).length && 'genres'].filter(Boolean).join(' and ');
-    t = [alias && P !== S && `listed on ${esc(S)} as "${esc(info.name)}"`, P && `poster from ${esc(P)}${P === S ? alias : ''}`, wd && `${wd} from Wikidata`].filter(Boolean).join('; ');
+    // A release day corrected by hand (Wikidata had it wrong) names its own source in releasedFrom
+    const RS = info.released && SOURCE_NAME[info.releasedFrom];
+    const wd = [info.released && !RS && 'release date', (info.genres || []).length && 'genres'].filter(Boolean).join(' and ');
+    t = [alias && P !== S && `listed on ${esc(S)} as "${esc(info.name)}"`, P && `poster from ${esc(P)}${P === S ? alias : ''}`, RS && `release date from ${esc(RS)}`,
+      wd && `${wd} from Wikidata`].filter(Boolean).join('; ');
     if (!t) return '';
     t = t[0].toUpperCase() + t.slice(1);
   } else {
