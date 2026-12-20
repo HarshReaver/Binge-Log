@@ -2,8 +2,8 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=8';
-import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=2';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=9';
+import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=3';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -132,7 +132,9 @@ async function makePoster(id, source) {
 const posterPaths = name => name ? [`posters/${name}`, `posters/t/${name}`] : [];
 
 /* ---------- poster search (AniList for anime, TVmaze for TV and web) ---------- */
-const AL_FIELDS = 'id idMal format episodes seasonYear startDate{year} genres synonyms title{romaji english} coverImage{extraLarge large medium}';
+const AL_FIELDS = 'id idMal format episodes seasonYear startDate{year month day} genres synonyms title{romaji english} coverImage{extraLarge large medium}';
+// A movie's release day from AniList, as the site sorts Anime movies by it (a series keeps only its year).
+const alDay = m => { const d = m.startDate || {}; return m.format === 'MOVIE' && d.year && d.month ? [d.year, String(d.month).padStart(2, '0'), d.day && String(d.day).padStart(2, '0')].filter(Boolean).join('-') : undefined; };
 async function searchAniList(q, kind, perPage = 9) {
   const r = await fetch('https://graphql.anilist.co', {
     method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
@@ -148,7 +150,7 @@ async function searchAniList(q, kind, perPage = 9) {
     sub: [FORMATS[m.format] || m.format, m.seasonYear || (m.startDate || {}).year, m.episodes && m.format !== 'MOVIE' ? m.episodes + ' eps' : ''].filter(Boolean).join(' · '),
     thumb: m.coverImage.medium || m.coverImage.large, image: m.coverImage.extraLarge || m.coverImage.large,
     names: [m.title.english, m.title.romaji].concat(m.synonyms || []).filter(Boolean),
-    info: { src: 'anilist', id: m.id, mal: m.idMal, name: m.title.english || m.title.romaji, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, genres: m.genres || [] }
+    info: { src: 'anilist', id: m.id, mal: m.idMal, name: m.title.english || m.title.romaji, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, released: alDay(m), genres: m.genres || [] }
   }));
 }
 async function searchTVmaze(q) {
@@ -973,7 +975,7 @@ async function withAniList(cands) {
     const m = found.get(c.mal); if (!m) return c;
     const name = m.title.english || m.title.romaji;
     return Object.assign({}, c, { title: name || c.title, kind: m.format === 'MOVIE' ? 'movie' : 'anime', anilist: m.id, posterUrl: (m.coverImage || {}).extraLarge || (m.coverImage || {}).large,
-      info: { src: 'anilist', id: m.id, mal: m.idMal, name, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, genres: m.genres || [] } });
+      info: { src: 'anilist', id: m.id, mal: m.idMal, name, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, released: alDay(m), genres: m.genres || [] } });
   });
 }
 // Same id on AniList, MyAnimeList or IMDb, or the same name from the same years.

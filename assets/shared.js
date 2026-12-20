@@ -3,7 +3,8 @@ export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep',
 export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Web series' };
 // Cartoons (Ben 10, Ultimate Spider-Man) sit apart from Animated (Arcane, Invincible): "i don't want animated and cartoons in one".
 // Kids' TV holds live-action childhood shows (M.A.D., Best of Luck Nikki, Takeshi's Castle), his pick over their origin groups (20 Dec 2026).
-export const GROUPS = { hollywood: 'Other Hollywood', animated: 'Animated', cartoons: 'Cartoons', kids: "Kids' TV", indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
+// "can you name the list from other hollywood to something else" (20 Dec 2026): Hollywood, as the Movies group is named; Marvel (MCU) has its own.
+export const GROUPS = { hollywood: 'Hollywood', animated: 'Animated', cartoons: 'Cartoons', kids: "Kids' TV", indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
 export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
 

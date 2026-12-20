@@ -95,7 +95,7 @@ export function readMAL(text) {
 const AL_STATUS = { CURRENT: 'watching', REPEATING: 'watched', COMPLETED: 'watched', PAUSED: 'watching', PLANNING: 'next', DROPPED: 'dropped' };
 export async function readAniList(user) {
   const query = 'query($u:String){MediaListCollection(userName:$u,type:ANIME){lists{entries{status startedAt{year month day} completedAt{year month day} '
-    + 'media{id idMal format episodes seasonYear startDate{year} genres title{romaji english} coverImage{extraLarge large}}}}}}';
+    + 'media{id idMal format episodes seasonYear startDate{year month day} genres title{romaji english} coverImage{extraLarge large}}}}}}';
   const r = await fetch('https://graphql.anilist.co', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ query, variables: { u: user } }) });
   const j = await r.json().catch(() => ({}));
   if (r.status === 429) throw new Error('AniList is busy (rate limit). Wait a minute and try again.');
@@ -107,7 +107,9 @@ export async function readAniList(user) {
     out.push({ title: m.title.english || m.title.romaji, kind: m.format === 'MOVIE' ? 'movie' : 'anime', status, anilist: m.id, mal: m.idMal,
       from: day(a.year, a.month, a.day), to: status === 'watched' ? day(b.year, b.month, b.day) : '',
       posterUrl: (m.coverImage || {}).extraLarge || (m.coverImage || {}).large,
-      info: { src: 'anilist', id: m.id, mal: m.idMal, name: m.title.english || m.title.romaji, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year, genres: m.genres || [] } });
+      info: { src: 'anilist', id: m.id, mal: m.idMal, name: m.title.english || m.title.romaji, format: m.format, eps: m.episodes, year: m.seasonYear || (m.startDate || {}).year,
+        // A movie's release day: the site sorts Anime movies by it (a series keeps only its year)
+        released: m.format === 'MOVIE' && (m.startDate || {}).month ? day(m.startDate.year, m.startDate.month, m.startDate.day) : undefined, genres: m.genres || [] } });
   }));
   return out;
 }

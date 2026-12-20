@@ -159,7 +159,8 @@
   "tvmaze": 19439
  },
  "web-oggy-and-the-cockroaches": {
-  "tvmaze": 2560
+  "tvmaze": 2560,
+  "none": true
  },
  "web-the-daltons": {
   "wikipedia": "The Daltons (TV series)"
@@ -281,9 +282,6 @@
   "name": "Kid Krrish",
   "year": 2013
  },
- "web-krish-trish-and-baltiboy": {
-  "wikipedia": "Krish, Trish and Baltiboy"
- },
  "web-horrid-henry": {
   "tvmaze": 12892
  },
@@ -348,6 +346,12 @@
   "tvmaze": 6564
  },
  "web-vikram-aur-munja": {
+  "none": true
+ },
+ "film-krish-trish-and-baltiboy-i": {
+  "none": true
+ },
+ "film-krish-trish-and-baltiboy-2": {
   "none": true
  }
 }

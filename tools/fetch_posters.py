@@ -24,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIST = os.path.join(ROOT, 'data', 'list.json')
 OVR = os.path.join(ROOT, 'tools', 'poster_overrides.json')
 UA = {'User-Agent': 'BingeLog-poster-tool/1.0', 'Accept': 'application/json'}
-FIELDS = 'id idMal format episodes seasonYear startDate{year} genres title{romaji english} synonyms coverImage{extraLarge large}'
+FIELDS = 'id idMal format episodes seasonYear startDate{year month day} genres title{romaji english} synonyms coverImage{extraLarge large}'
 
 
 CACHE = os.path.join(ROOT, 'tools', '.match_cache.json')  # git-ignored; makes re-runs cheap
@@ -100,9 +100,13 @@ def pick_anime(cands, title, kind):
 
 
 def anime_info(m):
-    return {'src': 'anilist', 'id': m['id'], 'mal': m.get('idMal'), 'name': m['title'].get('english') or m['title'].get('romaji'),
+    info = {'src': 'anilist', 'id': m['id'], 'mal': m.get('idMal'), 'name': m['title'].get('english') or m['title'].get('romaji'),
             'format': m.get('format'), 'eps': m.get('episodes'), 'year': m.get('seasonYear') or (m.get('startDate') or {}).get('year'),
-            'genres': m.get('genres') or []}, (m.get('coverImage') or {}).get('extraLarge') or (m.get('coverImage') or {}).get('large')
+            'genres': m.get('genres') or []}
+    d = m.get('startDate') or {}
+    if m.get('format') == 'MOVIE' and d.get('year') and d.get('month'):  # the site sorts Anime movies by release day; a series keeps its year
+        info['released'] = f"{d['year']:04d}-{d['month']:02d}" + (f"-{d['day']:02d}" if d.get('day') else '')
+    return info, (m.get('coverImage') or {}).get('extraLarge') or (m.get('coverImage') or {}).get('large')
 
 
 def tvmaze(title, group, show_id=None):
