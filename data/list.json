@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -22060,6 +22060,23 @@
     "year": 2010
    },
    "noPoster": true
+  },
+  {
+   "id": "next-film-dune-part-three",
+   "title": "Dune: Part Three",
+   "kind": "film",
+   "status": "next",
+   "info": {
+    "src": "imdb",
+    "id": "tt31378509",
+    "name": "Dune: Part Three",
+    "year": 2026,
+    "released": "2026-12-02",
+    "tmdb": 1170608,
+    "genres": [
+     "Sci-Fi"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -23477,7 +23494,8 @@
      "name": "",
      "items": [
       "film-dune-part-one",
-      "film-dune-part-two"
+      "film-dune-part-two",
+      "next-film-dune-part-three"
      ]
     }
    ]
