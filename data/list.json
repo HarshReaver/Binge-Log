@@ -434,7 +434,8 @@
      "Fantasy",
      "Supernatural"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-one-punch-man",
@@ -20713,7 +20714,8 @@
     "name": "The Daltons (2010 TV series)",
     "page": "https://en.wikipedia.org/wiki/The_Daltons_(2010_TV_series)",
     "year": 2010
-   }
+   },
+   "posterFrom": "own"
   },
   {
    "id": "web-infinity-nado",
@@ -22855,6 +22857,44 @@
    },
    "poster": "film-desi-pundits.webp",
    "posterFrom": "own"
+  },
+  {
+   "id": "web-regular-show",
+   "title": "Regular Show",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-regular-show.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 868,
+    "name": "Regular Show",
+    "year": 2010,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Adventure"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-transformers-prime",
+   "title": "Transformers: Prime",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-transformers-prime.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 5823,
+    "name": "Transformers: Prime",
+    "year": 2010,
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   }
   }
  ],
  "franchises": [
