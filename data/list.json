@@ -601,6 +601,30 @@
    }
   },
   {
+   "id": "anime-tokyo-ghoul-re",
+   "title": "Tokyo Ghoul:re",
+   "kind": "anime",
+   "status": "watched",
+   "from": "2021-09",
+   "poster": "anime-tokyo-ghoul-re.webp",
+   "info": {
+    "src": "anilist",
+    "id": 100240,
+    "mal": 36511,
+    "name": "Tokyo Ghoul:re",
+    "format": "TV",
+    "eps": 24,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Supernatural"
+    ]
+   }
+  },
+  {
    "id": "anime-mob-psycho-100",
    "title": "Mob Psycho 100",
    "kind": "anime",
@@ -4162,6 +4186,29 @@
      "Adventure",
      "Comedy",
      "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-clannad",
+   "title": "Clannad",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-clannad.webp",
+   "info": {
+    "src": "anilist",
+    "id": 2167,
+    "mal": 2167,
+    "name": "Clannad",
+    "format": "TV",
+    "eps": 23,
+    "year": 2007,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
     ]
    }
   },
@@ -22806,7 +22853,8 @@
      "Family"
     ]
    },
-   "poster": "film-desi-pundits.webp"
+   "poster": "film-desi-pundits.webp",
+   "posterFrom": "own"
   }
  ],
  "franchises": [
