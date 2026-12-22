@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -64,7 +64,8 @@
      "Comedy",
      "Sci-Fi"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-ultra-b",
@@ -353,7 +354,8 @@
      "Sci-Fi",
      "Sports"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-beyblade-v-force",
@@ -379,7 +381,8 @@
      "Sci-Fi",
      "Sports"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-beyblade-g-revolution",
@@ -405,7 +408,8 @@
      "Sci-Fi",
      "Sports"
     ]
-   }
+   },
+   "note": "Watched all of it"
   },
   {
    "id": "anime-dragon-ball-z",
@@ -4096,6 +4100,27 @@
    }
   },
   {
+   "id": "next-anime-the-seven-deadly-sins-four-knights-of-the-apocalypse",
+   "title": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-the-seven-deadly-sins-four-knights-of-the-apocalypse.webp",
+   "info": {
+    "src": "anilist",
+    "id": 148862,
+    "mal": 51794,
+    "name": "The Seven Deadly Sins: Four Knights of the Apocalypse",
+    "format": "TV",
+    "eps": 36,
+    "year": 2023,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ]
+   }
+  },
+  {
    "id": "next-anime-fairy-tail",
    "title": "Fairy Tail",
    "kind": "anime",
@@ -4110,6 +4135,28 @@
     "format": "TV",
     "eps": 175,
     "year": 2009,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-fairy-tail-100-years-quest",
+   "title": "Fairy Tail: 100 Years Quest",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-fairy-tail-100-years-quest.webp",
+   "info": {
+    "src": "anilist",
+    "id": 139095,
+    "mal": 49785,
+    "name": "FAIRY TAIL 100 YEARS QUEST",
+    "format": "TV",
+    "eps": 25,
+    "year": 2024,
     "genres": [
      "Action",
      "Adventure",
@@ -4291,6 +4338,119 @@
     "genres": [
      "Action",
      "Adventure",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure-stardust-crusaders",
+   "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure-stardust-crusaders.webp",
+   "info": {
+    "src": "anilist",
+    "id": 20474,
+    "mal": 20899,
+    "name": "JoJo's Bizarre Adventure: Stardust Crusaders",
+    "format": "TV",
+    "eps": 48,
+    "year": 2014,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure-diamond-is-unbreakable",
+   "title": "JoJo's Bizarre Adventure: Diamond Is Unbreakable",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure-diamond-is-unbreakable.webp",
+   "info": {
+    "src": "anilist",
+    "id": 21450,
+    "mal": 31933,
+    "name": "JoJo's Bizarre Adventure: Diamond is Unbreakable",
+    "format": "TV",
+    "eps": 39,
+    "year": 2016,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure-golden-wind",
+   "title": "JoJo's Bizarre Adventure: Golden Wind",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure-golden-wind.webp",
+   "info": {
+    "src": "anilist",
+    "id": 102883,
+    "mal": 37991,
+    "name": "JoJo's Bizarre Adventure: Golden Wind",
+    "format": "TV",
+    "eps": 39,
+    "year": 2018,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Mystery",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure-stone-ocean",
+   "title": "JoJo's Bizarre Adventure: Stone Ocean",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure-stone-ocean.webp",
+   "info": {
+    "src": "anilist",
+    "id": 131942,
+    "mal": 48661,
+    "name": "JoJo's Bizarre Adventure: STONE OCEAN",
+    "format": "ONA",
+    "eps": 38,
+    "year": 2021,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Supernatural"
+    ]
+   }
+  },
+  {
+   "id": "next-anime-jojo-s-bizarre-adventure-steel-ball-run",
+   "title": "JoJo's Bizarre Adventure: Steel Ball Run",
+   "kind": "anime",
+   "status": "next",
+   "poster": "next-anime-jojo-s-bizarre-adventure-steel-ball-run.webp",
+   "info": {
+    "src": "anilist",
+    "id": 190327,
+    "mal": 61469,
+    "name": "STEEL BALL RUN JoJo's Bizarre Adventure 1st STAGE",
+    "format": "ONA",
+    "eps": 12,
+    "year": 2026,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Mystery",
+     "Sports",
      "Supernatural"
     ]
    }
@@ -9027,47 +9187,6 @@
     ]
    },
    "poster": "film-mission-impossible.webp"
-  },
-  {
-   "id": "film-mission-impossible-2",
-   "title": "Mission: Impossible 2",
-   "kind": "film",
-   "status": "watched",
-   "info": {
-    "src": "imdb",
-    "id": "tt0120755",
-    "name": "Mission: Impossible II",
-    "year": 2000,
-    "released": "2000-05-24",
-    "tmdb": 955,
-    "genres": [
-     "Action",
-     "Thriller",
-     "Spy"
-    ]
-   },
-   "poster": "film-mission-impossible-2.webp"
-  },
-  {
-   "id": "film-mission-impossible-iii",
-   "title": "Mission: Impossible III",
-   "kind": "film",
-   "status": "watched",
-   "info": {
-    "src": "imdb",
-    "id": "tt0317919",
-    "name": "Mission: Impossible III",
-    "year": 2006,
-    "released": "2006-04-24",
-    "tmdb": 956,
-    "genres": [
-     "Action",
-     "Adventure",
-     "Thriller",
-     "Spy"
-    ]
-   },
-   "poster": "film-mission-impossible-iii.webp"
   },
   {
    "id": "film-mission-impossible-ghost-protocol",
@@ -22368,6 +22487,326 @@
    },
    "posterFrom": "wikipedia",
    "poster": "film-samaritan.webp"
+  },
+  {
+   "id": "web-popeye",
+   "title": "Popeye",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-popeye.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 6496,
+    "name": "Popeye",
+    "year": 1933,
+    "net": "Cartoon Network",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-motu-patlu",
+   "title": "Motu Patlu",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-motu-patlu.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 35173,
+    "name": "Motu Patlu",
+    "year": 2012,
+    "net": "Nickelodeon",
+    "genres": [
+     "Children"
+    ]
+   }
+  },
+  {
+   "id": "web-chhota-bheem",
+   "title": "Chhota Bheem",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-chhota-bheem.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt4570986",
+    "name": "Chhota Bheem",
+    "year": 2008
+   }
+  },
+  {
+   "id": "web-vir-the-robot-boy",
+   "title": "ViR: The Robot Boy",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-vir-the-robot-boy.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt8242412",
+    "name": "ViR: The Robot Boy",
+    "year": 2013
+   }
+  },
+  {
+   "id": "web-rescue-force",
+   "title": "Rescue Force",
+   "kind": "web",
+   "status": "watched",
+   "group": "kids",
+   "poster": "web-rescue-force.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt1826538",
+    "name": "Tomica Hero: Rescue Force",
+    "year": 2008
+   }
+  },
+  {
+   "id": "web-the-amazing-spiez",
+   "title": "The Amazing Spiez!",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-amazing-spiez.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 17838,
+    "name": "The Amazing Spiez!",
+    "year": 2009,
+    "net": "TF1",
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-space-goofs",
+   "title": "Space Goofs",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-space-goofs.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 42021,
+    "name": "Space Goofs",
+    "year": 1997,
+    "net": "France 3",
+    "genres": [
+     "Comedy",
+     "Children"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-brain-games",
+   "title": "Brain Games",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-brain-games.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3209,
+    "name": "Brain Games",
+    "year": 2011,
+    "net": "National Geographic",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-food-factory",
+   "title": "Food Factory",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-food-factory.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 4850,
+    "name": "Food Factory",
+    "year": 2012,
+    "genres": [
+     "Food"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-science-of-stupid",
+   "title": "Science of Stupid",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-science-of-stupid.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2840,
+    "name": "Science of Stupid",
+    "year": 2014,
+    "net": "National Geographic",
+    "genres": []
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-what-happened-next",
+   "title": "What Happened Next?",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-what-happened-next.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt2953536",
+    "name": "What Happened Next?",
+    "year": 2013
+   },
+   "posterFrom": "tmdb"
+  },
+  {
+   "id": "web-do-or-die",
+   "title": "Do or Die",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-do-or-die.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 39511,
+    "name": "Do or Die",
+    "year": 2014,
+    "net": "National Geographic",
+    "genres": []
+   }
+  },
+  {
+   "id": "web-you-have-been-warned",
+   "title": "You Have Been Warned",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-you-have-been-warned.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt2857312",
+    "name": "Outrageous Acts of Science",
+    "year": 2012
+   },
+   "posterFrom": "tvdb"
+  },
+  {
+   "id": "web-dynamo-magician-impossible",
+   "title": "Dynamo: Magician Impossible",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-dynamo-magician-impossible.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3987,
+    "name": "Dynamo: Magician Impossible",
+    "year": 2011,
+    "genres": []
+   }
+  },
+  {
+   "id": "web-man-vs-wild",
+   "title": "Man vs. Wild",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "poster": "web-man-vs-wild.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 913,
+    "name": "Man vs. Wild",
+    "year": 2006,
+    "net": "Discovery",
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   }
+  },
+  {
+   "id": "film-my-name-is-raj",
+   "title": "My Name Is Raj",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt35184206",
+    "name": "My Name Is Raj",
+    "year": 2011
+   },
+   "poster": "film-my-name-is-raj.webp",
+   "posterFrom": "own"
+  },
+  {
+   "id": "film-mr-popper-s-penguins",
+   "title": "Mr. Popper's Penguins",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1396218",
+    "name": "Mr. Popper's Penguins",
+    "year": 2011,
+    "released": "2011-06-17",
+    "tmdb": 58224,
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   },
+   "poster": "film-mr-popper-s-penguins.webp"
+  },
+  {
+   "id": "film-knight-and-day",
+   "title": "Knight and Day",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1013743",
+    "name": "Knight and Day",
+    "year": 2010,
+    "released": "2010-06-16",
+    "releasedFrom": "wikipedia",
+    "tmdb": 37834,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ]
+   },
+   "poster": "film-knight-and-day.webp"
+  },
+  {
+   "id": "film-desi-pundits",
+   "title": "Desi Pundits",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2237888",
+    "name": "Inimey Nangathan",
+    "year": 2007,
+    "released": "2007-09-14",
+    "releasedFrom": "wikipedia",
+    "tmdb": 409051,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-desi-pundits.webp"
   }
  ],
  "franchises": [
@@ -23487,8 +23926,6 @@
      "name": "",
      "items": [
       "film-mission-impossible",
-      "film-mission-impossible-2",
-      "film-mission-impossible-iii",
       "film-mission-impossible-ghost-protocol",
       "film-mission-impossible-rogue-nation",
       "film-mission-impossible-fallout",
@@ -23640,7 +24077,9 @@
       "film-the-super-mario-bros-movie",
       "film-flow",
       "film-the-wild-robot",
-      "film-oggy-and-the-cockroaches-the-movie"
+      "film-oggy-and-the-cockroaches-the-movie",
+      "film-my-name-is-raj",
+      "film-desi-pundits"
      ]
     }
    ]
@@ -23912,7 +24351,9 @@
       "film-13-hours-the-secret-soldiers-of-benghazi",
       "film-jeepers-creepers-2",
       "film-thirteen-ghosts",
-      "film-samaritan"
+      "film-samaritan",
+      "film-mr-popper-s-penguins",
+      "film-knight-and-day"
      ]
     }
    ]
