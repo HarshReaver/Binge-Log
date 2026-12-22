@@ -22348,6 +22348,26 @@
    },
    "posterFrom": "wikipedia",
    "poster": "film-thirteen-ghosts.webp"
+  },
+  {
+   "id": "film-samaritan",
+   "title": "Samaritan",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5500218",
+    "name": "Samaritan",
+    "year": 2022,
+    "released": "2022-08-26",
+    "tmdb": 629176,
+    "genres": [
+     "Superhero",
+     "Thriller"
+    ]
+   },
+   "posterFrom": "wikipedia",
+   "poster": "film-samaritan.webp"
   }
  ],
  "franchises": [
@@ -23891,7 +23911,8 @@
       "film-babys-day-out",
       "film-13-hours-the-secret-soldiers-of-benghazi",
       "film-jeepers-creepers-2",
-      "film-thirteen-ghosts"
+      "film-thirteen-ghosts",
+      "film-samaritan"
      ]
     }
    ]
