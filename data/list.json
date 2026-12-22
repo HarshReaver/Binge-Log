@@ -22311,6 +22311,23 @@
     ]
    },
    "poster": "film-policegiri.webp"
+  },
+  {
+   "id": "film-sarbjit",
+   "title": "Sarbjit",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt5120640",
+    "name": "Sarbjit",
+    "year": 2016,
+    "released": "2016-05-20",
+    "tmdb": 393421,
+    "genres": [
+     "Drama"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -24241,7 +24258,8 @@
       "film-nanhe-jaisalmer",
       "film-dhanak",
       "film-kaalo",
-      "film-policegiri"
+      "film-policegiri",
+      "film-sarbjit"
      ]
     }
    ]
