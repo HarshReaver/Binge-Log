@@ -22293,6 +22293,23 @@
     ]
    },
    "poster": "film-childs-play-2.webp"
+  },
+  {
+   "id": "film-policegiri",
+   "title": "Policegiri",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt2861320",
+    "name": "Policegiri",
+    "year": 2013,
+    "released": "2013-07-04",
+    "tmdb": 206301,
+    "genres": [
+     "Crime"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -24222,7 +24239,8 @@
       "film-billu-barber",
       "film-nanhe-jaisalmer",
       "film-dhanak",
-      "film-kaalo"
+      "film-kaalo",
+      "film-policegiri"
      ]
     }
    ]
