@@ -22128,14 +22128,15 @@
    "info": {
     "src": "imdb",
     "id": "tt1230448",
-    "name": "Billu Barber",
+    "name": "Billu",
     "year": 2009,
     "released": "2009-02-12",
     "tmdb": 16345,
     "genres": [
      "Comedy"
     ]
-   }
+   },
+   "poster": "film-billu-barber.webp"
   }
  ],
  "franchises": [
