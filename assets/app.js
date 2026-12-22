@@ -401,8 +401,10 @@ function fillDetail(it) {
   if (info.format) facts.push(['Format', FORMATS[info.format] || info.format]);
   if (info.eps && it.kind !== 'movie') facts.push(['Episodes', String(info.eps)]);
   if (info.net) facts.push(['Network', info.net]);
-  if (info.released) facts.push(['Released', fmt(parts(info.released))]);
-  else if (info.year) facts.push([it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
+  // A day or a year still ahead (THE ONE PIECE, 2027) is due, not released. en-CA writes today as YYYY-MM-DD.
+  const due = (info.released || String(info.year || '')) > new Date().toLocaleDateString('en-CA');
+  if (info.released) facts.push([due ? 'Due' : 'Released', fmt(parts(info.released))]);
+  else if (info.year) facts.push([due ? 'Due' : it.kind === 'web' ? 'Premiered' : 'Released', String(info.year)]);
   if (info.genres && info.genres.length) facts.push(['Genres', info.genres.join(', ')]);
   if (it.mark) facts.push(['From', 'Harsh\'s childhood (green in his list)']);
   const links = infoLinks(info);
