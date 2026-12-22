@@ -22107,7 +22107,7 @@
    "info": {
     "src": "imdb",
     "id": "tt4172430",
-    "name": "13 Hours: The Secret Soldiers of Benghazi",
+    "name": "13 Hours",
     "year": 2016,
     "released": "2016-03-03",
     "tmdb": 300671,
@@ -22117,7 +22117,8 @@
      "Drama",
      "War"
     ]
-   }
+   },
+   "poster": "film-13-hours-the-secret-soldiers-of-benghazi.webp"
   }
  ],
  "franchises": [
