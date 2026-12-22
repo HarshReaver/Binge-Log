@@ -22137,6 +22137,24 @@
     ]
    },
    "poster": "film-billu-barber.webp"
+  },
+  {
+   "id": "film-zombieland-double-tap",
+   "title": "Zombieland: Double Tap",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1560220",
+    "name": "Zombieland: Double Tap",
+    "year": 2019,
+    "released": "2019-10-17",
+    "tmdb": 338967,
+    "genres": [
+     "Horror",
+     "Comedy"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -24363,7 +24381,8 @@
     {
      "name": "",
      "items": [
-      "film-zombieland"
+      "film-zombieland",
+      "film-zombieland-double-tap"
      ]
     }
    ]
