@@ -1,6 +1,6 @@
 # Binge Log: design direction
 
-Site: binge.harver.in. Harsh's watch list: anime series (dated since 2021), anime movies, movies, web series, his own franchise shelves, and a to-watch queue. Imported from his Word doc "original anime watchlist" on 1 Dec 2026; Movies, Franchises, export and import added 19 Dec 2026. He adds titles from the admin page (`/admin/`).
+Site: binge.harver.in. Harsh's watch list: anime series (dated since 2021), anime movies, movies, TV and web series, his own franchise shelves, and a to-watch queue. Imported from his Word doc "original anime watchlist" on 1 Dec 2026; Movies, Franchises, export and import added 19 Dec 2026. He adds titles from the admin page (`/admin/`).
 
 ## Design Read
 Reading this as: a personal media log that friends open on their phones to see what Harsh has watched and to suggest something, in a native media-library style with real posters, dial ENERGY 2 / RHYTHM 2 / MOTION 2.
@@ -35,7 +35,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 
 ## Dials
 - ENERGY 2: the posters bring the colour and the energy; the interface around them stays quiet so the artwork leads.
-- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Web series is grouped by origin, Franchises are grouped the same way, each one list in release order, To watch adds the random pick.
+- RHYTHM 2: every tab uses the same row, but each tab is shaped by its content: Anime series is a dated diary by year, Series is grouped by origin, Franchises are grouped the same way, each one list in release order, To watch adds the random pick.
 - MOTION 2: posters fade in as they load, rows and poster cards react to the pointer, dialogs rise in, and "Pick one for me" shuffles through posters for about a second before it settles. Behind the page, the poster of the title under the pointer (on phones, the one crossing the middle of the screen) shows blurred and dimmed and crossfades over 0.8 s; each section starts from its first title. Reduced motion turns all of it off, and the backdrop then stays on each section's first title.
 
 ## Decisions, one line each
@@ -60,6 +60,7 @@ Reading this as: a personal media log that friends open on their phones to see w
 - Social links (Harsh, 2 Dec 2026: every site of his carries them, as Marvel Timelines does): a row of round 44 px icon links in the footer for the GitHub source, LinkedIn, Instagram and email. The email address is assembled in app.js and page.js.
 - Movies (kind `film`: live-action and non-anime animated films): no tab of their own since 19 Dec 2026; they show inside franchises and in search. Anime films stay in Anime movies. The admin page saves a new movie only with a franchise.
 - Movies (the Franchises tab until 20 Dec 2026): groups as on Web series (Hollywood, Animated, Indian, Marvel, DC, Asian; empty ones hidden), the first open. Inside a group, one row per franchise, A to Z, that opens and closes like a year, with Posters and List. Inside that, one list in release order, with no sections (a franchise given more than one in admin would show each name as an h4). Always release order ("don't give watch order. just keep release order for movies", 20 Dec 2026), so the Sort menu hides on this tab; the order inside a shelf in admin no longer shows. The row says only how many movies it holds; a group heading gives its franchises and movies; the tab count is the movies. The admin's part for it, named Franchises until then, is Movies too ("rename franchises in admin to movies", 20 Dec 2026), and its jump links read #add, #movies, #import and #on-site.
+- Series (the Web series tab until 21 Dec 2026): "cartoons and sitcoms are part of series and not web". The page text says TV and web series; the address stays #web and the kind in the data stays `web`, so old links and saved lists keep working.
 - A title is stored once and a franchise points at its id. A movie sits in exactly one franchise and one section ("i don't want any movie to be repeated anywhere at all"); picking another place in the admin page moves it.
 - A link franchise (a row that opens another site) still works, inside its group; none is in use.
 - A To-watch title inside a franchise says "To watch" in both views, so a shelf never passes an unwatched title off as watched.

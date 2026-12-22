@@ -1,6 +1,6 @@
 // Shared by the public page (app.js) and the admin page (admin.js).
 export const M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Web series' };
+export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie', web: 'Series' };
 // Cartoons (Ben 10, Ultimate Spider-Man) sit apart from Animated (Arcane, Invincible): "i don't want animated and cartoons in one".
 // Kids' TV holds live-action childhood shows (M.A.D., Best of Luck Nikki, Takeshi's Castle), his pick over their origin groups (20 Dec 2026).
 // "can you name the list from other hollywood to something else" (20 Dec 2026): Hollywood, as the Movies group is named; Marvel (MCU) has its own.

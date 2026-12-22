@@ -1,6 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=9';
-import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=5';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=10';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=6';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -45,7 +45,7 @@ const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
   movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['release', 'Release order'], ['az', 'A to Z']] }, // always by series
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
-  // Franchises: shelves in groups like Web series, A to Z inside each group, titles in release order. Movies live only here:
+  // Franchises: shelves in groups like Series, A to Z inside each group, titles in release order. Movies live only here:
   // no Movies tab, since he does not log standalone films (Harsh, 19 Dec 2026). No progress counts: a list, not a course.
   // Release order only: "don't give watch order. just keep release order for movies" (Harsh, 20 Dec 2026). With one order the menu hides.
   franchises: { has: it => frOf.has(it.id), unit: 'movies', sorts: [['release', 'Release order']] },
@@ -175,7 +175,7 @@ function render() {
       html += section(k, k, list, { open: n === 0, unit, key });
     });
   } else if (t === 'franchises') {
-    // Groups like the Web series tab, each franchise a row of its own, A to Z inside a group so it is quick to find.
+    // Groups like the Series tab, each franchise a row of its own, A to Z inside a group so it is quick to find.
     grouped = true; current = [];
     let first = true;
     Object.keys(FR_GROUPS).forEach(g => {
@@ -240,7 +240,7 @@ function render() {
   } else if ((t === 'next' && s === 'list') || (t === 'ongoing' && s === 'recent')) {
     grouped = true; current = [];
     const recent = (a, b) => (b.to || b.from || '').localeCompare(a.to || a.from || '') || b.i - a.i; // last watched first
-    [['anime', 'Anime series', 'series'], ['movie', 'Anime movies', 'movies'], ['film', 'Movies', 'movies'], ['web', 'Web series', 'series']].forEach(([k, label, u]) => {
+    [['anime', 'Anime series', 'series'], ['movie', 'Anime movies', 'movies'], ['film', 'Movies', 'movies'], ['web', 'Series', 'series']].forEach(([k, label, u]) => {
       const list = arr.filter(x => x.kind === k);
       if (t === 'ongoing') list.sort(recent);
       if (!list.length) return;
@@ -571,7 +571,7 @@ load();
 
 /* ---------- export: copy the list into another site (formats in exporters.js) ---------- */
 const xp = $('[data-xp]'), xf = $('[data-xp-form]'), xsum = $('[data-xp-sum]'), xgo = $('[data-xp-go]');
-const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', web: 'Web series', franchises: 'Movies', ongoing: 'Ongoing', next: 'To watch' };
+const TAB_NAME = { anime: 'Anime series', movies: 'Anime movies', web: 'Series', franchises: 'Movies', ongoing: 'Ongoing', next: 'To watch' };
 $('[data-xp-fmts]').innerHTML = Object.entries(XFORMATS).map(([k, f], n) => `<label class="xp-opt"><input type="radio" name="fmt" value="${k}"${n ? '' : ' checked'}><span><b>${esc(f.label)}</b><small>${esc(f.where)}</small></span></label>`).join('');
 // "Pick franchises or titles" (Harsh, 19 Dec 2026): tick whole franchises, or open one and tick single titles.
 const picked = new Set(), xpPick = $('[data-xp-pick]'), xpTree = $('[data-xp-tree]');

@@ -2,7 +2,7 @@
 // importing site's own documentation, checked on 19 Dec 2026 (DESIGN.md lists the sources):
 // Letterboxd's import CSV, Simkl's import CSV, and the MyAnimeList XML layout that MyAnimeList exports
 // and that MyAnimeList, AniList, Kitsu and Simkl import.
-import { KIND, STATUS } from './shared.js?v=9';
+import { KIND, STATUS } from './shared.js?v=10';
 
 const cell = v => { const s = v == null ? '' : String(v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
 // Letterboxd and Simkl read plain UTF-8; only the spreadsheet copy starts with a byte-order mark, so Excel shows accents right.
@@ -34,7 +34,7 @@ export function build(fmt, items, opt = {}) {
   const f = FORMATS[fmt], plan = !!opt.plan, left = [];
   let list = items.filter(it => f.kinds.includes(it.kind));
   // Say what the format cannot hold, now that one franchise can mix movies and series (the MCU)
-  const off = {}, word = { anime: 'anime series', movie: 'anime movie', film: 'movie', web: 'web series' };
+  const off = {}, word = { anime: 'anime series', movie: 'anime movie', film: 'movie', web: 'series' };
   items.forEach(it => { if (!f.kinds.includes(it.kind)) off[it.kind] = (off[it.kind] || 0) + 1; });
   const offs = Object.entries(off).map(([k, n]) => `${n} ${word[k]}${n > 1 && /movie$/.test(word[k]) ? 's' : ''}`);
   if (offs.length) left.push(`${offs.join(', ')}, which ${f.label} does not take`);

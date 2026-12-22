@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <link rel="stylesheet" href="/assets/style.css?v=8">
 <link rel="stylesheet" href="/assets/admin.css?v=6">
-<script type="module" src="/assets/admin.js?v=15"></script>
+<script type="module" src="/assets/admin.js?v=16"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -60,7 +60,7 @@
       <label><input type="radio" name="kind" value="anime" checked><span>Anime series</span></label>
       <label><input type="radio" name="kind" value="movie"><span>Anime movie</span></label>
       <label><input type="radio" name="kind" value="film"><span>Movie</span></label>
-      <label><input type="radio" name="kind" value="web"><span>Web series</span></label>
+      <label><input type="radio" name="kind" value="web"><span>Series</span></label>
     </fieldset>
     <fieldset class="seg"><legend>Status</legend>
       <label><input type="radio" name="status" value="watched" checked><span>Watched</span></label>
@@ -69,7 +69,7 @@
       <label><input type="radio" name="status" value="next"><span>To watch</span></label>
       <p class="help seg-help">Ongoing: you have watched everything out so far and more is coming (a new season or film).</p>
     </fieldset>
-    <div class="field" data-groupbox hidden><label for="f-group">Web series group</label><select id="f-group" name="group"></select></div>
+    <div class="field" data-groupbox hidden><label for="f-group">Series group</label><select id="f-group" name="group"></select></div>
     <div class="field" data-seriesbox hidden><label for="f-series">Series</label><input id="f-series" name="series" list="f-series-list" autocomplete="off" spellcheck="false" maxlength="60" aria-describedby="f-series-help"><datalist id="f-series-list"></datalist><p class="help" id="f-series-help">Movies of one anime, such as Naruto, share a section on the site once two of them are in the list. Leave it empty for a one-off.</p></div>
     <div class="field"><label for="f-title">Title</label>
       <div class="adm-title"><div class="combo"><input id="f-title" name="title" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="f-sugg" autocomplete="off" spellcheck="false" aria-describedby="f-title-help f-title-err f-dupe" required>
@@ -98,7 +98,7 @@
 
   <section class="adm-card adm-fr" aria-labelledby="movies">
     <h2 id="movies">Movies</h2>
-    <p class="help">Your own shelves, shown on the site's Movies tab. Each sits in a group (Marvel, DC, Animated, Hollywood and so on, like the Web series groups); on the site every group lists its franchises A to Z. Split a franchise into sections and put in any titles from any tab. A title can sit in several. The site lists each section's movies in release order, whatever the order here. Movies show on the site only inside a franchise.</p>
+    <p class="help">Your own shelves, shown on the site's Movies tab. Each sits in a group (Marvel, DC, Animated, Hollywood and so on, like the Series groups); on the site every group lists its franchises A to Z. Split a franchise into sections and put in any titles from any tab. A title can sit in several. The site lists each section's movies in release order, whatever the order here. Movies show on the site only inside a franchise.</p>
     <div class="adm-fr-pick"><label class="sel"><span>Edit</span><select data-fr-pick aria-label="Franchise to edit"></select></label><button class="btn" type="button" data-fr-new>New franchise</button></div>
     <div class="adm-fr-ed" data-fr-ed hidden>
       <div class="field"><label for="fr-name">Name</label><input id="fr-name" data-fr-name maxlength="80" autocomplete="off" aria-describedby="fr-name-err"><p class="err" id="fr-name-err" hidden>Name the franchise.</p></div>
@@ -140,7 +140,7 @@
   <section class="adm-list" aria-labelledby="on-site">
     <div class="adm-list-top"><h2 id="on-site">On the site <span class="c" data-total></span></h2>
       <div class="adm-filters"><input type="search" data-lq placeholder="Find a title" aria-label="Find a title on the site">
-        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Web series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
+        <select data-lf aria-label="Show"><option value="all">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Series</option><option value="next">To watch</option><option value="ongoing">Ongoing</option><option value="watching">Watching now</option><option value="noposter">No poster</option></select></div></div>
     <p class="form-status" role="status" aria-live="polite" data-list-status></p>
     <ul class="adm-rows" data-rows></ul>
     <p class="state" data-rows-state hidden></p>
@@ -158,7 +158,7 @@
 <dialog class="adm-confirm adm-pickt" data-pickt aria-labelledby="pt-h">
   <h2 id="pt-h" data-pt-h>Add titles</h2>
   <div class="adm-filters"><input type="search" data-pt-q placeholder="Find a title" aria-label="Find a title">
-    <select data-pt-k aria-label="Show"><option value="">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Web series</option></select></div>
+    <select data-pt-k aria-label="Show"><option value="">Everything</option><option value="anime">Anime series</option><option value="movie">Anime movies</option><option value="film">Movies</option><option value="web">Series</option></select></div>
   <ul class="pt-rows" data-pt-rows></ul>
   <div class="fb-actions"><button class="btn btn-main" type="button" data-pt-ok>Add</button><button class="btn" type="button" data-pt-no>Cancel</button></div>
 </dialog>

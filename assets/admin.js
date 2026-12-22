@@ -2,7 +2,7 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=9';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=10';
 import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=3';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
@@ -220,7 +220,7 @@ async function start() {
 
 /* ---------- the form ---------- */
 const F = form.elements;
-// Web series groups come from GROUPS, as the franchise groups come from FR_GROUPS, so a new one (Cartoons, 20 Dec 2026) reaches this list:
+// Series groups come from GROUPS, as the franchise groups come from FR_GROUPS, so a new one (Cartoons, 20 Dec 2026) reaches this list:
 // a group missing here would make a save move the series to the first option. Indian stays the default for a new series.
 F.group.innerHTML = Object.entries(GROUPS).map(([k, v]) => `<option value="${k}"${k === 'indian' ? ' selected' : ''}>${esc(v)}</option>`).join('');
 function setPrec(sel, input) {
@@ -320,7 +320,7 @@ function listName(x) {
   if (x.status === 'next') return 'To watch';
   if (x.status === 'watching') return 'Watching now';
   if (x.status === 'ongoing') return 'Ongoing';
-  return { anime: 'Anime series', movie: 'Anime movies', film: 'Movies', web: 'Web series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
+  return { anime: 'Anime series', movie: 'Anime movies', film: 'Movies', web: 'Series' }[x.kind] + (when(x) ? ', ' + when(x) : '');
 }
 const describe = x => `"${x.title}" (${listName(x)})`;
 const dupeNote = $('#f-dupe');
@@ -1024,7 +1024,7 @@ function imRow(c, i) {
   if (c.match) return `<li class="im-row">${pic}<span><span class="t">${t}</span><span class="sub">${esc(meta)}. On Binge Log as ${esc(describe(c.match))}</span></span></li>`;
   return `<li class="im-row"><label class="im-main"><input type="checkbox" data-i="${i}"${c.tick ? ' checked' : ''}>${pic}<span><span class="t">${t}</span><span class="sub">${esc(meta)}</span></span></label>`
     + `<span class="im-sel"><select data-i="${i}" data-k="status" aria-label="Status for ${t}">${ST.map(([v, l]) => `<option value="${v}"${c.status === v ? ' selected' : ''}>${l}</option>`).join('')}</select>`
-    + (c.kind === 'web' ? `<select data-i="${i}" data-k="group" aria-label="Web series group for ${t}">${Object.entries(GROUPS).map(([v, l]) => `<option value="${v}"${c.group === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` : '') + '</span></li>';
+    + (c.kind === 'web' ? `<select data-i="${i}" data-k="group" aria-label="Series group for ${t}">${Object.entries(GROUPS).map(([v, l]) => `<option value="${v}"${c.group === v ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>` : '') + '</span></li>';
 }
 function imCount() { const n = imCands.filter(c => !c.match && c.tick).length, b = $('[data-im-add]'); b.textContent = n ? `Add ${n} title${n > 1 ? 's' : ''}` : 'Add ticked titles'; b.disabled = !n; }
 function showImport(cands, frs) {
