@@ -1532,8 +1532,9 @@
    "id": "anime-baki-dou",
    "title": "Baki-Dou",
    "kind": "anime",
-   "status": "ongoing",
+   "status": "watched",
    "from": "2026-02-27",
+   "to": "2026-06-20",
    "poster": "anime-baki-dou.webp",
    "info": {
     "src": "anilist",
@@ -1541,7 +1542,7 @@
     "mal": 58573,
     "name": "BAKI-DOU: The Invincible Samurai",
     "format": "ONA",
-    "eps": 13,
+    "eps": 25,
     "year": 2026,
     "genres": [
      "Action",
@@ -4004,25 +4005,21 @@
    }
   },
   {
-   "id": "next-anime-one-piece",
-   "title": "One Piece",
+   "id": "next-anime-the-one-piece",
+   "title": "THE ONE PIECE",
    "kind": "anime",
    "status": "next",
-   "poster": "next-anime-one-piece.webp",
+   "poster": "next-anime-the-one-piece.webp",
    "info": {
     "src": "anilist",
-    "id": 21,
-    "mal": 21,
-    "name": "ONE PIECE",
-    "format": "TV",
-    "eps": null,
-    "year": 1999,
+    "id": 171630,
+    "mal": 57557,
+    "name": "THE ONE PIECE",
+    "format": "ONA",
+    "eps": 7,
+    "year": 2027,
     "genres": [
-     "Action",
-     "Adventure",
-     "Comedy",
-     "Drama",
-     "Fantasy"
+     "Adventure"
     ]
    }
   },
@@ -16450,7 +16447,8 @@
     "id": "tt9495690",
     "name": "Pagalpanti",
     "year": 2019,
-    "released": "2019-11-08",
+    "released": "2019-11-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 649487,
     "genres": [
      "Action",
@@ -22091,6 +22089,7 @@
     "name": "Motichoor Chaknachoor",
     "year": 2019,
     "released": "2019-11-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 643438,
     "genres": [
      "Comedy",
@@ -22156,6 +22155,144 @@
     ]
    },
    "poster": "film-zombieland-double-tap.webp"
+  },
+  {
+   "id": "web-mickey-and-the-roadster-racers",
+   "title": "Mickey and the Roadster Racers",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-mickey-and-the-roadster-racers.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 23401,
+    "name": "Mickey Mouse: Mixed-Up Adventures",
+    "year": 2017,
+    "net": "DisneyNOW",
+    "genres": [
+     "Action",
+     "Adventure",
+     "Children"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "film-nanhe-jaisalmer",
+   "title": "Nanhe Jaisalmer",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0845494",
+    "name": "Nanhe Jaisalmer: A Dream Come True",
+    "year": 2007,
+    "released": "2007-09-14",
+    "releasedFrom": "wikipedia",
+    "tmdb": 205032,
+    "genres": [
+     "Comedy"
+    ]
+   },
+   "poster": "film-nanhe-jaisalmer.webp"
+  },
+  {
+   "id": "film-dhanak",
+   "title": "Dhanak",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4088588",
+    "name": "Rainbow",
+    "year": 2015,
+    "released": "2015-02-08",
+    "releasedFrom": "wikipedia",
+    "tmdb": 320873,
+    "genres": [
+     "Family"
+    ]
+   },
+   "poster": "film-dhanak.webp"
+  },
+  {
+   "id": "film-kaalo",
+   "title": "Kaalo",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1808221",
+    "name": "Kaalo",
+    "year": 2010,
+    "released": "2010-12-17",
+    "tmdb": 115905,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "poster": "film-kaalo.webp"
+  },
+  {
+   "id": "film-jeepers-creepers-2",
+   "title": "Jeepers Creepers 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0301470",
+    "name": "Jeepers Creepers 2",
+    "year": 2003,
+    "released": "2003-08-29",
+    "releasedFrom": "wikipedia",
+    "tmdb": 11351,
+    "genres": [
+     "Horror",
+     "Monster"
+    ]
+   },
+   "poster": "film-jeepers-creepers-2.webp"
+  },
+  {
+   "id": "film-childs-play",
+   "title": "Child's Play",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0094862",
+    "name": "Child's Play",
+    "year": 1988,
+    "released": "1988-11-09",
+    "releasedFrom": "wikipedia",
+    "tmdb": 10585,
+    "genres": [
+     "Horror",
+     "Mystery"
+    ]
+   },
+   "poster": "film-childs-play.webp"
+  },
+  {
+   "id": "film-childs-play-2",
+   "title": "Child's Play 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0099253",
+    "name": "Child's Play 2",
+    "year": 1990,
+    "released": "1990-11-09",
+    "releasedFrom": "wikipedia",
+    "tmdb": 11186,
+    "genres": [
+     "Horror",
+     "Comedy",
+     "Thriller"
+    ]
+   },
+   "poster": "film-childs-play-2.webp"
   }
  ],
  "franchises": [
@@ -23642,7 +23779,6 @@
       "film-i-am-legend",
       "film-hancock",
       "film-aliens-in-the-attic",
-      "film-zombieland",
       "film-saw-vi",
       "film-2012",
       "film-inception",
@@ -23698,7 +23834,8 @@
       "film-the-odyssey",
       "film-resident-evil",
       "film-babys-day-out",
-      "film-13-hours-the-secret-soldiers-of-benghazi"
+      "film-13-hours-the-secret-soldiers-of-benghazi",
+      "film-jeepers-creepers-2"
      ]
     }
    ]
@@ -24082,7 +24219,10 @@
       "film-the-real-jackpot",
       "film-ramaiya-vastavaiya",
       "film-motichoor-chaknachoor",
-      "film-billu-barber"
+      "film-billu-barber",
+      "film-nanhe-jaisalmer",
+      "film-dhanak",
+      "film-kaalo"
      ]
     }
    ]
@@ -24384,6 +24524,20 @@
      "items": [
       "film-zombieland",
       "film-zombieland-double-tap"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "childs-play",
+   "name": "Child's Play",
+   "group": "hollywood",
+   "sections": [
+    {
+     "name": "",
+     "items": [
+      "film-childs-play",
+      "film-childs-play-2"
      ]
     }
    ]
