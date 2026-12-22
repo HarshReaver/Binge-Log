@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -22098,6 +22098,26 @@
     ]
    },
    "poster": "film-motichoor-chaknachoor.webp"
+  },
+  {
+   "id": "film-13-hours-the-secret-soldiers-of-benghazi",
+   "title": "13 Hours: The Secret Soldiers of Benghazi",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt4172430",
+    "name": "13 Hours: The Secret Soldiers of Benghazi",
+    "year": 2016,
+    "released": "2016-03-03",
+    "tmdb": 300671,
+    "genres": [
+     "Action",
+     "Thriller",
+     "Drama",
+     "War"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -23639,7 +23659,8 @@
       "film-backrooms",
       "film-the-odyssey",
       "film-resident-evil",
-      "film-babys-day-out"
+      "film-babys-day-out",
+      "film-13-hours-the-secret-soldiers-of-benghazi"
      ]
     }
    ]
