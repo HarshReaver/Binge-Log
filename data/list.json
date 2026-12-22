@@ -22329,6 +22329,25 @@
     ]
    },
    "poster": "film-sarbjit.webp"
+  },
+  {
+   "id": "film-thirteen-ghosts",
+   "title": "Thirteen Ghosts",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0245674",
+    "name": "Thirteen Ghosts",
+    "year": 2001,
+    "released": "2001-10-26",
+    "tmdb": 9378,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "posterFrom": "wikipedia",
+   "poster": "film-thirteen-ghosts.webp"
   }
  ],
  "franchises": [
@@ -23871,7 +23890,8 @@
       "film-resident-evil",
       "film-babys-day-out",
       "film-13-hours-the-secret-soldiers-of-benghazi",
-      "film-jeepers-creepers-2"
+      "film-jeepers-creepers-2",
+      "film-thirteen-ghosts"
      ]
     }
    ]
