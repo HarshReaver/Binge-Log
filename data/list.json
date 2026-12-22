@@ -23075,6 +23075,20 @@
     ]
    },
    "poster": "film-dragonball-evolution.webp"
+  },
+  {
+   "id": "film-o-m-operation-mole",
+   "title": "O.M: Operation Mole",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt34515768",
+    "name": "O.M: Operation Mole",
+    "year": 2026,
+    "tmdb": 1384528,
+    "genres": []
+   }
   }
  ],
  "franchises": [
@@ -25011,7 +25025,8 @@
       "film-kaalo",
       "film-policegiri",
       "film-sarbjit",
-      "film-motichoor-chaknachoor"
+      "film-motichoor-chaknachoor",
+      "film-o-m-operation-mole"
      ]
     }
    ]
