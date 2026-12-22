@@ -2,7 +2,7 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=10';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=11';
 import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=3';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
@@ -737,6 +737,10 @@ function frPlaces(id) {
   }));
   return out;
 }
+function noShelf(ids) { // of these titles, the movies left in no franchise: the site shows those only in search
+  const on = new Set((data.franchises || []).flatMap(frIds)), l = ids.map(itemById).filter(x => x && x.kind === 'film' && !on.has(x.id));
+  return l.length ? ` ${l.length === 1 ? `"${l[0].title}" is` : `${l.length} movies are`} in no franchise now: the site shows ${l.length === 1 ? 'it' : 'them'} only in search until you put ${l.length === 1 ? 'it' : 'them'} in one.` : '';
+}
 function frHelp(id) {
   const inn = id ? frPlaces(id) : [];
   $('[data-fr-help]').textContent = inn.length ? 'In ' + inn.join(', ') + '. Picking another place moves it there: a movie sits in one place only.' : 'Picking one adds the title to the end of that section. Change its place under Movies.';
@@ -767,7 +771,7 @@ function renderFrPick() {
 }
 function openFr(id) { // the franchise with this id, else the first one
   const list = data.franchises || [], f = list.find(x => x.id === id) || list[0];
-  fe = f ? Object.assign(JSON.parse(JSON.stringify(f)), { pos: list.indexOf(f) }) : null;
+  fe = f ? Object.assign(JSON.parse(JSON.stringify(f)), { pos: list.indexOf(f), had: frIds(f) }) : null;
   feDirty = false; say(frStatus, '');
   frEd.hidden = !fe;
   if (fe) { fillFeTop(); renderSecs(); }
@@ -845,7 +849,7 @@ frSecs.addEventListener('click', async e => {
     renderSecs(`.fe-sec[data-path="${path}.${s.sections.length - 1}"] .fe-name`);
   } else if (a === 'sec-del') {
     const s = secAt(fe, path), ids = []; eachSec([s], x => ids.push(...(x.items || [])));
-    if (ids.length && await ask(`Delete ${s.name ? '"' + s.name + '"' : 'this section'}?`, `Its ${ids.length} title${ids.length > 1 ? 's leave' : ' leaves'} this franchise and stay${ids.length > 1 ? '' : 's'} on Binge Log.`, [['del', 'Delete it', true], ['cancel', 'Keep it']]) !== 'del') return;
+    if (ids.length && await ask(`Delete ${s.name ? '"' + s.name + '"' : 'this section'}?`, `Its ${ids.length} title${ids.length > 1 ? 's leave' : ' leaves'} this franchise. The site shows a movie only in search until you put it in another one.`, [['del', 'Delete it', true], ['cancel', 'Keep it']]) !== 'del') return;
     const [arr, i] = sibArr(path); arr.splice(i, 1); dirty(); renderSecs();
     $('[data-fr-addsec]').focus();
   } else if (a === 'add') openPick(path);
@@ -867,7 +871,7 @@ frPick.addEventListener('change', async () => {
 });
 $('[data-fr-new]').addEventListener('click', async () => {
   if (!(await leaveFe())) return;
-  fe = { id: '', name: '', group: '', sections: [{ name: '', items: [] }], isNew: true, pos: (data.franchises || []).length };
+  fe = { id: '', name: '', group: '', sections: [{ name: '', items: [] }], isNew: true, pos: (data.franchises || []).length, had: [] };
   feDirty = false; frEd.hidden = false; fillFeTop(); renderSecs(); renderFrPick(); say(frStatus, '');
   $('[data-fr-name]').focus();
 });
@@ -897,7 +901,8 @@ $('[data-fr-save]').addEventListener('click', async () => {
   nameEl.setAttribute('aria-invalid', String(r.field === 'name')); $('#fr-name-err').hidden = r.field !== 'name';
   $('[data-fr-group]').setAttribute('aria-invalid', String(r.field === 'group')); $('#fr-group-err').hidden = r.field !== 'group';
   if (r.err) { say(frStatus, r.err, 'bad'); if (r.field) $({ name: '[data-fr-name]', group: '[data-fr-group]', link: '[data-fr-link]' }[r.field]).focus(); return; }
-  const f = r.f, wasNew = fe.isNew, pos = fe.pos;
+  const f = r.f, wasNew = fe.isNew, pos = fe.pos, had = new Set(fe.had);
+  let moved = [];
   if (wasNew) { const base = slug(f.name) || 'franchise'; let id = base, n = 2; while ((data.franchises || []).some(x => x.id === id)) id = `${base}-${n++}`; f.id = id; }
   btn.disabled = true; say(frStatus, 'Saving to GitHub...');
   try {
@@ -906,33 +911,42 @@ $('[data-fr-save]').addEventListener('click', async () => {
       const i = list.franchises.findIndex(x => x.id === f.id);
       if (wasNew && i !== -1) throw new Error('A franchise with this name was just added from somewhere else. Reload the page.');
       if (!wasNew && i === -1) throw new Error('This franchise was deleted from somewhere else. Reload the page.');
-      if (i !== -1) list.franchises.splice(i, 1);
-      const ok = new Set(list.items.map(x => x.id));
-      eachSec(f.sections, s => { s.items = s.items.filter(id => ok.has(id)); });
+      const was = i === -1 ? null : list.franchises.splice(i, 1)[0];
+      // One place per movie, as in the title form: a title added here leaves its old shelf. One that was here when this was opened,
+      // and has since been put on another shelf, stays on that one.
+      const ok = new Set(list.items.map(x => x.id)), elsewhere = new Set(list.franchises.flatMap(frIds)), mine = new Set(frIds(f));
+      eachSec(f.sections, s => { s.items = s.items.filter(id => ok.has(id) && !(had.has(id) && elsewhere.has(id))); });
+      // And one put on this shelf from somewhere else since then (the title form, another tab, a push) is kept: in its own section, else the first.
+      if (was && f.sections) eachSec(was.sections, s => (s.items || []).filter(id => ok.has(id) && !had.has(id) && !mine.has(id)).forEach(id => {
+        let to = f.sections[0]; eachSec(f.sections, x => { if (x.name === s.name) to = x; }); to.items.push(id);
+      }));
+      moved = frIds(f).filter(id => elsewhere.has(id));
+      moved.forEach(id => dropFromFranchises(list, id));
       list.franchises.splice(Math.min(pos, list.franchises.length), 0, f);
       return [];
     });
     feDirty = false; openFr(f.id); renderRows(); fillFrSelect();
-    say(frStatus, `Saved "${f.name}". binge.harver.in shows it in about a minute.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+    say(frStatus, `Saved "${f.name}".${moved.length ? ` ${moved.length === 1 ? `"${itemById(moved[0]).title}"` : `${moved.length} titles`} moved here from ${moved.length === 1 ? 'its' : 'their'} old shelf.` : ''}${noShelf([...had])} binge.harver.in shows it in about a minute.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
   } catch (err) { say(frStatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
   btn.disabled = false;
 });
 $('[data-fr-del]').addEventListener('click', async () => {
-  const { id, name } = fe;
-  if (await ask(`Delete the franchise "${name}"?`, 'Only the shelf goes: every title in it stays on Binge Log. GitHub keeps the old version in the repository history.', [['del', 'Delete franchise', true], ['cancel', 'Keep it']]) !== 'del') return;
+  const { id, name, had } = fe;
+  if (await ask(`Delete the franchise "${name}"?`, 'Only the shelf goes, not its titles. But the site shows a movie only in search until you put it in another franchise. GitHub keeps the old version in the repository history.', [['del', 'Delete franchise', true], ['cancel', 'Keep it']]) !== 'del') return;
   say(frStatus, 'Deleting...');
   try {
     const sha = await save(`Delete franchise: ${name}`, list => { list.franchises = (list.franchises || []).filter(x => x.id !== id); return []; });
     feDirty = false; openFr(null); fillFrSelect(); frPick.focus();
-    say(frStatus, `Deleted the franchise "${name}". Its titles are still on the site.`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
+    say(frStatus, `Deleted the franchise "${name}".${noShelf(had)}`, 'good', API === 'https://api.github.com' ? commitUrl(sha) : '');
   } catch (err) { say(frStatus, err.status !== undefined ? explain(err) : err.message, 'bad'); }
 });
 
 /* ---------- add titles to a franchise section ---------- */
 const ptDlg = $('[data-pickt]'), ptRows = $('[data-pt-rows]'), ptQ = $('[data-pt-q]'), ptK = $('[data-pt-k]');
-let ptPath = null, ptSel = new Set();
+let ptPath = null, ptSel = new Set(), ptAt = new Map(); // ptAt: the other franchise each title is in now
 function openPick(path) {
   ptPath = path; ptSel = new Set();
+  ptAt = new Map((data.franchises || []).filter(f => f.id !== fe.id).flatMap(f => frIds(f).map(id => [id, `${FR_GROUPS[frGroup(f)]} › ${f.name}`])));
   const s = secAt(fe, path);
   $('[data-pt-h]').textContent = `Add titles to "${s.name || fe.name.trim() || 'the new franchise'}"`;
   ptQ.value = ''; ptK.value = ''; renderPick(); ptDlg.showModal(); ptQ.focus();
@@ -944,7 +958,7 @@ function renderPick() {
   const list = data.items.filter(x => (!k || x.kind === k) && words.every(w => fold(x.title + ' ' + ((x.info && x.info.name) || '')).includes(w)))
     .sort((a, b) => sortKey(a.title).localeCompare(sortKey(b.title)));
   ptRows.innerHTML = list.map(x => {
-    const on = here.has(x.id), note = on ? 'already here' : inFr.has(x.id) ? 'in another section' : '';
+    const on = here.has(x.id), note = on ? 'already here' : inFr.has(x.id) ? 'in another section, moves here' : ptAt.has(x.id) ? `in ${ptAt.get(x.id)}, moves here` : '';
     return `<li><label class="pt-row"><input type="checkbox" value="${esc(x.id)}"${on || ptSel.has(x.id) ? ' checked' : ''}${on ? ' disabled' : ''}><span><span class="t">${esc(x.title)}</span><span class="sub">${esc([KIND[x.kind], relYear(x), note].filter(Boolean).join(' · '))}</span></span></label></li>`;
   }).join('') || '<li class="state">Nothing matches.</li>';
   ptCount();
@@ -955,8 +969,8 @@ ptRows.addEventListener('change', e => { const c = e.target; if (c.type !== 'che
 $('[data-pt-no]').addEventListener('click', () => ptDlg.close());
 ptDlg.addEventListener('click', e => { if (e.target === ptDlg) ptDlg.close(); });
 $('[data-pt-ok]').addEventListener('click', () => {
-  const s = secAt(fe, ptPath); s.items = s.items || [];
-  ptSel.forEach(id => { if (!s.items.includes(id)) s.items.push(id); });
+  eachSec(fe.sections, s => { s.items = (s.items || []).filter(id => !ptSel.has(id)); }); // one place inside a franchise too
+  secAt(fe, ptPath).items.push(...ptSel);
   ptDlg.close(); dirty(); renderSecs(`.fe-sec[data-path="${ptPath}"] > .fe-add`);
 });
 
@@ -1047,7 +1061,7 @@ function showImport(cands, frs) {
   $('[data-im-dupesum]').textContent = `Already on Binge Log (${dups})`;
   $('[data-im-dupes]').innerHTML = imCands.map((c, i) => c.match ? imRow(c, i) : '').join('');
   $('[data-im-frbox]').hidden = !imFrs.length;
-  $('[data-im-frtext]').textContent = `Also add its ${imFrs.length} franchise${imFrs.length > 1 ? 's' : ''}, with the titles that end up on Binge Log (a name you already use is skipped)`;
+  $('[data-im-frtext]').textContent = `Also add its ${imFrs.length} franchise${imFrs.length > 1 ? 's' : ''}, with the titles that end up on Binge Log (a name you already use is skipped, and a movie already in a franchise stays there)`;
   $('[data-im-setall]').value = '';
   imOut.hidden = false; imCount();
   const inFr = new Set(imFrs.flatMap(f => (f && f.sections ? frIds(f) : []))), loose = imCands.filter(c => !c.match && c.kind === 'film' && !inFr.has(c.id)).length;
@@ -1117,9 +1131,9 @@ $('[data-im-add]').addEventListener('click', async () => {
       addedFr = 0;
       if (frs.length) {
         list.franchises = list.franchises || [];
-        const ok = new Set(list.items.map(x => x.id));
+        const ok = new Set(list.items.map(x => x.id)), placed = new Set(list.franchises.flatMap(frIds)); // one place per movie: a title that has a shelf keeps it
         const map = secs => (Array.isArray(secs) ? secs : []).map(s => {
-          const o = { name: String((s && s.name) || '').slice(0, 80), items: ((s && Array.isArray(s.items)) ? s.items : []).map(id => idMap.get(id)).filter(id => id && ok.has(id)) };
+          const o = { name: String((s && s.name) || '').slice(0, 80), items: ((s && Array.isArray(s.items)) ? s.items : []).map(id => idMap.get(id)).filter(id => id && ok.has(id) && !placed.has(id) && placed.add(id)) };
           const sub = map(s && s.sections); if (sub.length) o.sections = sub; return o;
         }).filter(s => s.items.length || s.sections);
         frs.forEach(f => {

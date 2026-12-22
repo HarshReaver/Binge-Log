@@ -225,11 +225,11 @@ dialog::backdrop { background: var(--dim); }
   .when { grid-column: 3; grid-row: 2; text-align: left; white-space: normal; align-self: start; }
   .row.nodate .when { grid-column: 2; }
   .when small { display: inline; margin-left: 6px; }
-  /* Smaller posters on phones: four to a row on most phones, three on the smallest (Harsh, 19 Dec 2026: "the movies poster should be smaller for phones, so that few posters doesn't fill the entire page"). */
-  .grid { grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 14px 8px; }
+  /* Three posters to a row on every phone. Four, from his "smaller for phones" of 19 Dec 2026, came out "too small to see" (Harsh, 23 Dec 2026). */
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 8px; }
   .card, .card .poster { border-radius: 6px; }
   .card .ph { font-size: 24px; }
-  .card .ct { font-size: 12.5px; margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .ct { font-size: 12.5px; margin-top: 6px; overflow-wrap: anywhere; } /* never cut: two lines hid which JoJo or Doraemon it was */
   .card .cw { font-size: 12px; }
   .bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .sel span { display: none; }

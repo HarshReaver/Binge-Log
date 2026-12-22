@@ -48,4 +48,4 @@ Then open `http://localhost:8772/admin/?api=http://127.0.0.1:8771` and connect w
 
 ## Credits
 
-Posters and details: [AniList](https://anilist.co), [TVmaze](https://www.tvmaze.com) (TVmaze data is CC BY-SA), [IMDb](https://www.imdb.com), [Wikidata](https://www.wikidata.org) (CC0) and Wikipedia. Titles and posters belong to their owners. Not affiliated with any studio, publisher or streaming service.
+Posters and details: [AniList](https://anilist.co), [TVmaze](https://www.tvmaze.com) (TVmaze data is CC BY-SA), [IMDb](https://www.imdb.com), [Wikidata](https://www.wikidata.org) (CC0) and Wikipedia; some posters from [TMDB](https://www.themoviedb.org) and [TheTVDB](https://www.thetvdb.com). Titles and posters belong to their owners. Not affiliated with any studio, publisher or streaming service.

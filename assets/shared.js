@@ -4,7 +4,8 @@ export const KIND = { anime: 'Anime series', movie: 'Anime movie', film: 'Movie'
 // Cartoons (Ben 10, Ultimate Spider-Man) sit apart from Animated (Arcane, Invincible): "i don't want animated and cartoons in one".
 // Kids' TV holds live-action childhood shows (M.A.D., Best of Luck Nikki, Takeshi's Castle), his pick over their origin groups (20 Dec 2026).
 // "can you name the list from other hollywood to something else" (20 Dec 2026): Hollywood, as the Movies group is named; Marvel (MCU) has its own.
-export const GROUPS = { hollywood: 'Hollywood', animated: 'Animated', cartoons: 'Cartoons', kids: "Kids' TV", indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
+// Discovery and Nat Geo (23 Dec 2026): the factual shows, apart from the drama and comedy series.
+export const GROUPS = { hollywood: 'Hollywood', animated: 'Animated', cartoons: 'Cartoons', kids: "Kids' TV", factual: 'Discovery and Nat Geo', indian: 'Indian', mcu: 'Marvel (MCU)', asian: 'Asian originals' };
 export const STATUS = { watched: 'Watched', ongoing: 'Ongoing', watching: 'Watching now', next: 'To watch' };
 export const FORMATS = { TV: 'TV series', TV_SHORT: 'TV shorts', MOVIE: 'Movie', SPECIAL: 'Special', OVA: 'OVA', ONA: 'Web anime', MUSIC: 'Music video' };
 
@@ -77,7 +78,7 @@ export function infoLinks(info) {
   if (info.src === 'wikipedia' && info.page) return [['Wikipedia', info.page]];
   return [];
 }
-export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb', kitsu: 'Kitsu', mal: 'MyAnimeList' };
+export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb', kitsu: 'Kitsu', mal: 'MyAnimeList', tmdb: 'TMDB', tvdb: 'TheTVDB' };
 // Release date for release order: the exact day where known (films, from Wikidata), else the year.
 export function released(it) { const i = it.info || {}; return i.released || (i.year ? i.year + '-12-31' : '9999'); }
 // Every title id in a franchise, in watch order, each once (sections, then their subsections).
