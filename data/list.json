@@ -4,7 +4,7 @@
  "items": [
   {
    "id": "anime-doraemon",
-   "title": "Doraemon",
+   "title": "Doraemon (1979)",
    "kind": "anime",
    "status": "watched",
    "mark": "green",
@@ -13,7 +13,7 @@
     "src": "anilist",
     "id": 2471,
     "mal": 2471,
-    "name": "Doraemon",
+    "name": "Doraemon (1979)",
     "format": "TV_SHORT",
     "eps": 1787,
     "year": 1979,
@@ -22,6 +22,29 @@
      "Sci-Fi"
     ]
    }
+  },
+  {
+   "id": "anime-doraemon-2005",
+   "title": "Doraemon (2005)",
+   "kind": "anime",
+   "status": "watched",
+   "mark": "green",
+   "poster": "anime-doraemon-2005.webp",
+   "info": {
+    "src": "anilist",
+    "id": 8687,
+    "mal": 8687,
+    "name": "Doraemon (2005)",
+    "format": "TV",
+    "eps": null,
+    "year": 2005,
+    "genres": [
+     "Adventure",
+     "Comedy",
+     "Sci-Fi"
+    ]
+   },
+   "posterFrom": "tvmaze"
   },
   {
    "id": "anime-shinchan",
@@ -22895,6 +22918,163 @@
      "Adventure"
     ]
    }
+  },
+  {
+   "id": "web-jake-and-the-never-land-pirates",
+   "title": "Jake and the Never Land Pirates",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-jake-and-the-never-land-pirates.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 3916,
+    "name": "Jake and the Never Land Pirates",
+    "year": 2011,
+    "net": "Disney Junior",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-looney-tunes",
+   "title": "Looney Tunes",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-looney-tunes.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 4533,
+    "name": "Looney Tunes",
+    "year": 1930,
+    "genres": [
+     "Comedy",
+     "Children"
+    ],
+    "yearFrom": "wikipedia"
+   }
+  },
+  {
+   "id": "web-eena-meena-deeka",
+   "title": "Eena Meena Deeka",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-eena-meena-deeka.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 54666,
+    "name": "Eena, Meena, Deeka",
+    "year": 2015,
+    "net": "Hungama TV",
+    "genres": [],
+    "yearFrom": "imdb"
+   }
+  },
+  {
+   "id": "web-sofia-the-first",
+   "title": "Sofia the First",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-sofia-the-first.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 707,
+    "name": "Sofia the First",
+    "year": 2013,
+    "net": "Disney Channel",
+    "genres": [
+     "Adventure",
+     "Children",
+     "Fantasy"
+    ]
+   }
+  },
+  {
+   "id": "web-we-bare-bears",
+   "title": "We Bare Bears",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-we-bare-bears.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 2612,
+    "name": "We Bare Bears",
+    "year": 2015,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Family"
+    ]
+   }
+  },
+  {
+   "id": "web-the-super-hero-squad-show",
+   "title": "The Super Hero Squad Show",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-super-hero-squad-show.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 26545,
+    "name": "The Super Hero Squad Show",
+    "year": 2009,
+    "net": "Cartoon Network",
+    "genres": [
+     "Comedy",
+     "Action",
+     "Adventure"
+    ]
+   },
+   "posterFrom": "imdb"
+  },
+  {
+   "id": "web-the-incredible-hulk",
+   "title": "The Incredible Hulk",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-the-incredible-hulk.webp",
+   "info": {
+    "src": "tvmaze",
+    "id": 4241,
+    "name": "The Incredible Hulk",
+    "year": 1996,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Science-Fiction"
+    ]
+   }
+  },
+  {
+   "id": "film-dragonball-evolution",
+   "title": "Dragonball Evolution",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1098327",
+    "name": "Dragonball: Evolution",
+    "year": 2009,
+    "released": "2009-03-13",
+    "tmdb": 14164,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Sci-Fi",
+     "Fantasy"
+    ]
+   },
+   "poster": "film-dragonball-evolution.webp"
   }
  ],
  "franchises": [
@@ -24441,7 +24621,8 @@
       "film-thirteen-ghosts",
       "film-samaritan",
       "film-mr-popper-s-penguins",
-      "film-knight-and-day"
+      "film-knight-and-day",
+      "film-dragonball-evolution"
      ]
     }
    ]
