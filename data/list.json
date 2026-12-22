@@ -22119,6 +22119,23 @@
     ]
    },
    "poster": "film-13-hours-the-secret-soldiers-of-benghazi.webp"
+  },
+  {
+   "id": "film-billu-barber",
+   "title": "Billu Barber",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt1230448",
+    "name": "Billu Barber",
+    "year": 2009,
+    "released": "2009-02-12",
+    "tmdb": 16345,
+    "genres": [
+     "Comedy"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -24044,7 +24061,8 @@
       "film-toofaan",
       "film-the-real-jackpot",
       "film-ramaiya-vastavaiya",
-      "film-motichoor-chaknachoor"
+      "film-motichoor-chaknachoor",
+      "film-billu-barber"
      ]
     }
    ]
