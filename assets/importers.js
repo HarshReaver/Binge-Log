@@ -169,7 +169,76 @@ export function readCSV(text) {
   }).filter(c => c.title);
 }
 
-/* ---------- films: Wikipedia finds them, Wikidata knows their ids, date and genres ---------- */
+/* ---------- a film's release day, from the infobox of its English Wikipedia article ---------- */
+// New films take their day from Wikipedia (Harsh, 23 Dec 2026). Wikidata's first day was often a planned one (Bhool Chuk
+// Maaf, a 2025 film, said 2023), a festival or another country's opening. tools/fetch_posters.py has the same rules.
+const MONTHS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'];
+const monthNo = s => { s = String(s).trim().toLowerCase(); return /^\d+$/.test(s) ? +s : MONTHS.indexOf(s.slice(0, 3)) + 1; };
+// Places that are a festival or a premiere, not an opening: short all-capital names are festivals (TIFF, SXSW, BFI)
+const notAnOpening = p => /fest|theat(?:re|er)|premi|cannes|venice|berlin|sundance|cinemacon|convention/i.test(p) || /^[A-Z]{3,6}$/.test(p);
+const land = s => s.trim().toLowerCase().replace(/^(usa?|u\.s\.(a\.)?|north america)(?![a-z])/, 'united states').replace(/^(uk|u\.k\.)(?![a-z])/, 'united kingdom');
+// The parts of the {{template|a|b}} that starts at i, split at its own bars only, and where it ends.
+function wikiParts(t, i) {
+  const out = []; let part = '', depth = 0;
+  for (i += 2; i < t.length; i++) {
+    const two = t.slice(i, i + 2);
+    if (two === '}}' && !depth) break;
+    if (two === '{{' || two === '[[' || two === '}}' || two === ']]') { depth = two === '{{' || two === '[[' ? depth + 1 : Math.max(0, depth - 1); part += two; i++; }
+    else if (t[i] === '|' && !depth) { out.push(part); part = ''; }
+    else part += t[i];
+  }
+  return [[...out, part], i + 2];
+}
+// Links and small templates ({{ubl|India|Nepal}}, {{nowrap|...}}) down to their words.
+function wikiWords(s) {
+  s = s.replace(/<br\s*\/?>/gi, ', ').replace(/\[\[(?:[^[\]|]*\|)?([^[\]|]*)\]\]/g, '$1');
+  for (let k = 0; k < 4; k++) s = s.replace(/\{\{([^{}]*)\}\}/g, (_, x) => { const a = x.split('|'); return /^\s*(efn|refn|sfn|cn|citation)/i.test(a[0]) ? '' : a.slice(1).filter(y => !y.includes('=')).join(', '); });
+  return s.replace(/<[^>]*>|'{2,}|&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+}
+// The day the film opened in its own country; else a day with no place; else the first that is not a festival or a premiere.
+export function infoboxDay(text, year) {
+  const t = text.replace(/<!--[\s\S]*?-->|<ref\b[^>]*\/>|<ref\b[\s\S]*?<\/ref>/gi, '');
+  let raw = '', country = '';
+  for (const m of t.matchAll(/\{\{\s*infobox/gi)) {
+    const box = new Map();
+    wikiParts(t, m.index)[0].slice(1).forEach(p => { const k = p.indexOf('='), n = p.slice(0, k).trim().toLowerCase(); if (k >= 0 && !box.has(n)) box.set(n, p.slice(k + 1)); });
+    raw = ['released', 'release_date', 'first_aired'].map(k => box.get(k) || '').find(v => v.trim()) || '';
+    if (raw) { country = box.get('country') || box.get('countries') || ''; break; }
+  }
+  let flat = '', at = 0;
+  for (const m of raw.matchAll(/\{\{\s*(film|start|release) date/gi)) {
+    if (m.index < at) continue;
+    const [parts, end] = wikiParts(raw, m.index), a = parts.slice(1).filter(p => !/^\s*\w+\s*=/.test(p)).map(wikiWords);
+    const step = m[1].toLowerCase() === 'film' ? 4 : Math.max(3, a.length); // {{Film date|year|month|day|place|year|...}}
+    flat += raw.slice(at, m.index);
+    for (let k = 0; k < a.length; k += step) {
+      const [y, mo = '', d = '', place = ''] = a.slice(k, k + 4);
+      flat += ` ${y}-${monthNo(mo)}-${d} ` + (step === 4 && place ? `(${place.replace(/[()]/g, ' ')}) ` : '');
+    }
+    at = end;
+  }
+  flat = wikiWords(flat + raw.slice(at))
+    .replace(/\b(\d{1,2}) ([A-Za-z]{3,9}),? (\d{4})\b/g, (_, d, m, y) => `${y}-${monthNo(m)}-${d}`)
+    .replace(/\b([A-Za-z]{3,9}) (\d{1,2}),? (\d{4})\b/g, (_, m, d, y) => `${y}-${monthNo(m)}-${d}`);
+  const days = [...flat.matchAll(/\b(\d{4})-(\d{1,2})-(\d{1,2})\b(?:\s*\(([^()]*)\))?/g)].filter(m => +m[2] >= 1 && +m[2] <= 12 && +m[3] >= 1 && +m[3] <= 31)
+    .filter(m => !year || (+m[1] >= year - 1 && +m[1] <= +year + 2)) // further off is another film, or a re-release
+    .map(m => ({ day: `${m[1]}-${m[2].padStart(2, '0')}-${m[3].padStart(2, '0')}`, place: (m[4] || '').trim() }));
+  const lands = wikiWords(country).split(/[,;•*/\n]|\band\b/).map(land).filter(Boolean);
+  for (const want of [p => p && lands.some(l => land(p).startsWith(l)), p => !p, p => !notAnOpening(p), () => true]) {
+    const hit = days.filter(x => want(x.place)).map(x => x.day).sort();
+    if (hit.length) return hit[0];
+  }
+  return '';
+}
+async function wikiDay(title, year) {
+  const url = 'https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=revisions&rvprop=content&rvslots=main&rvsection=0&redirects=1&titles=' + encodeURIComponent(title);
+  let r = await fetch(url);
+  if (r.status === 429) { await new Promise(ok => setTimeout(ok, 3000)); r = await fetch(url); } // Wikipedia tells fast callers to wait: once is enough here
+  const p = r.ok ? Object.values(((await r.json()).query || {}).pages || {})[0] : null;
+  return p && p.revisions ? infoboxDay(p.revisions[0].slots.main['*'], year) : '';
+}
+
+/* ---------- films: Wikipedia finds them, Wikidata knows their ids and genres ---------- */
 const RULES = [['superhero', 'Superhero'], ['science fiction', 'Sci-Fi'], ['horror', 'Horror'], ['slasher', 'Horror'], ['thriller', 'Thriller'], ['spy', 'Spy'],
   ['action', 'Action'], ['martial arts', 'Martial Arts'], ['adventure', 'Adventure'], ['fantasy', 'Fantasy'], ['animat', 'Animation'], ['comedy', 'Comedy'],
   ['crime', 'Crime'], ['heist', 'Crime'], ['drama', 'Drama'], ['children', 'Family'], ['family', 'Family'], ['musical', 'Music'], ['mystery', 'Mystery'],
@@ -192,8 +261,13 @@ export async function searchFilms(q, prefix) {
       names: [label], info: { src: 'wikipedia', name: p.title, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_')), year: y ? +y[0] : null } };
   });
 }
-// IMDb and TMDB ids, the first release date and genres for a Wikidata item (Q-id). Null when Wikidata has no IMDb id.
-export async function filmFacts(qid) {
+// What a film picked in the admin page needs: IMDb and TMDB ids and genres from Wikidata, and the release day from Wikipedia,
+// or from Wikidata when the article gives none. imdb is null when Wikidata has no IMDb id, or cannot be reached.
+export async function filmFacts(qid, name, year) {
+  const [f, day] = await Promise.all([qid ? wikidataFacts(qid, year).catch(() => null) : null, wikiDay(name, year).catch(() => '')]);
+  return { imdb: null, tmdb: null, released: null, genres: [], ...f, ...(day ? { released: day, releasedFrom: 'wikipedia' } : {}) };
+}
+async function wikidataFacts(qid, year) {
   const api = 'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&origin=*&ids=';
   const e = ((await (await fetch(api + qid + '&props=claims')).json()).entities || {})[qid];
   // Wikidata's best-ranked values only, as its SPARQL wdt: gives them: preferred if any, else normal. Deprecated
@@ -208,6 +282,7 @@ export async function filmFacts(qid) {
   let dates = [...new Set(vals('P577').filter(v => v.precision >= 11).map(v => String(v.time).slice(1, 11)))].sort();
   // A day-exact 1 January next to another day in the same year is a year typed as a day (Ne Zha 2: 2025-01-01 beside 2025-01-29).
   if (dates.length > 1 && dates[0].endsWith('-01-01') && dates.some(d => d !== dates[0] && d.startsWith(dates[0].slice(0, 4)))) dates = dates.slice(1);
+  if (year) dates = dates.filter(d => +d.slice(0, 4) >= year); // a day before the film's own year is a planned one
   const gids = vals('P136').map(v => v.id).slice(0, 12);
   let labels = [];
   if (gids.length) {

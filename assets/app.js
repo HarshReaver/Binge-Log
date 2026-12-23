@@ -1,6 +1,6 @@
 // Binge Log public page. The list lives in /data/list.json; Harsh edits it from /admin/.
-import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=11';
-import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=7';
+import { KIND, GROUPS, FORMATS, M, parts, fmt, when, keyDate, yearOf, days, span, episodes, esc, sortKey, letter, posterSrc, infoLinks, SOURCE_NAME, MARK_TIP, MARK_KEY, released, shownYear, frIds, genPoster, slug, FR_GROUPS, frGroup } from './shared.js?v=12';
+import { FORMATS as XFORMATS, build as buildExport, download } from './exporters.js?v=8';
 
 const LIVE = location.hostname === 'binge.harver.in';
 const GOATCOUNTER = 'https://bingelog.goatcounter.com/count'; // site code "bingelog" in Harsh's GoatCounter account
@@ -102,7 +102,7 @@ function sub(it) {
   if (it.note) b.push(`<span class="note">${hi(it.note)}</span>`);
   if (it.kind === 'web' && (state.q || sortVal() === 'az')) b.push(esc(GROUPS[it.group] || ''));
   if (it.kind === 'web' && info.net) b.push(esc(info.net));
-  if ((it.kind === 'movie' || it.kind === 'film' || it.kind === 'web') && info.year) b.push(info.year);
+  if ((it.kind === 'movie' || it.kind === 'film' || it.kind === 'web') && shownYear(it)) b.push(shownYear(it));
   if (it.status === 'next' && it.kind === 'anime' && !/episode/i.test(it.note || '') && info.eps) b.push(info.eps + ' episodes');
   const g = (info.genres || []).slice(0, 3).join(', ');
   if (g) b.push(esc(g));
@@ -119,7 +119,7 @@ function row(it) {
 }
 function card(it) {
   const info = it.info || {};
-  const w = it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : it.status === 'next' && state.tab !== 'next' ? 'To watch' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : (info.year || '');
+  const w = it.status === 'watching' ? 'Watching now' : it.status === 'ongoing' ? 'Ongoing' : it.status === 'next' && state.tab !== 'next' ? 'To watch' : dated(it) ? when(it) : it.kind === 'web' ? (info.net || GROUPS[it.group] || '') : shownYear(it);
   return `<li><a class="card" href="#t/${encodeURIComponent(it.id)}" data-id="${esc(it.id)}">${pic(it, 'poster', 160, 240, false)}<span class="ct">${it.mark ? `<span class="mark" title="${MARK_TIP}"></span>` : ''}${hi(it.title)}</span><span class="cw">${esc(w)}</span></a></li>`;
 }
 const listOf = arr => state.view === 'grid' ? `<ul class="grid">${arr.map(card).join('')}</ul>` : `<ul class="list">${arr.map(row).join('')}</ul>`;
@@ -291,7 +291,7 @@ function srcLine(it, info) {
   const alias = info.name && bare(info.name) !== bare(it.title) ? `, where it is listed as "${esc(info.name)}"` : '';
   let t;
   if (it.kind === 'film') { // a film: IMDb (or Wikipedia) gives the match and the poster, Wikidata the facts it has
-    // A release day corrected by hand (Wikidata had it wrong) names its own source in releasedFrom
+    // A release day taken from Wikipedia names its own source in releasedFrom
     const RS = info.released && SOURCE_NAME[info.releasedFrom];
     const wd = [info.released && !RS && 'release date', (info.genres || []).length && 'genres'].filter(Boolean).join(' and ');
     t = [alias && P !== S && `listed on ${esc(S)} as "${esc(info.name)}"`, P && `poster from ${esc(P)}${P === S ? alias : ''}`, RS && `release date from ${esc(RS)}`,

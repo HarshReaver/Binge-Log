@@ -282,13 +282,121 @@ GENRE_ORDER = ['Animation', 'Superhero', 'Action', 'Adventure', 'Horror', 'Sci-F
                'Mystery', 'Monster', 'Martial Arts', 'Drama', 'Music', 'Romance', 'War']
 
 
-def film_facts(tt):
-    """First release day, TMDB id (for the Letterboxd link) and genres from Wikidata, for an IMDb id."""
+# A film's release day comes from the infobox of its English Wikipedia article (Harsh, 23 Dec 2026). Wikidata's first day was
+# often a planned one (Bhool Chuk Maaf, a 2025 film, said 2023), a festival or another country's opening.
+# assets/importers.js has the same rules for the admin page.
+MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split()
+# Places that are a festival or a premiere, not an opening: short all-capital names are festivals (TIFF, SXSW, BFI)
+NOT_AN_OPENING = re.compile(r'(?i:fest|theat(?:re|er)|premi|cannes|venice|berlin|sundance|cinemacon|convention)|^[A-Z]{3,6}$')
+
+
+def wiki_parts(t, i):
+    """The parts of the {{template|a|b}} that starts at i, split at its own bars only, and where it ends."""
+    out, part, depth, i = [], '', 0, i + 2
+    while i < len(t):
+        two = t[i:i + 2]
+        if two == '}}' and not depth:
+            break
+        if two in ('{{', '[[', '}}', ']]'):
+            depth = depth + 1 if two in ('{{', '[[') else max(0, depth - 1)
+            part += two
+            i += 2
+            continue
+        if t[i] == '|' and not depth:
+            out.append(part)
+            part = ''
+        else:
+            part += t[i]
+        i += 1
+    return out + [part], i + 2
+
+
+def wiki_words(s):
+    """Links and small templates ({{ubl|India|Nepal}}, {{nowrap|...}}) down to their words."""
+    def inner(m):
+        a = m[1].split('|')
+        return '' if re.match(r'\s*(efn|refn|sfn|cn|citation)', a[0], re.I) else ', '.join(x for x in a[1:] if '=' not in x)
+    s = re.sub(r'\[\[(?:[^\[\]|]*\|)?([^\[\]|]*)\]\]', r'\1', re.sub(r'<br\s*/?>', ', ', s, flags=re.I))
+    for _ in range(4):
+        s = re.sub(r'\{\{([^{}]*)\}\}', inner, s)
+    return re.sub(r'\s+', ' ', re.sub(r"<[^>]*>|'{2,}|&nbsp;", ' ', s)).strip()
+
+
+def month_no(s):
+    s = s.strip().lower()
+    return int(s) if re.fullmatch(r'[0-9]+', s) else MONTHS.index(s[:3]) + 1 if s[:3] in MONTHS else 0
+
+
+def land(s):
+    s = re.sub(r'^(usa?|u\.s\.(a\.)?|north america)(?![a-z])', 'united states', s.strip().lower())
+    return re.sub(r'^(uk|u\.k\.)(?![a-z])', 'united kingdom', s)
+
+
+def infobox_days(text):
+    """Every full date in the infobox of a film's Wikipedia article, as (day, place), and the film's countries."""
+    t = re.sub(r'<!--.*?-->|<ref\b[^>]*/>|<ref\b.*?</ref>', '', text, flags=re.I | re.S)
+    raw = country = ''
+    for m in re.finditer(r'\{\{\s*infobox', t, re.I):
+        box = {}
+        for p in wiki_parts(t, m.start())[0][1:]:
+            k, eq, v = p.partition('=')
+            if eq:
+                box.setdefault(k.strip().lower(), v)
+        raw = next((box[k] for k in ('released', 'release_date', 'first_aired') if box.get(k, '').strip()), '')
+        if raw:
+            country = box.get('country') or box.get('countries') or ''
+            break
+    flat, at = '', 0
+    for m in re.finditer(r'\{\{\s*(film|start|release) date', raw, re.I):
+        if m.start() < at:
+            continue
+        parts, end = wiki_parts(raw, m.start())
+        a = [wiki_words(p) for p in parts[1:] if not re.match(r'\s*\w+\s*=', p)]
+        step = 4 if m[1].lower() == 'film' else max(3, len(a))  # {{Film date|year|month|day|place|year|...}}
+        flat += raw[at:m.start()]
+        for k in range(0, len(a), step):
+            y, mo, d, place = (a[k:k + 4] + [''] * 4)[:4]
+            flat += f' {y}-{month_no(mo)}-{d} ' + (f'({re.sub("[()]", " ", place)}) ' if step == 4 and place else '')
+        at = end
+    flat = wiki_words(flat + raw[at:])
+    flat = re.sub(r'\b(\d{1,2}) ([A-Za-z]{3,9}),? (\d{4})\b', lambda m: f'{m[3]}-{month_no(m[2])}-{m[1]}', flat)
+    flat = re.sub(r'\b([A-Za-z]{3,9}) (\d{1,2}),? (\d{4})\b', lambda m: f'{m[3]}-{month_no(m[1])}-{m[2]}', flat)
+    days = [(f'{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}', (m[4] or '').strip()) for m in re.finditer(r'\b(\d{4})-(\d{1,2})-(\d{1,2})\b(?:\s*\(([^()]*)\))?', flat)
+            if 1 <= int(m[2]) <= 12 and 1 <= int(m[3]) <= 31]
+    return days, [c for c in map(land, re.split(r'[,;•*/\n]|\band\b', wiki_words(country))) if c]
+
+
+def infobox_day(text, year=None):
+    """The day the film opened in its own country; else a day with no place; else the first that is not a festival or a premiere."""
+    days, lands = infobox_days(text)
+    if year:  # further off is another film, or a re-release
+        days = [(d, p) for d, p in days if int(year) - 1 <= int(d[:4]) <= int(year) + 2]
+    for want in (lambda p: p and any(land(p).startswith(c) for c in lands), lambda p: not p, lambda p: not NOT_AN_OPENING.search(p), lambda p: True):
+        hit = sorted(d for d, p in days if want(p))
+        if hit:
+            return hit[0]
+    return ''
+
+
+def wiki_day(titles, year=None):
+    """The release day from the film's Wikipedia article (a re-release can have one too, so there may be several)."""
+    raw = http('https://en.wikipedia.org/w/api.php?action=query&format=json&prop=revisions&rvprop=content&rvslots=main&rvsection=0&redirects=1&titles='
+               + urllib.parse.quote('|'.join(titles)))
+    pages = json.loads(raw)['query']['pages'].values() if raw else []
+    days = [infobox_day(p['revisions'][0]['slots']['main']['*'], year) for p in pages if p.get('revisions')]
+    return min(filter(None, days), default='')
+
+
+def film_facts(tt, year=None):
+    """For an IMDb id: TMDB id (for the Letterboxd link) and genres from Wikidata, and the release day from Wikipedia, else Wikidata."""
     # Best-ranked release dates (as wdt: gives them), day-exact only: a year-only value comes back as 1 January
     # (19 Dec 2026: Shrek and nine more showed "Released 1 Jan"). With none, the film keeps just its year.
-    q = ('SELECT (GROUP_CONCAT(DISTINCT STR(?d); separator="|") AS ?released) (SAMPLE(?t) AS ?tmdb) (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) WHERE { ?item wdt:P345 "%s" . '
+    # COALESCE: a re-release can share the IMDb id (Endgame has two items), and one without a day would empty the whole answer.
+    q = ('SELECT (GROUP_CONCAT(DISTINCT COALESCE(STR(?d), ""); separator="|") AS ?released) (SAMPLE(?t) AS ?tmdb) (GROUP_CONCAT(DISTINCT ?gl; separator="|") AS ?genres) '
+         '(GROUP_CONCAT(DISTINCT COALESCE(STR(?art), ""); separator="|") AS ?pages) WHERE { ?item wdt:P345 "%s" . '
          'OPTIONAL { ?item p:P577 ?st . ?st a wikibase:BestRank ; psv:P577 ?tv . ?tv wikibase:timeValue ?d ; wikibase:timePrecision ?pr . FILTER(?pr >= 11) } '
-         'OPTIONAL { ?item wdt:P4947 ?t } OPTIONAL { ?item wdt:P136 ?g . ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en") } }' % tt)
+         'OPTIONAL { ?item wdt:P4947 ?t } OPTIONAL { ?item wdt:P136 ?g . ?g rdfs:label ?gl . FILTER(LANG(?gl) = "en") } '
+         'OPTIONAL { ?art schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> } }' % tt)
     raw = http('https://query.wikidata.org/sparql', urllib.parse.urlencode({'query': q, 'format': 'json'}).encode(),
                {'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/sparql-results+json'})
     rows = json.loads(raw)['results']['bindings'] if raw else []
@@ -297,7 +405,16 @@ def film_facts(tt):
     # A day-exact 1 January next to another day in the same year is a year typed as a day (Ne Zha 2: 2025-01-01 beside 2025-01-29).
     if len(days) > 1 and days[0].endswith('-01-01') and any(d[:4] == days[0][:4] for d in days[1:]):
         days = days[1:]
-    if days:
+    days = [d for d in days if not year or int(d[:4]) >= int(year)]  # a day before the film's own year is a planned one
+    titles = [urllib.parse.unquote(u.split('/wiki/', 1)[1]) for u in (b.get('pages') or {}).get('value', '').split('|') if '/wiki/' in u]
+    try:
+        day = wiki_day(titles, year) if titles else ''
+    except Exception as e:  # Wikipedia busy: Wikidata's day will do
+        print(f'  Wikipedia failed for {tt}: {e}')
+        day = ''
+    if day:
+        out['released'], out['releasedFrom'] = day, 'wikipedia'
+    elif days:
         out['released'] = days[0]
     if (b.get('tmdb') or {}).get('value', '').isdigit():
         out['tmdb'] = int(b['tmdb']['value'])
@@ -314,7 +431,7 @@ def film_info(old, new):
     out.update({k: v for k, v in (new or {}).items() if v})
     if out.get('src') == 'imdb' and re.fullmatch(r'tt\d+', str(out.get('id') or '')) and not out.get('released'):
         try:
-            out.update(film_facts(out['id']))
+            out.update(film_facts(out['id'], out.get('year')))
         except Exception as e:  # Wikidata busy: the film keeps its year
             print(f'  Wikidata failed for {out["id"]}: {e}')
     return out

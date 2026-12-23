@@ -5061,7 +5061,8 @@
     "name": "Transformers",
     "year": 2007,
     "tmdb": 1858,
-    "released": "2007-06-12",
+    "released": "2007-07-03",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Sci-Fi"
@@ -5119,7 +5120,8 @@
     "name": "Transformers: Age of Extinction",
     "year": 2014,
     "tmdb": 91314,
-    "released": "2014-06-19",
+    "released": "2014-06-27",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Sci-Fi",
@@ -5218,7 +5220,8 @@
     "name": "The Lord of the Rings: The Two Towers",
     "year": 2002,
     "tmdb": 121,
-    "released": "2002-12-05",
+    "released": "2002-12-18",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Adventure",
@@ -5238,7 +5241,8 @@
     "name": "The Lord of the Rings: The Return of the King",
     "year": 2003,
     "tmdb": 122,
-    "released": "2003-12-01",
+    "released": "2003-12-17",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Adventure",
      "Fantasy"
@@ -5320,7 +5324,8 @@
     "name": "The Batman",
     "year": 2022,
     "tmdb": 414906,
-    "released": "2022-02-23",
+    "released": "2022-03-04",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Superhero",
      "Action",
@@ -5463,7 +5468,8 @@
     "name": "Aquaman",
     "year": 2018,
     "tmdb": 297802,
-    "released": "2018-11-26",
+    "released": "2018-12-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Superhero",
      "Action",
@@ -5505,7 +5511,8 @@
     "name": "Joker",
     "year": 2019,
     "tmdb": 475557,
-    "released": "2019-08-31",
+    "released": "2019-10-04",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Thriller",
      "Crime",
@@ -5688,7 +5695,8 @@
     "name": "Godzilla: King of the Monsters",
     "year": 2019,
     "tmdb": 373571,
-    "released": "2019-05-13",
+    "released": "2019-05-31",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Sci-Fi",
@@ -5793,7 +5801,8 @@
     "name": "The Conjuring",
     "year": 2013,
     "tmdb": 138843,
-    "released": "2013-06-08",
+    "released": "2013-07-19",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Horror",
      "Thriller"
@@ -5984,7 +5993,8 @@
     "name": "Furious 7",
     "year": 2015,
     "tmdb": 168259,
-    "released": "2015-03-26",
+    "released": "2015-04-03",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Comedy",
@@ -6079,7 +6089,8 @@
     "name": "Shrek",
     "year": 2001,
     "tmdb": 808,
-    "released": "2001-04-22",
+    "released": "2001-05-18",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6121,7 +6132,8 @@
     "name": "Shrek the Third",
     "year": 2007,
     "tmdb": 810,
-    "released": "2007-05-06",
+    "released": "2007-05-18",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6142,7 +6154,8 @@
     "name": "Shrek Forever After",
     "year": 2010,
     "tmdb": 10192,
-    "released": "2010-04-21",
+    "released": "2010-05-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6184,7 +6197,8 @@
     "name": "Puss in Boots: The Last Wish",
     "year": 2022,
     "tmdb": 315162,
-    "released": "2022-12-07",
+    "released": "2022-12-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6205,7 +6219,8 @@
     "name": "How to Train Your Dragon",
     "year": 2010,
     "tmdb": 10191,
-    "released": "2010-03-18",
+    "released": "2010-03-26",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6226,7 +6241,8 @@
     "name": "How to Train Your Dragon 2",
     "year": 2014,
     "tmdb": 82702,
-    "released": "2014-05-16",
+    "released": "2014-06-13",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6247,7 +6263,8 @@
     "name": "How to Train Your Dragon: The Hidden World",
     "year": 2019,
     "tmdb": 166428,
-    "released": "2019-02-01",
+    "released": "2019-02-22",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Fantasy",
@@ -6268,7 +6285,8 @@
     "name": "The Lion King",
     "year": 1994,
     "tmdb": 8587,
-    "released": "1994-06-15",
+    "released": "1994-06-24",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6331,7 +6349,8 @@
     "name": "Frozen",
     "year": 2013,
     "tmdb": 109445,
-    "released": "2013-11-10",
+    "released": "2013-11-27",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Fantasy",
@@ -6394,7 +6413,8 @@
     "name": "Ralph Breaks the Internet",
     "year": 2018,
     "tmdb": 404368,
-    "released": "2018-11-05",
+    "released": "2018-11-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6497,7 +6517,8 @@
     "name": "Toy Story 5",
     "year": 2026,
     "tmdb": 1084244,
-    "released": "2026-06-09",
+    "released": "2026-06-19",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6581,7 +6602,8 @@
     "name": "Ice Age: Continental Drift",
     "year": 2012,
     "tmdb": 57800,
-    "released": "2012-06-26",
+    "released": "2012-07-13",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6602,7 +6624,8 @@
     "name": "Ice Age: Collision Course",
     "year": 2016,
     "tmdb": 278154,
-    "released": "2016-06-30",
+    "released": "2016-07-22",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6623,7 +6646,8 @@
     "name": "Despicable Me",
     "year": 2010,
     "tmdb": 20352,
-    "released": "2010-06-20",
+    "released": "2010-07-09",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Comedy",
@@ -6643,7 +6667,8 @@
     "name": "Despicable Me 2",
     "year": 2013,
     "tmdb": 93456,
-    "released": "2013-06-05",
+    "released": "2013-07-03",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6702,7 +6727,8 @@
     "name": "Minions",
     "year": 2015,
     "tmdb": 211672,
-    "released": "2015-07-02",
+    "released": "2015-07-10",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Comedy",
@@ -6744,7 +6770,8 @@
     "name": "Inside Out",
     "year": 2015,
     "tmdb": 150540,
-    "released": "2015-05-18",
+    "released": "2015-06-19",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -6785,7 +6812,8 @@
     "name": "The Incredibles",
     "year": 2004,
     "tmdb": 9806,
-    "released": "2004-10-27",
+    "released": "2004-11-05",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Superhero",
@@ -6806,7 +6834,8 @@
     "name": "Incredibles 2",
     "year": 2018,
     "tmdb": 260513,
-    "released": "2018-06-05",
+    "released": "2018-06-15",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Superhero",
@@ -6827,7 +6856,8 @@
     "name": "Kung Fu Panda",
     "year": 2008,
     "tmdb": 9502,
-    "released": "2008-05-15",
+    "released": "2008-06-06",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -6929,7 +6959,8 @@
     "name": "Madagascar: Escape 2 Africa",
     "year": 2008,
     "tmdb": 10527,
-    "released": "2008-10-30",
+    "released": "2008-11-07",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Comedy",
@@ -6989,7 +7020,8 @@
     "name": "Monsters University",
     "year": 2013,
     "tmdb": 62211,
-    "released": "2013-06-08",
+    "released": "2013-06-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Fantasy",
@@ -7010,7 +7042,8 @@
     "name": "Monsters, Inc.",
     "year": 2001,
     "tmdb": 585,
-    "released": "2001-10-23",
+    "released": "2001-11-02",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Fantasy",
@@ -7031,7 +7064,8 @@
     "name": "The Secret Life of Pets",
     "year": 2016,
     "tmdb": 328111,
-    "released": "2016-06-16",
+    "released": "2016-07-08",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -7052,7 +7086,8 @@
     "name": "The Secret Life of Pets 2",
     "year": 2019,
     "tmdb": 412117,
-    "released": "2019-05-24",
+    "released": "2019-06-07",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Comedy"
@@ -7218,7 +7253,8 @@
     "name": "Terminator: Dark Fate",
     "year": 2019,
     "tmdb": 290859,
-    "released": "2019-10-23",
+    "released": "2019-11-01",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Action",
      "Adventure",
@@ -7257,7 +7293,8 @@
     "name": "Evil Dead Rise",
     "year": 2023,
     "tmdb": 713704,
-    "released": "2023-03-15",
+    "released": "2023-04-21",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Horror"
     ]
@@ -7402,7 +7439,8 @@
     "name": "Finding Nemo",
     "year": 2003,
     "tmdb": 12,
-    "released": "2003-05-20",
+    "released": "2003-05-30",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -7444,7 +7482,8 @@
     "name": "Cars",
     "year": 2006,
     "tmdb": 920,
-    "released": "2006-05-26",
+    "released": "2006-06-09",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Comedy"
@@ -7505,7 +7544,8 @@
     "name": "Zootopia",
     "year": 2016,
     "tmdb": 269149,
-    "released": "2016-02-17",
+    "released": "2016-03-04",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Action",
@@ -7526,7 +7566,8 @@
     "name": "Zootopia 2",
     "year": 2025,
     "tmdb": 1084242,
-    "released": "2025-11-13",
+    "released": "2025-11-26",
+    "releasedFrom": "wikipedia",
     "genres": [
      "Animation",
      "Adventure",
@@ -7588,7 +7629,8 @@
     "id": "tt1228705",
     "name": "Iron Man 2",
     "year": 2010,
-    "released": "2010-04-29",
+    "released": "2010-05-07",
+    "releasedFrom": "wikipedia",
     "tmdb": 10138,
     "genres": [
      "Superhero",
@@ -7609,7 +7651,8 @@
     "id": "tt0800369",
     "name": "Thor",
     "year": 2011,
-    "released": "2011-04-27",
+    "released": "2011-05-06",
+    "releasedFrom": "wikipedia",
     "tmdb": 10195,
     "genres": [
      "Superhero",
@@ -7651,7 +7694,8 @@
     "id": "tt0848228",
     "name": "The Avengers",
     "year": 2012,
-    "released": "2012-04-25",
+    "released": "2012-05-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 24428,
     "genres": [
      "Superhero",
@@ -7672,7 +7716,8 @@
     "id": "tt1300854",
     "name": "Iron Man 3",
     "year": 2013,
-    "released": "2013-04-24",
+    "released": "2013-05-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 68721,
     "genres": [
      "Superhero",
@@ -7693,7 +7738,8 @@
     "id": "tt1981115",
     "name": "Thor: The Dark World",
     "year": 2013,
-    "released": "2013-10-31",
+    "released": "2013-11-08",
+    "releasedFrom": "wikipedia",
     "tmdb": 76338,
     "genres": [
      "Superhero",
@@ -7714,7 +7760,8 @@
     "id": "tt1843866",
     "name": "Captain America: The Winter Soldier",
     "year": 2014,
-    "released": "2014-03-26",
+    "released": "2014-04-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 100402,
     "genres": [
      "Superhero",
@@ -7756,7 +7803,8 @@
     "id": "tt2395427",
     "name": "Avengers: Age of Ultron",
     "year": 2015,
-    "released": "2015-04-22",
+    "released": "2015-05-01",
+    "releasedFrom": "wikipedia",
     "tmdb": 99861,
     "genres": [
      "Superhero",
@@ -7796,7 +7844,8 @@
     "id": "tt3498820",
     "name": "Captain America: Civil War",
     "year": 2016,
-    "released": "2016-04-27",
+    "released": "2016-05-06",
+    "releasedFrom": "wikipedia",
     "tmdb": 271110,
     "genres": [
      "Superhero"
@@ -7814,7 +7863,8 @@
     "id": "tt1211837",
     "name": "Doctor Strange",
     "year": 2016,
-    "released": "2016-10-20",
+    "released": "2016-11-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 284052,
     "genres": [
      "Superhero",
@@ -7874,7 +7924,8 @@
     "id": "tt3501632",
     "name": "Thor: Ragnarok",
     "year": 2017,
-    "released": "2017-10-25",
+    "released": "2017-11-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 284053,
     "genres": [
      "Superhero",
@@ -8184,7 +8235,8 @@
     "id": "tt6791350",
     "name": "Guardians of the Galaxy Vol. 3",
     "year": 2023,
-    "released": "2023-04-22",
+    "released": "2023-05-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 447365,
     "genres": [
      "Superhero",
@@ -8530,7 +8582,8 @@
     "id": "tt3385516",
     "name": "X-Men: Apocalypse",
     "year": 2016,
-    "released": "2016-05-18",
+    "released": "2016-05-27",
+    "releasedFrom": "wikipedia",
     "tmdb": 246655,
     "genres": [
      "Superhero",
@@ -8551,7 +8604,8 @@
     "id": "tt3315342",
     "name": "Logan",
     "year": 2017,
-    "released": "2017-02-17",
+    "released": "2017-03-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 263115,
     "genres": [
      "Superhero",
@@ -8695,7 +8749,8 @@
     "id": "tt1872181",
     "name": "The Amazing Spider-Man 2",
     "year": 2014,
-    "released": "2014-04-17",
+    "released": "2014-05-02",
+    "releasedFrom": "wikipedia",
     "tmdb": 102382,
     "genres": [
      "Superhero",
@@ -8900,7 +8955,8 @@
     "id": "tt0259324",
     "name": "Ghost Rider",
     "year": 2007,
-    "released": "2007-01-15",
+    "released": "2007-02-16",
+    "releasedFrom": "wikipedia",
     "tmdb": 1250,
     "genres": [
      "Superhero",
@@ -8963,7 +9019,8 @@
     "id": "tt0143808",
     "name": "Pocahontas 2: Journey to a New World",
     "year": 1998,
-    "released": "1998-08-04",
+    "released": "1998-08-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 13761,
     "genres": [
      "Animation",
@@ -9004,7 +9061,8 @@
     "id": "tt0279967",
     "name": "Mulan II",
     "year": 2004,
-    "released": "2004-11-10",
+    "released": "2004-12-28",
+    "releasedFrom": "wikipedia",
     "tmdb": 12242,
     "genres": [
      "Animation",
@@ -9067,7 +9125,8 @@
     "id": "tt10627720",
     "name": "Ne Zha",
     "year": 2019,
-    "released": "2019-07-11",
+    "released": "2019-07-26",
+    "releasedFrom": "wikipedia",
     "tmdb": 615453,
     "genres": [
      "Animation",
@@ -9228,7 +9287,8 @@
     "id": "tt7975244",
     "name": "Jumanji: The Next Level",
     "year": 2019,
-    "released": "2019-12-04",
+    "released": "2019-12-13",
+    "releasedFrom": "wikipedia",
     "tmdb": 512200,
     "genres": [
      "Action",
@@ -9289,7 +9349,8 @@
     "id": "tt2381249",
     "name": "Mission: Impossible - Rogue Nation",
     "year": 2015,
-    "released": "2015-07-23",
+    "released": "2015-07-31",
+    "releasedFrom": "wikipedia",
     "tmdb": 177677,
     "genres": [
      "Action",
@@ -9308,7 +9369,8 @@
     "id": "tt4912910",
     "name": "Mission: Impossible - Fallout",
     "year": 2018,
-    "released": "2018-07-12",
+    "released": "2018-07-27",
+    "releasedFrom": "wikipedia",
     "tmdb": 353081,
     "genres": [
      "Action",
@@ -9348,7 +9410,8 @@
     "id": "tt9603208",
     "name": "Mission: Impossible - The Final Reckoning",
     "year": 2025,
-    "released": "2025-05-06",
+    "released": "2025-05-23",
+    "releasedFrom": "wikipedia",
     "tmdb": 575265,
     "genres": [
      "Action",
@@ -9470,7 +9533,8 @@
     "id": "tt1663662",
     "name": "Pacific Rim",
     "year": 2013,
-    "released": "2013-07-01",
+    "released": "2013-07-12",
+    "releasedFrom": "wikipedia",
     "tmdb": 68726,
     "genres": [
      "Superhero",
@@ -9532,7 +9596,8 @@
     "id": "tt1397514",
     "name": "Journey 2: The Mysterious Island",
     "year": 2012,
-    "released": "2012-01-19",
+    "released": "2012-02-10",
+    "releasedFrom": "wikipedia",
     "tmdb": 72545,
     "genres": [
      "Action",
@@ -9553,7 +9618,8 @@
     "id": "tt2802144",
     "name": "Kingsman: The Secret Service",
     "year": 2014,
-    "released": "2014-10-16",
+    "released": "2015-01-29",
+    "releasedFrom": "wikipedia",
     "tmdb": 207703,
     "genres": [
      "Action",
@@ -10392,7 +10458,8 @@
     "id": "tt1285241",
     "name": "Don 2",
     "year": 2011,
-    "released": "2012-02-16",
+    "released": "2011-12-23",
+    "releasedFrom": "wikipedia",
     "tmdb": 41109,
     "genres": [
      "Action",
@@ -10850,7 +10917,8 @@
     "id": "tt1954470",
     "name": "Gangs of Wasseypur",
     "year": 2012,
-    "released": "2012-05-22",
+    "released": "2012-06-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 117691,
     "genres": [
      "Thriller",
@@ -10870,7 +10938,8 @@
     "name": "Gangs of Wasseypur 2",
     "page": "https://en.wikipedia.org/wiki/Gangs_of_Wasseypur_2",
     "year": 2012,
-    "released": "2012-05-22",
+    "released": "2012-08-08",
+    "releasedFrom": "wikipedia",
     "tmdb": 126400
    },
    "poster": "film-gangs-of-wasseypur-part-2.webp"
@@ -10901,7 +10970,8 @@
     "id": "tt1591095",
     "name": "Insidious",
     "year": 2010,
-    "released": "2010-09-14",
+    "released": "2011-04-01",
+    "releasedFrom": "wikipedia",
     "tmdb": 49018,
     "genres": [
      "Horror",
@@ -10941,7 +11011,8 @@
     "id": "tt3195644",
     "name": "Insidious: Chapter 3",
     "year": 2015,
-    "released": "2015-06-18",
+    "released": "2015-06-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 280092,
     "genres": [
      "Horror",
@@ -10979,7 +11050,8 @@
     "id": "tt13405778",
     "name": "Insidious: The Red Door",
     "year": 2023,
-    "released": "2023-06-27",
+    "released": "2023-07-07",
+    "releasedFrom": "wikipedia",
     "tmdb": 614479,
     "genres": [
      "Horror"
@@ -11056,7 +11128,8 @@
     "id": "tt8332922",
     "name": "A Quiet Place Part II",
     "year": 2020,
-    "released": "2020-03-08",
+    "released": "2021-05-28",
+    "releasedFrom": "wikipedia",
     "tmdb": 520763,
     "genres": [
      "Horror"
@@ -11116,7 +11189,8 @@
     "id": "tt5220122",
     "name": "Hotel Transylvania 3: Summer Vacation",
     "year": 2018,
-    "released": "2018-06-13",
+    "released": "2018-07-13",
+    "releasedFrom": "wikipedia",
     "tmdb": 400155,
     "genres": [
      "Animation",
@@ -11179,7 +11253,8 @@
     "id": "tt0397892",
     "name": "Bolt",
     "year": 2008,
-    "released": "2008-12-21",
+    "released": "2008-11-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 13053,
     "genres": [
      "Animation",
@@ -11344,7 +11419,8 @@
     "id": "tt1217209",
     "name": "Brave",
     "year": 2012,
-    "released": "2012-06-10",
+    "released": "2012-06-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 62177,
     "genres": [
      "Animation",
@@ -11407,7 +11483,8 @@
     "id": "tt2948372",
     "name": "Soul",
     "year": 2020,
-    "released": "2020-10-11",
+    "released": "2020-12-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 508442,
     "genres": [
      "Animation",
@@ -11449,7 +11526,8 @@
     "id": "tt0481499",
     "name": "The Croods",
     "year": 2013,
-    "released": "2013-02-15",
+    "released": "2013-03-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 49519,
     "genres": [
      "Animation",
@@ -11532,7 +11610,8 @@
     "id": "tt8115900",
     "name": "The Bad Guys",
     "year": 2022,
-    "released": "2022-03-17",
+    "released": "2022-04-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 629542,
     "genres": [
      "Animation",
@@ -11595,7 +11674,8 @@
     "id": "tt1192628",
     "name": "Rango",
     "year": 2011,
-    "released": "2011-02-14",
+    "released": "2011-03-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 44896,
     "genres": [
      "Animation",
@@ -11616,7 +11696,8 @@
     "id": "tt0848537",
     "name": "Epic",
     "year": 2013,
-    "released": "2013-05-15",
+    "released": "2013-05-24",
+    "releasedFrom": "wikipedia",
     "tmdb": 116711,
     "genres": [
      "Animation",
@@ -11678,7 +11759,8 @@
     "id": "tt1488589",
     "name": "Guillermo del Toro's Pinocchio",
     "year": 2022,
-    "released": "2022-12-09",
+    "released": "2022-11-09",
+    "releasedFrom": "wikipedia",
     "tmdb": 555604,
     "genres": [
      "Animation",
@@ -11719,7 +11801,8 @@
     "id": "tt4772188",
     "name": "Flow",
     "year": 2024,
-    "released": "2024-05-22",
+    "released": "2024-08-29",
+    "releasedFrom": "wikipedia",
     "tmdb": 823219,
     "genres": [
      "Animation",
@@ -11794,7 +11877,8 @@
     "id": "tt3470600",
     "name": "Sing",
     "year": 2016,
-    "released": "2016-09-11",
+    "released": "2016-12-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 335797,
     "genres": [
      "Animation",
@@ -11815,7 +11899,8 @@
     "id": "tt6467266",
     "name": "Sing 2",
     "year": 2021,
-    "released": "2021-11-14",
+    "released": "2021-12-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 438695,
     "genres": [
      "Animation",
@@ -11836,7 +11921,8 @@
     "id": "tt0105616",
     "name": "Tom and Jerry: The Movie",
     "year": 1992,
-    "released": "1992-10-01",
+    "released": "1993-07-30",
+    "releasedFrom": "wikipedia",
     "tmdb": 22582,
     "genres": [
      "Animation",
@@ -11978,7 +12064,8 @@
     "id": "tt1436562",
     "name": "Rio",
     "year": 2011,
-    "released": "2011-04-07",
+    "released": "2011-04-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 46195,
     "genres": [
      "Animation",
@@ -11999,7 +12086,8 @@
     "id": "tt2357291",
     "name": "Rio 2",
     "year": 2014,
-    "released": "2014-04-03",
+    "released": "2014-04-11",
+    "releasedFrom": "wikipedia",
     "tmdb": 172385,
     "genres": [
      "Animation",
@@ -12141,7 +12229,8 @@
     "id": "tt3949660",
     "name": "Teenage Mutant Ninja Turtles: Out of the Shadows",
     "year": 2016,
-    "released": "2016-05-22",
+    "released": "2016-06-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 308531,
     "genres": [
      "Action",
@@ -12182,7 +12271,8 @@
     "id": "tt1327701",
     "name": "Ben 10: Alien Swarm",
     "year": 2009,
-    "released": "2009-11-15",
+    "released": "2009-11-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 25642,
     "genres": [
      "Superhero"
@@ -12242,7 +12332,8 @@
     "id": "tt6095472",
     "name": "The Angry Birds Movie 2",
     "year": 2019,
-    "released": "2019-08-02",
+    "released": "2019-08-14",
+    "releasedFrom": "wikipedia",
     "tmdb": 454640,
     "genres": [
      "Animation",
@@ -12340,7 +12431,8 @@
     "id": "tt1160419",
     "name": "Dune",
     "year": 2021,
-    "released": "2021-09-03",
+    "released": "2021-10-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 438631,
     "genres": [
      "Action",
@@ -12536,7 +12628,8 @@
     "id": "tt1375666",
     "name": "Inception",
     "year": 2010,
-    "released": "2010-07-08",
+    "released": "2010-07-16",
+    "releasedFrom": "wikipedia",
     "tmdb": 27205,
     "genres": [
      "Action",
@@ -12557,7 +12650,8 @@
     "id": "tt0816692",
     "name": "Interstellar",
     "year": 2014,
-    "released": "2014-10-26",
+    "released": "2014-11-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 157336,
     "genres": [
      "Adventure",
@@ -12578,7 +12672,8 @@
     "id": "tt5013056",
     "name": "Dunkirk",
     "year": 2017,
-    "released": "2017-07-13",
+    "released": "2017-07-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 374720,
     "genres": [
      "Drama",
@@ -12597,7 +12692,8 @@
     "id": "tt6723592",
     "name": "Tenet",
     "year": 2020,
-    "released": "2020-08-13",
+    "released": "2020-08-26",
+    "releasedFrom": "wikipedia",
     "tmdb": 577922,
     "genres": [
      "Action",
@@ -12618,7 +12714,8 @@
     "id": "tt15398776",
     "name": "Oppenheimer",
     "year": 2023,
-    "released": "2023-07-11",
+    "released": "2023-07-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 872585,
     "genres": [
      "Thriller",
@@ -12637,7 +12734,8 @@
     "id": "tt33764258",
     "name": "The Odyssey",
     "year": 2026,
-    "released": "2026-07-06",
+    "released": "2026-07-17",
+    "releasedFrom": "wikipedia",
     "tmdb": 1368337,
     "genres": [
      "Action",
@@ -12697,7 +12795,8 @@
     "id": "tt0454876",
     "name": "Life of Pi",
     "year": 2012,
-    "released": "2012-12-20",
+    "released": "2012-11-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 87827,
     "genres": [
      "Adventure",
@@ -12773,7 +12872,8 @@
     "id": "tt1950186",
     "name": "Ford v Ferrari",
     "year": 2019,
-    "released": "2019-06-28",
+    "released": "2019-11-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 359724,
     "genres": [
      "Action",
@@ -12792,7 +12892,8 @@
     "id": "tt1745960",
     "name": "Top Gun: Maverick",
     "year": 2022,
-    "released": "2022-05-18",
+    "released": "2022-05-27",
+    "releasedFrom": "wikipedia",
     "tmdb": 361743,
     "genres": [
      "Action",
@@ -12812,7 +12913,8 @@
     "id": "tt0993846",
     "name": "The Wolf of Wall Street",
     "year": 2013,
-    "released": "2013-12-17",
+    "released": "2013-12-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 106646,
     "genres": [
      "Comedy",
@@ -12832,7 +12934,8 @@
     "id": "tt0343818",
     "name": "I, Robot",
     "year": 2004,
-    "released": "2004-07-07",
+    "released": "2004-07-16",
+    "releasedFrom": "wikipedia",
     "tmdb": 2048,
     "genres": [
      "Action",
@@ -12851,7 +12954,8 @@
     "id": "tt0480249",
     "name": "I Am Legend",
     "year": 2007,
-    "released": "2007-12-05",
+    "released": "2007-12-14",
+    "releasedFrom": "wikipedia",
     "tmdb": 6479,
     "genres": [
      "Action",
@@ -12910,7 +13014,8 @@
     "id": "tt0120338",
     "name": "Titanic",
     "year": 1997,
-    "released": "1997-11-01",
+    "released": "1997-12-19",
+    "releasedFrom": "wikipedia",
     "tmdb": 597,
     "genres": [
      "Drama",
@@ -12929,7 +13034,8 @@
     "id": "tt0111161",
     "name": "The Shawshank Redemption",
     "year": 1994,
-    "released": "1994-09-10",
+    "released": "1994-09-23",
+    "releasedFrom": "wikipedia",
     "tmdb": 278,
     "genres": [
      "Crime",
@@ -12948,7 +13054,8 @@
     "id": "tt0068646",
     "name": "The Godfather",
     "year": 1972,
-    "released": "1972-03-15",
+    "released": "1972-03-24",
+    "releasedFrom": "wikipedia",
     "tmdb": 238,
     "genres": [
      "Thriller",
@@ -13139,7 +13246,8 @@
     "id": "tt1049413",
     "name": "Up",
     "year": 2009,
-    "released": "2009-05-13",
+    "released": "2009-05-29",
+    "releasedFrom": "wikipedia",
     "tmdb": 14160,
     "genres": [
      "Adventure",
@@ -13179,7 +13287,8 @@
     "id": "tt0373074",
     "name": "Kung Fu Hustle",
     "year": 2004,
-    "released": "2004-02-10",
+    "released": "2004-12-23",
+    "releasedFrom": "wikipedia",
     "tmdb": 9470,
     "genres": [
      "Action",
@@ -13240,7 +13349,8 @@
     "id": "tt5700672",
     "name": "Train to Busan",
     "year": 2016,
-    "released": "2016-05-13",
+    "released": "2016-07-20",
+    "releasedFrom": "wikipedia",
     "tmdb": 396535,
     "genres": [
      "Action",
@@ -13260,7 +13370,8 @@
     "id": "tt29927663",
     "name": "The Great Flood",
     "year": 2025,
-    "released": "2025-09-18",
+    "released": "2025-12-19",
+    "releasedFrom": "wikipedia",
     "tmdb": 982843,
     "genres": [
      "Sci-Fi"
@@ -13741,7 +13852,8 @@
     "id": "tt13927994",
     "name": "Salaar",
     "year": 2023,
-    "released": "2023-09-28",
+    "released": "2023-12-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 770906,
     "genres": [
      "Action",
@@ -13959,7 +14071,8 @@
     "id": "tt5954088",
     "name": "Commando 2",
     "year": 2017,
-    "released": "2017-01-06",
+    "released": "2017-03-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 444713,
     "genres": [
      "Action",
@@ -13978,7 +14091,8 @@
     "id": "tt8983168",
     "name": "Commando 3",
     "year": 2019,
-    "released": "2019-09-20",
+    "released": "2019-11-29",
+    "releasedFrom": "wikipedia",
     "tmdb": 606599,
     "genres": [
      "Action"
@@ -14422,7 +14536,8 @@
     "id": "tt2424988",
     "name": "Gabbar Is Back",
     "year": 2015,
-    "released": "2015-01-23",
+    "released": "2015-05-01",
+    "releasedFrom": "wikipedia",
     "tmdb": 337876,
     "genres": [
      "Action",
@@ -14743,7 +14858,8 @@
     "id": "tt3159708",
     "name": "Welcome Back",
     "year": 2015,
-    "released": "2015-01-23",
+    "released": "2015-09-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 357563,
     "genres": [
      "Comedy"
@@ -14865,7 +14981,8 @@
     "id": "tt0137523",
     "name": "Fight Club",
     "year": 1999,
-    "released": "1999-09-10",
+    "released": "1999-10-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 550,
     "genres": [
      "Thriller",
@@ -14884,7 +15001,8 @@
     "id": "tt7784604",
     "name": "Hereditary",
     "year": 2018,
-    "released": "2018-01-21",
+    "released": "2018-06-08",
+    "releasedFrom": "wikipedia",
     "tmdb": 493922,
     "genres": [
      "Horror",
@@ -14903,7 +15021,8 @@
     "id": "tt26657236",
     "name": "Backrooms",
     "year": 2026,
-    "released": "2026-05-07",
+    "released": "2026-05-29",
+    "releasedFrom": "wikipedia",
     "tmdb": 1083381,
     "genres": [
      "Adventure",
@@ -14924,7 +15043,8 @@
     "id": "tt11378946",
     "name": "Michael",
     "year": 2026,
-    "released": "2026-04-10",
+    "released": "2026-04-22",
+    "releasedFrom": "wikipedia",
     "tmdb": 936075,
     "genres": [
      "Drama",
@@ -14943,7 +15063,8 @@
     "id": "tt37287335",
     "name": "Obsession",
     "year": 2025,
-    "released": "2025-09-05",
+    "released": "2026-05-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 1339713,
     "genres": [
      "Horror"
@@ -15652,7 +15773,8 @@
     "id": "tt3405236",
     "name": "Raees",
     "year": 2017,
-    "released": "2017-02-02",
+    "released": "2017-01-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 363343,
     "genres": [
      "Action",
@@ -15837,7 +15959,8 @@
     "id": "tt0405508",
     "name": "Rang De Basanti",
     "year": 2006,
-    "released": "2006-06-29",
+    "released": "2006-01-26",
+    "releasedFrom": "wikipedia",
     "tmdb": 7913,
     "genres": [
      "Comedy",
@@ -15877,7 +16000,8 @@
     "id": "tt21626284",
     "name": "Lost Ladies",
     "year": 2023,
-    "released": "2023-09-08",
+    "released": "2024-03-01",
+    "releasedFrom": "wikipedia",
     "tmdb": 1163194,
     "genres": [
      "Comedy",
@@ -16103,7 +16227,8 @@
     "id": "tt6967980",
     "name": "Seeking True Love",
     "year": 2017,
-    "released": "2017-07-21",
+    "released": "2017-08-18",
+    "releasedFrom": "wikipedia",
     "tmdb": 467106,
     "genres": [
      "Comedy",
@@ -16416,7 +16541,8 @@
     "id": "tt0050188",
     "name": "Mother India",
     "year": 1957,
-    "released": "1957-02-14",
+    "released": "1957-10-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 917,
     "genres": [
      "Drama"
@@ -16528,7 +16654,8 @@
     "id": "tt0403935",
     "name": "Action Jackson",
     "year": 2014,
-    "released": "2014-06-06",
+    "released": "2014-12-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 308165,
     "genres": [
      "Action",
@@ -16547,7 +16674,8 @@
     "id": "tt6791730",
     "name": "Tumhari Sulu",
     "year": 2017,
-    "released": "2017-12-01",
+    "released": "2017-11-17",
+    "releasedFrom": "wikipedia",
     "tmdb": 460844,
     "genres": [
      "Comedy",
@@ -16919,7 +17047,8 @@
     "id": "tt7618184",
     "name": "Mulk",
     "year": 2018,
-    "released": "2018-05-13",
+    "released": "2018-08-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 526090,
     "genres": [
      "Drama"
@@ -17619,7 +17748,8 @@
     "id": "tt1922777",
     "name": "Sinister",
     "year": 2012,
-    "released": "2012-03-11",
+    "released": "2012-10-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 82507,
     "genres": [
      "Horror",
@@ -17680,7 +17810,8 @@
     "id": "tt0116629",
     "name": "Independence Day",
     "year": 1996,
-    "released": "1996-09-19",
+    "released": "1996-07-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 602,
     "genres": [
      "Action",
@@ -17722,7 +17853,8 @@
     "id": "tt1483013",
     "name": "Oblivion",
     "year": 2013,
-    "released": "2013-03-26",
+    "released": "2013-04-19",
+    "releasedFrom": "wikipedia",
     "tmdb": 75612,
     "genres": [
      "Action",
@@ -17762,7 +17894,8 @@
     "id": "tt1634106",
     "name": "Bloodshot",
     "year": 2020,
-    "released": "2020-03-05",
+    "released": "2020-03-13",
+    "releasedFrom": "wikipedia",
     "tmdb": 338762,
     "genres": [
      "Superhero",
@@ -18088,7 +18221,8 @@
     "id": "tt0118689",
     "name": "Bean",
     "year": 1997,
-    "released": "1997-07-03",
+    "released": "1997-08-01",
+    "releasedFrom": "wikipedia",
     "tmdb": 1281,
     "genres": [
      "Comedy"
@@ -18125,7 +18259,8 @@
     "id": "tt1320253",
     "name": "The Expendables",
     "year": 2010,
-    "released": "2010-08-03",
+    "released": "2010-08-13",
+    "releasedFrom": "wikipedia",
     "tmdb": 27578,
     "genres": [
      "Action",
@@ -18144,7 +18279,8 @@
     "id": "tt1764651",
     "name": "The Expendables 2",
     "year": 2012,
-    "released": "2012-08-08",
+    "released": "2012-08-17",
+    "releasedFrom": "wikipedia",
     "tmdb": 76163,
     "genres": [
      "Action",
@@ -18163,7 +18299,8 @@
     "id": "tt2333784",
     "name": "The Expendables 3",
     "year": 2014,
-    "released": "2014-08-04",
+    "released": "2014-08-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 138103,
     "genres": [
      "Action",
@@ -18397,7 +18534,8 @@
     "id": "tt0027977",
     "name": "Modern Times",
     "year": 1936,
-    "released": "1936-02-05",
+    "released": "1936-02-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 3082,
     "genres": [
      "Comedy",
@@ -18417,7 +18555,8 @@
     "id": "tt0021749",
     "name": "City Lights",
     "year": 1931,
-    "released": "1931-01-30",
+    "released": "1931-03-07",
+    "releasedFrom": "wikipedia",
     "tmdb": 901,
     "genres": [
      "Comedy",
@@ -18457,7 +18596,8 @@
     "id": "tt12593682",
     "name": "Bullet Train",
     "year": 2022,
-    "released": "2022-07-18",
+    "released": "2022-08-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 718930,
     "genres": [
      "Action",
@@ -18538,7 +18678,8 @@
     "id": "tt4495098",
     "name": "Gran Turismo",
     "year": 2023,
-    "released": "2023-08-09",
+    "released": "2023-08-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 980489,
     "genres": [
      "Action",
@@ -18598,7 +18739,8 @@
     "id": "tt0433035",
     "name": "Real Steel",
     "year": 2011,
-    "released": "2011-09-06",
+    "released": "2011-10-07",
+    "releasedFrom": "wikipedia",
     "tmdb": 39254,
     "genres": [
      "Action",
@@ -18618,7 +18760,8 @@
     "id": "tt1631867",
     "name": "Edge of Tomorrow",
     "year": 2014,
-    "released": "2014-05-29",
+    "released": "2014-06-06",
+    "releasedFrom": "wikipedia",
     "tmdb": 137113,
     "genres": [
      "Action",
@@ -18717,7 +18860,8 @@
     "id": "tt0448157",
     "name": "Hancock",
     "year": 2008,
-    "released": "2008-06-16",
+    "released": "2008-07-02",
+    "releasedFrom": "wikipedia",
     "tmdb": 8960,
     "genres": [
      "Superhero",
@@ -18738,7 +18882,8 @@
     "id": "tt1440129",
     "name": "Battleship",
     "year": 2012,
-    "released": "2012-04-03",
+    "released": "2012-05-18",
+    "releasedFrom": "wikipedia",
     "tmdb": 44833,
     "genres": [
      "Action",
@@ -18777,7 +18922,8 @@
     "id": "tt2872732",
     "name": "Lucy",
     "year": 2014,
-    "released": "2014-07-25",
+    "released": "2014-08-06",
+    "releasedFrom": "wikipedia",
     "tmdb": 240832,
     "genres": [
      "Action",
@@ -18839,7 +18985,8 @@
     "id": "tt1454468",
     "name": "Gravity",
     "year": 2013,
-    "released": "2013-08-28",
+    "released": "2013-10-04",
+    "releasedFrom": "wikipedia",
     "tmdb": 49047,
     "genres": [
      "Horror",
@@ -18881,7 +19028,8 @@
     "id": "tt0160127",
     "name": "Charlie's Angels",
     "year": 2000,
-    "released": "2000-10-22",
+    "released": "2000-11-03",
+    "releasedFrom": "wikipedia",
     "tmdb": 4327,
     "genres": [
      "Action",
@@ -19002,7 +19150,8 @@
     "id": "tt26581740",
     "name": "Weapons",
     "year": 2025,
-    "released": "2025-01-09",
+    "released": "2025-08-08",
+    "releasedFrom": "wikipedia",
     "tmdb": 1078605,
     "genres": [
      "Horror",
@@ -19023,7 +19172,8 @@
     "id": "tt1211956",
     "name": "Escape Plan",
     "year": 2013,
-    "released": "2013-07-18",
+    "released": "2013-10-18",
+    "releasedFrom": "wikipedia",
     "tmdb": 107846,
     "genres": [
      "Action",
@@ -19115,7 +19265,8 @@
     "id": "tt2321163",
     "name": "ABCD (Any Body Can Dance)",
     "year": 2013,
-    "released": "2013-05-12",
+    "released": "2013-02-08",
+    "releasedFrom": "wikipedia",
     "tmdb": 157293,
     "genres": [
      "Drama",
@@ -20029,7 +20180,8 @@
     "id": "tt0477080",
     "name": "Unstoppable",
     "year": 2010,
-    "released": "2010-10-26",
+    "released": "2010-11-12",
+    "releasedFrom": "wikipedia",
     "tmdb": 44048,
     "genres": [
      "Action",
@@ -20087,7 +20239,8 @@
     "id": "tt0816711",
     "name": "World War Z",
     "year": 2013,
-    "released": "2013-06-02",
+    "released": "2013-06-21",
+    "releasedFrom": "wikipedia",
     "tmdb": 72190,
     "genres": [
      "Action",
@@ -20226,7 +20379,8 @@
     "id": "tt2350496",
     "name": "The Lunchbox",
     "year": 2013,
-    "released": "2013-05-19",
+    "released": "2013-09-20",
+    "releasedFrom": "wikipedia",
     "tmdb": 191714,
     "genres": [
      "Drama",
@@ -21893,7 +22047,8 @@
     "id": "tt28259207",
     "name": "Kill",
     "year": 2023,
-    "released": "2023-09-07",
+    "released": "2024-07-05",
+    "releasedFrom": "wikipedia",
     "tmdb": 1160018,
     "genres": [
      "Action",
@@ -21963,7 +22118,8 @@
     "id": "tt5542802",
     "name": "Raabta",
     "year": 2017,
-    "released": "2017-02-10",
+    "released": "2017-06-09",
+    "releasedFrom": "wikipedia",
     "tmdb": 456562,
     "genres": [
      "Romance"
@@ -21981,7 +22137,8 @@
     "id": "tt7027278",
     "name": "Kedarnath",
     "year": 2018,
-    "released": "2018-11-23",
+    "released": "2018-12-07",
+    "releasedFrom": "wikipedia",
     "tmdb": 465656
    },
    "poster": "film-kedarnath.webp"
@@ -22261,7 +22418,8 @@
     "id": "tt31378509",
     "name": "Dune: Part Three",
     "year": 2026,
-    "released": "2026-12-02",
+    "released": "2026-12-18",
+    "releasedFrom": "wikipedia",
     "tmdb": 1170608,
     "genres": [
      "Sci-Fi"
@@ -22299,7 +22457,8 @@
     "id": "tt4172430",
     "name": "13 Hours",
     "year": 2016,
-    "released": "2016-03-03",
+    "released": "2016-01-15",
+    "releasedFrom": "wikipedia",
     "tmdb": 300671,
     "genres": [
      "Action",
@@ -22397,7 +22556,7 @@
     "id": "tt4088588",
     "name": "Rainbow",
     "year": 2015,
-    "released": "2015-02-08",
+    "released": "2016-06-17",
     "releasedFrom": "wikipedia",
     "tmdb": 320873,
     "genres": [
@@ -23065,7 +23224,8 @@
     "id": "tt1098327",
     "name": "Dragonball: Evolution",
     "year": 2009,
-    "released": "2009-03-13",
+    "released": "2009-04-10",
+    "releasedFrom": "wikipedia",
     "tmdb": 14164,
     "genres": [
      "Action",
@@ -23366,7 +23526,8 @@
     "id": "tt3741834",
     "name": "Lion",
     "year": 2016,
-    "released": "2016-09-10",
+    "released": "2016-11-25",
+    "releasedFrom": "wikipedia",
     "tmdb": 334543,
     "genres": [
      "Drama"
@@ -23385,7 +23546,7 @@
     "id": "tt5461944",
     "name": "Hotel Mumbai",
     "year": 2018,
-    "released": "2018-09-07",
+    "released": "2019-03-14",
     "releasedFrom": "wikipedia",
     "tmdb": 416144,
     "genres": [

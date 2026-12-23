@@ -2,7 +2,7 @@
 // importing site's own documentation, checked on 19 Dec 2026 (DESIGN.md lists the sources):
 // Letterboxd's import CSV, Simkl's import CSV, and the MyAnimeList XML layout that MyAnimeList exports
 // and that MyAnimeList, AniList, Kitsu and Simkl import.
-import { KIND, STATUS } from './shared.js?v=11';
+import { KIND, STATUS } from './shared.js?v=12';
 
 const cell = v => { const s = v == null ? '' : String(v); return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s; };
 // Letterboxd and Simkl read plain UTF-8; only the spreadsheet copy starts with a byte-order mark, so Excel shows accents right.

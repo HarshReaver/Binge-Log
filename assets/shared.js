@@ -79,8 +79,11 @@ export function infoLinks(info) {
   return [];
 }
 export const SOURCE_NAME = { anilist: 'AniList', tvmaze: 'TVmaze', wikipedia: 'Wikipedia', imdb: 'IMDb', kitsu: 'Kitsu', mal: 'MyAnimeList', tmdb: 'TMDB', tvdb: 'TheTVDB' };
-// Release date for release order: the exact day where known (films, from Wikidata), else the year.
+// Release date for release order: the exact day where known (films), else the year.
 export function released(it) { const i = it.info || {}; return i.released || (i.year ? i.year + '-12-31' : '9999'); }
+// The year the site shows. A film shows the year it opened, because the shelves run by opening day ("Show opening year", Harsh, 23 Dec 2026).
+// info.year stays the year a film is known by (Kill is a 2023 film that opened in 2024): exports, imports and the admin page match on that one.
+export function shownYear(it) { const i = it.info || {}, r = (i.released || '').slice(0, 4); return (it.kind === 'film' && r) || i.year || r; }
 // Every title id in a franchise, in watch order, each once (sections, then their subsections).
 export function frIds(f) {
   const out = [];
@@ -93,7 +96,7 @@ export function frIds(f) {
 const HUES = ['#2f5f73', '#6e4436', '#3f5a3a', '#4d5866', '#73592c', '#2f4f6e', '#6b3a4b', '#3c5f5a'];
 export function hue(t) { let h = 0; for (const c of String(t)) h = (h * 31 + c.codePointAt(0)) >>> 0; return HUES[h % HUES.length]; }
 export function genPoster(it, cls) {
-  const info = it.info || {}, y = info.year || (info.released || '').slice(0, 4);
+  const y = shownYear(it);
   return `<span class="${cls} gp" style="--h:${hue(it.title)}" data-l="${esc(letter(it.title))}" aria-hidden="true"><span class="gp-k">${esc([KIND[it.kind], y].filter(Boolean).join(' · '))}</span><span class="gp-n">${esc(it.title)}</span></span>`;
 }
 // Harsh's green in the original doc (1 Dec 2026): shows from his childhood, watched an episode here and there.

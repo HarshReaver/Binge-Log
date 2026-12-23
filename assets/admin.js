@@ -2,8 +2,8 @@
 if (window.top !== window.self) { document.documentElement.textContent = ''; throw new Error('Binge Log admin cannot run inside a frame.'); }
 // Binge Log admin: add, edit and delete titles by committing data/list.json (and posters)
 // to HarshReaver/Binge-Log through the GitHub API. The token lives only in this browser.
-import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=11';
-import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=3';
+import { KIND, GROUPS, FORMATS, when, esc, sortKey, slug, letter, posterSrc, frIds, FR_GROUPS, frGroup } from './shared.js?v=12';
+import { readBingeJSON, readMAL, gunzip, readAniList, readLetterboxd, readIMDb, readCSV, searchFilms, filmFacts } from './importers.js?v=4';
 
 const OWNER = 'HarshReaver', REPO = 'Binge-Log', BRANCH = 'main', LIST = 'data/list.json';
 const LOCAL = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
@@ -506,11 +506,12 @@ function newId(kind, status, title, taken) {
   if (taken) taken.add(id);
   return id;
 }
-// A film from Wikipedia gets its IMDb and TMDB ids, first release day and genres from Wikidata before it is saved.
+// Before a film is saved it gets its IMDb and TMDB ids and genres from Wikidata, and its release day from its Wikipedia article.
 function withFacts(c) {
   if (!c || !c.film) return Promise.resolve(c);
-  if (!c.factsP) c.factsP = (c.wd ? filmFacts(c.wd) : Promise.resolve(null)).then(f => {
-    if (f) c.info = { src: 'imdb', id: f.imdb, name: c.label, year: f.released ? +f.released.slice(0, 4) : c.info.year, released: f.released || undefined, tmdb: f.tmdb || undefined, genres: f.genres };
+  if (!c.factsP) c.factsP = filmFacts(c.wd, c.info.name, c.info.year).then(f => {
+    const day = { year: c.info.year || (f.released ? +f.released.slice(0, 4) : null), released: f.released || undefined, releasedFrom: f.releasedFrom };
+    c.info = f.imdb ? { src: 'imdb', id: f.imdb, name: c.label, ...day, tmdb: f.tmdb || undefined, genres: f.genres } : { ...c.info, ...day };
     return c;
   }, () => c);
   return c.factsP;
@@ -1026,7 +1027,7 @@ function cleanInfo(i) {
   const str = v => typeof v === 'string' ? v.slice(0, 200) : undefined, num = v => v !== null && v !== '' && Number.isFinite(+v) ? +v : undefined;
   const o = { src: ['anilist', 'tvmaze', 'imdb', 'wikipedia', 'kitsu', 'mal'].includes(i.src) ? i.src : undefined, id: typeof i.id === 'number' ? i.id : str(i.id),
     mal: num(i.mal), name: str(i.name), format: str(i.format), eps: num(i.eps), year: num(i.year), net: str(i.net), tmdb: num(i.tmdb),
-    released: /^\d{4}-\d{2}-\d{2}$/.test(i.released || '') ? i.released : undefined,
+    released: /^\d{4}-\d{2}-\d{2}$/.test(i.released || '') ? i.released : undefined, releasedFrom: i.releasedFrom === 'wikipedia' ? 'wikipedia' : undefined,
     genres: Array.isArray(i.genres) ? i.genres.filter(g => typeof g === 'string').slice(0, 8) : undefined,
     page: typeof i.page === 'string' && /^https:\/\/en\.wikipedia\.org\/wiki\//.test(i.page) ? i.page : undefined };
   return o.src ? JSON.parse(JSON.stringify(o)) : undefined;
