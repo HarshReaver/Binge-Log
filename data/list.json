@@ -23090,6 +23090,21 @@
     "genres": []
    },
    "poster": "film-o-m-operation-mole.webp"
+  },
+  {
+   "id": "film-bhool-chuk-maaf",
+   "title": "Bhool Chuk Maaf",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt32058735",
+    "name": "Bhool Chuk Maaf",
+    "year": 2023,
+    "released": "2023-01-01",
+    "tmdb": 1301632,
+    "genres": []
+   }
   }
  ],
  "franchises": [
@@ -25027,7 +25042,8 @@
       "film-policegiri",
       "film-sarbjit",
       "film-motichoor-chaknachoor",
-      "film-o-m-operation-mole"
+      "film-o-m-operation-mole",
+      "film-bhool-chuk-maaf"
      ]
     }
    ]
