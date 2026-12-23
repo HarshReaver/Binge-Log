@@ -23106,6 +23106,23 @@
     "genres": []
    },
    "poster": "film-bhool-chuk-maaf.webp"
+  },
+  {
+   "id": "film-prahaar-the-untold-story-of-ujjwal-nikam",
+   "title": "Prahaar: The Untold Story of Ujjwal Nikam",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt28773062",
+    "name": "Prahaar: The Untold Story of Ujjwal Nikam",
+    "year": 2026,
+    "released": "2026-10-16",
+    "tmdb": 1081010,
+    "genres": []
+   },
+   "posterFrom": "wikipedia",
+   "poster": "film-prahaar-the-untold-story-of-ujjwal-nikam.webp"
   }
  ],
  "franchises": [
@@ -25044,7 +25061,8 @@
       "film-sarbjit",
       "film-motichoor-chaknachoor",
       "film-o-m-operation-mole",
-      "film-bhool-chuk-maaf"
+      "film-bhool-chuk-maaf",
+      "film-prahaar-the-untold-story-of-ujjwal-nikam"
      ]
     }
    ]
