@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -24536,6 +24536,22 @@
     "name": "Amit Bhadana LL.B",
     "year": 2022
    }
+  },
+  {
+   "id": "film-chor-nikal-ke-bhaga",
+   "title": "Chor Nikal Ke Bhaga",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt22297828",
+    "name": "Chor Nikal Ke Bhaga",
+    "year": 2023,
+    "released": "2023-03-24",
+    "releasedFrom": "wikipedia",
+    "tmdb": 1018228,
+    "genres": []
+   }
   }
  ],
  "franchises": [
@@ -26537,7 +26553,8 @@
       "film-gangaajal",
       "film-billa",
       "film-players",
-      "film-rebel"
+      "film-rebel",
+      "film-chor-nikal-ke-bhaga"
      ]
     }
    ]
