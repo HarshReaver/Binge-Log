@@ -42,7 +42,7 @@ a { color: var(--accent); }
 .iconbtn { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line2); background: var(--surface); border-radius: 8px; cursor: pointer; }
 .iconbtn:hover { background: var(--raise); }
 .iconbtn .fill { fill: currentColor; stroke: none; }
-.lede { color: var(--muted); margin: 8px 0 18px; max-width: 64ch; }
+.lede { color: var(--muted); margin: 8px 0 18px; max-width: 72ch; }
 
 /* watching now */
 .now { margin: 0 0 18px; padding: 14px 0 6px; border-top: 1px solid var(--line); }
@@ -62,6 +62,9 @@ a { color: var(--accent); }
 .tabs.searching button { opacity: .55; }
 .bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 12px 0 4px; }
 .bar-gap { flex: 1; }
+.jump { display: flex; margin-left: -8px; }
+.jump button { min-height: 40px; padding: 0 8px; border: 0; background: none; color: var(--muted); font-weight: 600; font-size: 14px; white-space: nowrap; cursor: pointer; }
+.jump button:hover { color: var(--fg); }
 .sel { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 14px; }
 .sel select { height: 40px; border: 1px solid var(--ctl); background: var(--surface); border-radius: 6px; padding: 0 30px 0 10px; color: var(--fg); max-width: 210px; cursor: pointer; }
 .btn { min-height: 40px; padding: 0 14px; border: 1px solid var(--line2); background: var(--surface); border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 14px; color: var(--fg); }
@@ -231,7 +234,12 @@ dialog::backdrop { background: var(--dim); }
   .card .ph { font-size: 24px; }
   .card .ct { font-size: 12.5px; margin-top: 6px; overflow-wrap: anywhere; } /* never cut: two lines hid which JoJo or Doraemon it was */
   .card .cw { font-size: 12px; }
-  .bar { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .bar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; } /* the menus in halves, the buttons in thirds: two rows, not three, above the posters */
+  .bar > .sel { grid-column: span 3; }
+  .bar > .btn { grid-column: span 2; padding: 0 6px; }
+  .jump { grid-column: 1 / -1; margin: -6px; overflow-x: auto; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+  .jump button { padding: 0 6px; font-size: 13.5px; } /* all six fit a 360 px phone */
   .sel span { display: none; }
   .sel select { width: 100%; max-width: none; }
   .bar [data-pickbtn] { grid-column: 1 / -1; }
@@ -253,6 +261,8 @@ dialog::backdrop { background: var(--dim); }
   .row, .btn, .viewsw button, .iconbtn { transition: background-color .15s ease; }
   .card .poster { transition: transform .2s ease, opacity .35s ease; }
   .card:hover .poster { transform: translateY(-3px); }
+  .peek { transition: transform .2s ease; }
+  summary:hover > .peek { transform: translateY(-3px); }
   dialog[open] { animation: rise .2s ease-out; }
   @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 }
@@ -288,6 +298,27 @@ html { scroll-padding-top: 60px; }
 .fr[open] > summary::after { transform: rotate(-135deg); }
 .fr > summary:hover h3 { text-decoration: underline; text-underline-offset: 3px; }
 .fr-in { padding: 0 0 4px; }
+/* Movies in Posters view: a shelf is a tile of up to three of its posters, the front one whole. Opened, it takes a row of its own and the
+   tiles after it close the gap (dense). (Harsh, 25 Dec 2026) */
+.shelves { --pw: 104px; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); grid-auto-flow: row dense; gap: 20px 16px; padding: 6px 0 18px; }
+.shelves > .fr { border-top: 0; min-width: 0; }
+.shelves > .fr[open] { grid-column: 1 / -1; border: solid var(--line); border-width: 1px 0; }
+.shelves > .fr[open] .peek { display: none; }
+.shelves > .fr:not([open]) > summary { display: block; padding: 0; border-radius: 8px; }
+.shelves > .fr:not([open]) > summary::after { content: none; }
+.shelves > .fr:not([open]) > summary h3 { margin-top: 8px; font-size: 14px; line-height: 1.3; }
+.shelves > .fr:not([open]) > summary .c { font-size: 13px; }
+.shelves > .fr:not([open]) > summary:hover h3 { text-decoration: none; color: var(--accent); }
+.peek { display: flex; isolation: isolate; }
+.peek > span { flex: none; position: relative; width: var(--pw); aspect-ratio: 2 / 3; border-radius: 8px; overflow: hidden; background: var(--raise); border-right: 2px solid var(--bg); }
+.peek > span:nth-child(1) { z-index: 2; }
+.peek > span:nth-child(2) { z-index: 1; }
+.peek > span:last-child { border-right: 0; }
+.peek.n2 > span + span { margin-left: min(2px, calc(100% - 2 * var(--pw))); }
+.peek.n3 > span + span { margin-left: min(2px, calc((100% - var(--pw)) / 2 - var(--pw))); }
+.peek .poster { display: block; width: 100%; height: 100%; object-fit: cover; }
+.peek .ph { display: grid; font-size: 28px; }
+@media (max-width: 560px) { .shelves { --pw: 88px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; } }
 /* A Standalone shelf sits side by side in list view so it stays short (Harsh, 19 Dec 2026: "put them side by side to not make the list too long"). */
 .fr-side .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr)); column-gap: 28px; }
 .fr-side .list li:first-child .row, .fr-side .list li:hover + li .row { border-top-color: var(--line); }
@@ -323,7 +354,6 @@ html { scroll-padding-top: 60px; }
 .xp-ts label { display: flex; align-items: baseline; gap: 10px; padding: 6px 0; font-size: 14px; cursor: pointer; }
 .xp-ts input { align-self: center; }
 .xp-ts small { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
-@media (max-width: 560px) { .bar [data-export] { grid-column: auto; } }
 
 /* Backdrop: the title you point at, blurred and dimmed behind the page (Harsh, 19 Dec 2026: "there should be something in the background"; he picked poster art). */
 .backdrop { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }

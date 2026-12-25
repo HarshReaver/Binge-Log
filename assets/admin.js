@@ -734,7 +734,7 @@ function dropFromFranchises(list, id) { (list.franchises || []).forEach(f => eac
 function frPlaces(id) {
   const out = [];
   ((data && data.franchises) || []).forEach(f => secOptions(f).forEach(([p, n]) => {
-    if ((secAt(f, p).items || []).includes(id)) out.push(f.name + (f.sections.length > 1 || n.includes(' › ') ? ' › ' + n : ''));
+    if ((secAt(f, p).items || []).includes(id)) out.push(frLabel(f) + (f.sections.length > 1 || n.includes(' › ') ? ' › ' + n : ''));
   }));
   return out;
 }
@@ -746,10 +746,18 @@ function frHelp(id) {
   const inn = id ? frPlaces(id) : [];
   $('[data-fr-help]').textContent = inn.length ? 'In ' + inn.join(', ') + '. Picking another place moves it there: a movie sits in one place only.' : 'Picking one adds the title to the end of that section. Change its place under Movies.';
 }
+// Both franchise lists: the Standalone shelves on top, where most movies go, then each group named once with its franchises under it. A heading
+// per franchise had made 238 lines of 119 (Harsh, 25 Dec 2026: "shows every subsection with its section name again and again").
+const isSolo = f => /^standalone$/i.test(f.name);
+const frLabel = f => isSolo(f) ? `${FR_GROUPS[frGroup(f)]} ${f.name}` : f.name; // four groups have a Standalone: the closed list has to say whose
+function frOptions(list, opts) {
+  const groups = Object.keys(FR_GROUPS), solos = list.filter(isSolo).sort((x, y) => groups.indexOf(frGroup(x)) - groups.indexOf(frGroup(y)));
+  return solos.map(opts).join('') + inGroups(list.filter(f => !isSolo(f))).map(([g, fs]) => `<optgroup label="${esc(FR_GROUPS[g])}">${fs.map(opts).join('')}</optgroup>`).join('');
+}
 function fillFrSelect() {
   const sel = F.fr, keep = sel.value;
-  sel.innerHTML = '<option value="">None</option>' + inGroups((data.franchises || []).filter(f => !f.link && (f.sections || []).length)).flatMap(([g, fs]) => fs.map(f =>
-    `<optgroup label="${esc(FR_GROUPS[g] + ': ' + f.name)}">${secOptions(f).map(([p, n]) => `<option value="${esc(f.id + '|' + p)}">${esc(n)}</option>`).join('')}</optgroup>`)).join('');
+  sel.innerHTML = '<option value="">None</option>' + frOptions((data.franchises || []).filter(f => !f.link && (f.sections || []).length), f => secOptions(f).map(([p, n], i, all) =>
+    `<option value="${esc(f.id + '|' + p)}">${esc(all.length > 1 ? `${frLabel(f)} › ${n}` : frLabel(f))}</option>`).join(''));
   sel.value = keep;
   if (sel.value !== keep) sel.value = '';
 }
@@ -761,12 +769,12 @@ function refreshAll() {
 const frPick = $('[data-fr-pick]'), frEd = $('[data-fr-ed]'), frSecs = $('[data-fr-secs]'), frStatus = $('[data-fr-status]');
 let fe = null, feDirty = false; // a working copy of the franchise being edited, and whether it has unsaved changes
 const itemById = id => data.items.find(x => x.id === id);
-const byName = (a, b) => /^standalone$/i.test(b.name) - /^standalone$/i.test(a.name) || sortKey(a.name).localeCompare(sortKey(b.name)); // a Standalone shelf leads its group, as on the public page
+const byName = (a, b) => sortKey(a.name).localeCompare(sortKey(b.name));
 const inGroups = list => Object.keys(FR_GROUPS).map(g => [g, list.filter(f => frGroup(f) === g).sort(byName)]).filter(([, fs]) => fs.length);
 function renderFrPick() {
   const list = data.franchises || [];
   frPick.innerHTML = (fe && fe.isNew ? `<option value="">${esc(fe.name.trim() || 'New franchise')} (not saved yet)</option>` : '')
-    + inGroups(list).map(([g, fs]) => `<optgroup label="${esc(FR_GROUPS[g])}">${fs.map(f => `<option value="${esc(f.id)}">${esc(f.name)} ${f.link ? '(link)' : `(${frIds(f).length})`}</option>`).join('')}</optgroup>`).join('');
+    + frOptions(list, f => `<option value="${esc(f.id)}">${esc(frLabel(f))} ${f.link ? '(link)' : `(${frIds(f).length})`}</option>`);
   frPick.value = fe ? (fe.isNew ? '' : fe.id) : '';
   frPick.disabled = !list.length && !fe;
 }

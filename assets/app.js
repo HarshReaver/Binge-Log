@@ -45,6 +45,7 @@ const TABS = {
   anime: { has: it => it.kind === 'anime' && it.status !== 'next', unit: 'series', sorts: [['new', 'Newest first'], ['old', 'Oldest first'], ['az', 'A to Z'], ['long', 'Longest watch']] },
   movies: { has: it => it.kind === 'movie' && it.status !== 'next', unit: 'movies', sorts: [['release', 'Release order'], ['az', 'A to Z']] }, // always by series
   web: { has: it => it.kind === 'web' && it.status !== 'next', unit: 'series', sorts: [['group', 'By group'], ['az', 'A to Z']] },
+  // Movies opens the site (Harsh, 25 Dec 2026: "not everyone watches anime series"): most of the list is movies, and more people know them.
   // Franchises: shelves in groups like Series, A to Z inside each group, titles in release order. Movies live only here:
   // no Movies tab, since he does not log standalone films (Harsh, 19 Dec 2026). No progress counts: a list, not a course.
   // Release order only: "don't give watch order. just keep release order for movies" (Harsh, 20 Dec 2026). With one order the menu hides.
@@ -56,7 +57,7 @@ const TABS = {
 // Anime movie series that keep Harsh's list order, the Indian one, under Release order: "keep this option for just doraemon and shinchan"
 // (20 Dec 2026). Their years jump about, so the section heading says "Indian order".
 const INDIAN_ORDER = new Set(['Doraemon', 'Shinchan']);
-const state = { tab: 'anime', q: '', sort: {}, genre: '', view: store('bl-view2') === 'list' ? 'list' : 'grid', open: {} };
+const state = { tab: 'franchises', q: '', sort: {}, genre: '', view: store('bl-view2') === 'list' ? 'list' : 'grid', open: {} };
 let items = [], byId = new Map(), current = [], franchises = [], frOf = new Map();
 const panel = $('#panel');
 const az = (a, b) => sortKey(a.title).localeCompare(sortKey(b.title));
@@ -131,7 +132,7 @@ function section(key, title, arr, opts = {}) {
 }
 
 /* ---------- toolbar ---------- */
-const bar = $('[data-bar]'), sortSel = $('[data-sort]'), genreSel = $('[data-genre]');
+const bar = $('[data-bar]'), sortSel = $('[data-sort]'), genreSel = $('[data-genre]'), jump = $('[data-jump]');
 function fillBar() {
   if (state.tab === 'franchises') state.genre = ''; // no genre filter there
   sortSel.innerHTML = TABS[state.tab].sorts.map(([v, l]) => `<option value="${v}"${v === sortVal() ? ' selected' : ''}>${l}</option>`).join('');
@@ -143,16 +144,47 @@ function fillBar() {
   $('[data-pickbtn]').hidden = state.tab !== 'next';
   genreSel.closest('label').hidden = state.tab === 'franchises';
   sortSel.closest('label').hidden = TABS[state.tab].sorts.length < 2;
+  jump.hidden = state.tab !== 'franchises';
   bar.hidden = false;
 }
 sortSel.addEventListener('change', () => { state.sort[state.tab] = sortSel.value; render(); });
 genreSel.addEventListener('change', () => { state.genre = genreSel.value; render(); });
-$('[data-openall]').addEventListener('click', () => $$('details.sec, details.fr', panel).forEach(d => { d.open = true; }));
+$('[data-openall]').addEventListener('click', () => { fillAll(); $$('details.sec, details.fr', panel).forEach(d => { d.open = true; }); });
 $('[data-closeall]').addEventListener('click', () => $$('details.sec, details.fr', panel).forEach(d => { d.open = false; }));
-panel.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sec, details.fr')) state.open[state.tab + ':' + d.dataset.key] = d.open; }, true);
+panel.addEventListener('toggle', e => { const d = e.target; if (d.matches && d.matches('details.sec, details.fr')) { if (d.open) fill(d); state.open[state.tab + ':' + d.dataset.key] = d.open; } }, true);
+jump.addEventListener('click', e => { // a movie group, opened and brought to the top: the groups after Hollywood start far down the page
+  const b = e.target.closest('[data-g]'), d = b && $(`details[data-key="g-${b.dataset.g}"]`, panel);
+  if (!d) return;
+  d.open = true;
+  window.scrollTo(0, d.getBoundingClientRect().top + window.scrollY - $('[data-tabs]').offsetHeight); // at once: gliding past the shelves between would load all their posters
+  $('summary', d).focus({ preventScroll: true });
+});
+panel.addEventListener('click', e => {
+  const s = e.target.closest('.fr > summary');
+  if (!s) return;
+  fill(s.parentElement); // before it opens, so it never opens empty
+  // a poster shelf opens in a row of its own below its neighbours, and closes back into its place: follow it
+  if (s.closest('.shelves')) requestAnimationFrame(() => s.parentElement.scrollIntoView({ block: 'nearest', behavior: reduce.matches ? 'auto' : 'smooth' }));
+});
+
+/* ---------- closed shelves ---------- */
+// Movies opens the site with some 900 cards in shelves nobody has opened yet. Drawn with the rest, they made the first screen of posters
+// take 1.27 s instead of 0.92 s (a phone slowed down four times). So a closed shelf gets its cards in spare moments after that, or the moment it is opened.
+const later = new Map(); // shelf key -> its html, not drawn yet
+const idle = window.requestIdleCallback ? f => requestIdleCallback(f, { timeout: 1500 }) // Safari has none: short turns on a timer
+  : f => setTimeout(() => { const end = performance.now() + 8; f({ timeRemaining: () => end - performance.now() }); }, 50);
+let filling = false;
+function fill(d) { const html = later.get(d.dataset.key); if (html) { later.delete(d.dataset.key); $('.fr-in', d).innerHTML = html(); } }
+function fillAll() { if (later.size) $$('details.fr', panel).forEach(fill); }
+function fillSome(t) {
+  for (const d of $$('details.fr', panel)) if (later.has(d.dataset.key)) { fill(d); if (t.timeRemaining() < 4) break; }
+  filling = later.size > 0;
+  if (filling) idle(fillSome);
+}
 
 /* ---------- render ---------- */
 function render() {
+  later.clear();
   $('[data-tabs]').classList.toggle('searching', !!state.q);
   panel.setAttribute('aria-busy', 'false');
   if (state.q) return renderSearch();
@@ -177,23 +209,25 @@ function render() {
   } else if (t === 'franchises') {
     // Groups like the Series tab, each franchise a row of its own, A to Z inside a group so it is quick to find.
     grouped = true; current = [];
-    let first = true;
+    let first = true, jumps = '';
     Object.keys(FR_GROUPS).forEach(g => {
       const shelves = franchises.filter(f => frGroup(f) === g).sort(byShelf);
       let body = '';
       const groupFilms = new Set();
       const shown = shelves.filter(f => {
         if (f.link) { body += `<div class="fr fr-link"><a href="${esc(f.link)}" target="_blank" rel="noopener"><h3>${esc(f.name)}</h3><span class="c">${esc(f.note || '')}</span><span class="sr"> (opens in a new tab)</span></a></div>`; return true; }
-        const fb = frBody(f, s);
+        const fb = frBody(f, s, !state.open['franchises:fr-' + f.id]);
         if (!fb.arr.length) return false;
         current.push(...fb.arr); fb.arr.forEach(it => groupFilms.add(it.id));
-        body += frBlock(f, fb);
+        body += frBlock(f, fb, s);
         return true;
       });
       if (!shown.length) return;
-      html += section('g-' + g, FR_GROUPS[g], shown, { open: first, unit: 'franchises', body, small: true, more: groupFilms.size + (groupFilms.size === 1 ? ' movie' : ' movies') });
+      html += section('g-' + g, FR_GROUPS[g], shown, { open: first, unit: 'franchises', body: state.view === 'grid' ? `<div class="shelves">${body}</div>` : body, small: true, more: groupFilms.size + (groupFilms.size === 1 ? ' movie' : ' movies') });
+      jumps += `<button type="button" data-g="${g}">${esc(FR_GROUPS[g])}</button>`;
       first = false;
     });
+    jump.innerHTML = jumps;
     arr = current;
   } else if (t === 'web' && s === 'group') {
     grouped = true; current = [];
@@ -240,7 +274,7 @@ function render() {
   } else if ((t === 'next' && s === 'list') || (t === 'ongoing' && s === 'recent')) {
     grouped = true; current = [];
     const recent = (a, b) => (b.to || b.from || '').localeCompare(a.to || a.from || '') || b.i - a.i; // last watched first
-    [['anime', 'Anime series', 'series'], ['movie', 'Anime movies', 'movies'], ['film', 'Movies', 'movies'], ['web', 'Series', 'series']].forEach(([k, label, u]) => {
+    [['film', 'Movies', 'movies'], ['web', 'Series', 'series'], ['anime', 'Anime series', 'series'], ['movie', 'Anime movies', 'movies']].forEach(([k, label, u]) => { // the order of the tabs
       const list = arr.filter(x => x.kind === k);
       if (t === 'ongoing') list.sort(recent);
       if (!list.length) return;
@@ -263,9 +297,10 @@ function render() {
     $('[data-openall]').hidden = $('[data-closeall]').hidden = true;
   }
   panel.innerHTML = html;
+  if (later.size && !filling) { filling = true; idle(fillSome); }
 }
-// A franchise's sections and subsections, each a heading over its titles in release order.
-function frBody(f, s) {
+// A franchise's sections and subsections, each a heading over its titles in release order. bare: only which titles, for a shelf drawn later.
+function frBody(f, s, bare) {
   const arr = [];
   const one = f.sections.length === 1 && !(f.sections[0].sections || []).length;
   const walk = (secs, depth) => secs.map(sec => {
@@ -275,7 +310,7 @@ function frBody(f, s) {
     const inner = walk(sec.sections || [], depth + 1);
     if (!list.length && !inner) return '';
     const h = depth ? 'h5' : 'h4';
-    return `<div class="fr-sec${depth ? ' fr-sub' : ''}">${one ? '' : `<${h} class="fr-h">${esc(sec.name)}</${h}>`}${list.length ? listOf(list) : ''}${inner}</div>`;
+    return `<div class="fr-sec${depth ? ' fr-sub' : ''}">${one ? '' : `<${h} class="fr-h">${esc(sec.name)}</${h}>`}${list.length && !bare ? listOf(list) : ''}${inner}</div>`;
   }).join('');
   const html = walk(f.sections, 0);
   return { arr, html };
@@ -305,12 +340,22 @@ function srcLine(it, info) {
   }
   return `<p class="d-src">${t}.</p>`;
 }
-// One franchise inside its group: a row that opens like a year, with its own sections inside.
-function frBlock(f, fb) {
+// In Posters view a shelf shows its posters (Harsh, 25 Dec 2026: "it should be interesting for people to navigate"): the first film in front,
+// then one from the middle and the newest. Only films he has watched, so a shelf never passes a To-watch one off as seen.
+function peek(arr) {
+  if (state.view !== 'grid') return '';
+  const seen = arr.filter(it => it.status !== 'next'), l = seen.length ? seen : arr;
+  const few = l.length < 3 ? l : [l[0], l[l.length >> 1], l[l.length - 1]];
+  return `<span class="peek n${few.length}" aria-hidden="true">${few.map((it, i) => `<span>${pic(it, 'poster', 160, 240, i > 0 && few.length > 2)}</span>`).join('')}</span>`;
+}
+// One franchise inside its group: a row that opens like a year (in Posters view, a tile), with its own sections inside.
+function frBlock(f, fb, s) {
   const key = 'fr-' + f.id, open = !!state.open['franchises:' + key];
   const n = fb.arr.length, u = unitOf(fb.arr), unit = n === 1 ? u.replace(/s$/, '').replace(/^serie$/, 'series') : u;
-  return `<details class="fr" data-key="${esc(key)}" id="${esc(key)}"${open ? ' open' : ''}><summary><h3>${esc(f.name)}</h3><span class="c">${n} ${unit}</span></summary>`
-    + `<div class="fr-in${solo(f) ? ' fr-side' : ''}">${fb.html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p></div></details>`;
+  const inner = html => `${html}<p class="fr-tools"><button class="btn" type="button" data-export data-scope="fr:${esc(f.id)}">Export this franchise</button></p>`;
+  if (!open) later.set(key, () => inner(frBody(f, s).html));
+  return `<details class="fr" data-key="${esc(key)}" id="${esc(key)}"${open ? ' open' : ''}><summary data-art>${peek(fb.arr)}<h3>${esc(f.name)}</h3><span class="c">${n} ${unit}</span></summary>`
+    + `<div class="fr-in${solo(f) ? ' fr-side' : ''}">${open ? inner(fb.html) : ''}</div></details>`;
 }
 function unitOf(arr) {
   const films = arr.every(it => it.kind === 'film' || it.kind === 'movie'), series = arr.every(it => it.kind === 'anime' || it.kind === 'web');
@@ -454,10 +499,11 @@ dd.addEventListener('close', () => {
   if (pendingFr) { const id = pendingFr; pendingFr = null; pushed = false; history.replaceState(null, '', '#f/' + encodeURIComponent(id)); showFranchise(id); return; }
   if (pushed) { pushed = false; history.back(); }
   else if (/^#t\//.test(location.hash)) history.replaceState(null, '', '#' + state.tab);
-  // return to the title last shown (Next may have walked into a closed year: open it)
-  const back = dList[dIndex] && panel.querySelector(`[data-id="${CSS.escape(dList[dIndex].id)}"]`);
-  const sec = back && back.closest('details');
-  if (sec && !sec.open) sec.open = true;
+  // return to the title last shown (Next may have walked into a closed year, shelf or group: open it)
+  const find = () => dList[dIndex] && panel.querySelector(`[data-id="${CSS.escape(dList[dIndex].id)}"]`);
+  let back = find();
+  if (!back && later.size) { fillAll(); back = find(); } // its shelf was not drawn yet
+  for (let d = back && back.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; // a shelf, and the group around it
   (back || opener || q).focus({ preventScroll: !back });
   if (back) back.scrollIntoView({ block: 'nearest' });
 });

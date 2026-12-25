@@ -2,7 +2,7 @@
 // (Harsh, 19 Dec 2026: "make the page of each section interactive. like there should be something in the background";
 // he picked this "Poster art" version over a colour-only wash).
 // Mouse: the title under the pointer. Keyboard: the focused title. Touch: the title crossing the middle of the screen.
-// Each section starts from its first title. Reduced motion keeps that first title and drops the live changes.
+// A shelf of posters on Movies ([data-art]) counts as its front poster. Each section starts from its first title. Reduced motion keeps that first title and drops the live changes.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const main = document.querySelector('main');
 const layer = document.createElement('div');
@@ -33,19 +33,20 @@ function section() {
   const t = on && on.dataset.tab;
   if (t === tab && cur) return;
   tab = t;
-  const img = main.querySelector('[data-id] img');
+  const img = main.querySelector('[data-art] img, [data-id] img');
   if (img) show(img.currentSrc || img.src);
 }
 new MutationObserver(section).observe(main, { childList: true, subtree: true });
 section();
 
 if (!calm) {
-  main.addEventListener('focusin', e => { const el = e.target.closest('[data-id]'); if (el) soon(el, 0); });
+  const T = '[data-id], [data-art]';
+  main.addEventListener('focusin', e => { const el = e.target.closest(T); if (el) soon(el, 0); });
   if (matchMedia('(hover: hover)').matches) {
-    main.addEventListener('pointerover', e => { const el = e.target.closest('[data-id]'); if (el) soon(el, 120); });
+    main.addEventListener('pointerover', e => { const el = e.target.closest(T); if (el) soon(el, 120); });
   } else {
     const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) soon(e.target, 250); }, { rootMargin: '-48% 0px -48% 0px' });
-    const watch = () => main.querySelectorAll('[data-id]').forEach(el => io.observe(el));
+    const watch = () => main.querySelectorAll(T).forEach(el => io.observe(el));
     new MutationObserver(() => { io.disconnect(); watch(); }).observe(main, { childList: true, subtree: true });
     watch();
   }
