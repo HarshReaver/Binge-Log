@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -24553,6 +24553,26 @@
     "genres": []
    },
    "poster": "film-chor-nikal-ke-bhaga.webp"
+  },
+  {
+   "id": "film-die-another-day",
+   "title": "Die Another Day",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0246460",
+    "name": "Die Another Day",
+    "year": 2002,
+    "released": "2002-11-20",
+    "releasedFrom": "wikipedia",
+    "tmdb": 36669,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Spy"
+    ]
+   }
   }
  ],
  "franchises": [
@@ -25583,7 +25603,8 @@
       "film-quantum-of-solace",
       "film-skyfall",
       "film-spectre",
-      "film-no-time-to-die"
+      "film-no-time-to-die",
+      "film-die-another-day"
      ]
     }
    ],
