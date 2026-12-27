@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -23213,6 +23213,20 @@
      "Adventure",
      "Science-Fiction"
     ]
+   }
+  },
+  {
+   "id": "web-krishna-balram",
+   "title": "Krishna Balram",
+   "kind": "web",
+   "status": "watched",
+   "group": "cartoons",
+   "poster": "web-krishna-balram.webp",
+   "info": {
+    "src": "imdb",
+    "id": "tt6559996",
+    "name": "Krishna Balram",
+    "year": 2008
    }
   },
   {
