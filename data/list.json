@@ -24616,6 +24616,26 @@
     ]
    },
    "poster": "film-beast-2.webp"
+  },
+  {
+   "id": "film-ong-bak-2",
+   "title": "Ong Bak 2",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt0785035",
+    "name": "Ong Bak 2",
+    "year": 2008,
+    "released": "2008-12-04",
+    "releasedFrom": "wikipedia",
+    "tmdb": 16353,
+    "genres": [
+     "Martial Arts"
+    ]
+   },
+   "posterFrom": "wikipedia",
+   "poster": "film-ong-bak-2.webp"
   }
  ],
  "franchises": [
@@ -26232,7 +26252,8 @@
       "film-bullet-train-explosion",
       "film-the-great-flood",
       "film-rumble-in-the-bronx",
-      "film-rise-of-the-legend"
+      "film-rise-of-the-legend",
+      "film-ong-bak-2"
      ]
     }
    ]
