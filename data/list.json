@@ -7280,7 +7280,8 @@
      "Horror"
     ]
    },
-   "poster": "film-evil-dead.webp"
+   "poster": "film-evil-dead.webp",
+   "posterFrom": "tmdb"
   },
   {
    "id": "film-evil-dead-rise",
