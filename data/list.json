@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-27",
  "source": "original anime watchlist.docx",
  "items": [
   {
@@ -24574,6 +24574,47 @@
     ]
    },
    "poster": "film-die-another-day.webp"
+  },
+  {
+   "id": "film-chopsticks",
+   "title": "Chopsticks",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt10243678",
+    "name": "Chopsticks",
+    "year": 2019,
+    "released": "2019-05-31",
+    "releasedFrom": "wikipedia",
+    "tmdb": 601801,
+    "genres": [
+     "Drama"
+    ]
+   },
+   "poster": "film-chopsticks.webp"
+  },
+  {
+   "id": "film-beast-2",
+   "title": "Beast",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt13223398",
+    "name": "Beast",
+    "year": 2022,
+    "released": "2022-08-19",
+    "releasedFrom": "wikipedia",
+    "tmdb": 760741,
+    "genres": [
+     "Action",
+     "Horror",
+     "Thriller",
+     "Drama"
+    ]
+   },
+   "poster": "film-beast-2.webp"
   }
  ],
  "franchises": [
@@ -26134,7 +26175,8 @@
       "film-fall",
       "film-eden-lake",
       "film-togo",
-      "film-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe"
+      "film-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
+      "film-beast-2"
      ]
     }
    ]
@@ -26577,7 +26619,8 @@
       "film-billa",
       "film-players",
       "film-rebel",
-      "film-chor-nikal-ke-bhaga"
+      "film-chor-nikal-ke-bhaga",
+      "film-chopsticks"
      ]
     }
    ]
