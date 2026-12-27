@@ -179,6 +179,7 @@ let data = null, who = '', editing = null, cands = [];
 // The poster picked by hand (a candidate, or 'keep', 'auto', 'none', 'file') and its image file. A lookup still running (IMDb,
 // TVmaze, AniList) redraws the choices when it answers; the pick survives that. A new title, search or edit starts again.
 let choice = null, choiceFile = null;
+let lookup = 0; // goes up with every title clicked and every search: one that answers late, after another began, changes nothing
 const connect = $('[data-connect]'), app = $('[data-app]'), loading = $('[data-loading]');
 const cform = $('[data-connect-form]'), cstatus = $('[data-connect-status]');
 const form = $('[data-form]'), fstatus = $('[data-status]'), saveBtn = $('[data-save]'), lstatus = $('[data-list-status]');
@@ -291,13 +292,15 @@ $('[data-cands]').addEventListener('change', e => {
   else if (el.matches('[data-file]') && el.files[0]) { choice = 'file'; choiceFile = el.files[0]; }
 });
 async function find() {
-  choice = choiceFile = null; // a new search: pick again
   const q = F.title.value.trim();
   if (!q) { F.title.setAttribute('aria-invalid', 'true'); $('#f-title-err').hidden = false; F.title.focus(); return; }
+  const mine = ++lookup; choice = choiceFile = null; // a new search: pick again
   const btn = $('[data-find]'); btn.disabled = true; btn.textContent = 'Searching...';
   const src = $('[data-source]').value;
-  try { cands = src === 'tvmaze' ? await searchTVmaze(q) : src === 'films' ? await searchFilms(q, false) : await searchAniList(q, F.kind.value); renderCands(); }
-  catch (e) { cands = []; renderCands(e.message || 'The search did not work. Check the connection and try again.'); }
+  let list = [], note;
+  try { list = src === 'tvmaze' ? await searchTVmaze(q) : src === 'films' ? await searchFilms(q, false) : await searchAniList(q, F.kind.value); }
+  catch (e) { note = e.message || 'The search did not work. Check the connection and try again.'; }
+  if (mine === lookup) renderCands(note, null, list);
   btn.disabled = false; btn.textContent = 'Find poster';
 }
 $('[data-find]').addEventListener('click', find);
@@ -380,7 +383,7 @@ async function searchWikipedia(q) {
   return pages.filter(p => /\b(series|show|sitcom|anime|film|drama)\b/i.test(p.description || '') && !/\bseason\b/i.test(p.title)).map(p => {
     const label = p.title.replace(/\s*\([^()]*\b(series|film|show|TV)\b[^()]*\)$/i, '');
     return {
-      label, wiki: true, sub: (p.description || '') + ' (Wikipedia)', thumb: p.thumbnail && p.thumbnail.source, image: p.thumbnail && p.thumbnail.source, names: [label],
+      label, wiki: true, sub: (p.description || '') + ' (Wikipedia)', thumb: p.thumbnail && p.thumbnail.source, image: p.thumbnail && p.thumbnail.source, wide: !!p.thumbnail && p.thumbnail.width >= p.thumbnail.height, names: [label],
       info: { src: 'wikipedia', name: p.title, page: 'https://en.wikipedia.org/wiki/' + encodeURIComponent(p.title.replace(/ /g, '_')) }
     };
   });
@@ -423,41 +426,44 @@ function chooseSugg(i) {
     return;
   }
   const c = s.cand, kind = F.kind.value, others = suggList.filter(x => x.cand && x.cand !== c).map(x => x.cand);
-  picked = c; choice = choiceFile = null;
+  // The title clicked is the poster picked. A lookup may put a better copy of that title in its place, but never moves the pick to
+  // "Find it for me": films did, two seconds after the click (Harsh, 27 Dec 2026). IMDb's copy is no sharper on a card, and often another picture.
+  const mine = ++lookup, late = () => mine !== lookup || picked !== c; // another title, a search, Clear or typing came in between
+  picked = c; choice = c.image && !c.wide ? c : null; choiceFile = null;
   F.title.value = c.label;
   updateDupeNote();
   F.title.focus();
   if (c.kitsu) { // prefer AniList's entry for the same show: genres, and links to AniList and MyAnimeList
     renderCands('Finding the best poster...', null, [c]);
     searchAniList(c.names[1] || c.label, kind, 8).then(al => {
-      if (picked !== c) return; // another title was chosen meanwhile
+      if (late()) return;
       const names = new Set(c.names.map(norm));
       const same = al.find(m => m.names.some(n => names.has(norm(n))));
-      if (same) { picked = same; cands = [same, c].concat(al.filter(m => m !== same)); } else cands = [c].concat(al);
+      if (same) { picked = same; if (choice === c) choice = same; cands = [same, c].concat(al.filter(m => m !== same)); } else cands = [c].concat(al);
       renderCands(); updateDupeNote();
-    }, () => { if (picked === c) { cands = [c].concat(others); renderCands(); } });
+    }, () => { if (!late()) { cands = [c].concat(others); renderCands(); } });
     return;
   }
-  if (c.film) { // Wikidata gives the IMDb id, release day and genres; IMDb has the sharper poster
+  if (c.film) { // Wikidata gives the IMDb id, release day and genres
     cands = [c].concat(others);
     renderCands('Checking IMDb and the release date...');
     withFacts(c).then(() => {
-      if (picked !== c) return;
+      if (mine !== lookup) return;
       updateDupeNote();
-      const imdb = c.info.src === 'imdb';
-      renderCands(imdb ? 'Wikipedia\'s poster is small. Keep "Find it for me" and GitHub adds the sharper IMDb poster a minute after you save, or pick one here.' : null, imdb ? 'auto' : null);
+      $('[data-poster-help]').textContent = 'The poster you pick is saved with the title.' + (c.info.src === 'imdb' ? ' "Find it for me" takes IMDb\'s main one instead, which can be a different picture.' : '');
     });
     return;
   }
   if (c.wiki) { // Wikipedia knows the name; TVmaze usually has the poster
-    renderCands('Finding the poster...', null, [c]);
+    const own = c.image ? [c] : [], start = choice ? null : 'auto'; // no picture there, or a wide title card: GitHub looks for a poster
+    renderCands('Finding the poster...', start, own);
     searchTVmaze(c.label).then(tv => {
-      if (picked !== c) return; // another title was chosen meanwhile
+      if (late()) return;
       const same = tv.find(m => norm(m.label) === norm(c.label));
-      if (same) { picked = same; cands = [same].concat(tv.filter(m => m !== same), c.image ? [c] : []); renderCands(); }
-      else { cands = tv.concat(c.image ? [c] : []); renderCands('No exact poster match. Keep "Find it for me" and GitHub also checks IMDb, or pick one.', 'auto'); }
+      if (same) { picked = same; if (choice === c) choice = same; cands = [same].concat(tv.filter(m => m !== same), own); renderCands(); }
+      else { cands = own.concat(tv); renderCands(start ? 'No exact poster match. Keep "Find it for me" and GitHub also checks IMDb, or pick one.' : 'TVmaze has no poster for this one, so this is Wikipedia\'s. "Find it for me" checks IMDb instead.', start); }
       updateDupeNote();
-    }, () => { if (picked === c) { cands = c.image ? [c] : []; renderCands(null, 'auto'); } });
+    }, () => { if (!late()) { cands = own; renderCands(null, start); } });
     return;
   }
   cands = [c].concat(others);
