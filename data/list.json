@@ -24655,6 +24655,26 @@
     ]
    },
    "poster": "web-running-wild-with-bear-grylls.webp"
+  },
+  {
+   "id": "film-insidious-out-of-the-further",
+   "title": "Insidious: Out of the Further",
+   "kind": "film",
+   "status": "watched",
+   "info": {
+    "src": "imdb",
+    "id": "tt32393988",
+    "name": "Insidious: Out of the Further",
+    "year": 2026,
+    "released": "2026-08-21",
+    "releasedFrom": "wikipedia",
+    "tmdb": 1291595,
+    "genres": [
+     "Horror"
+    ]
+   },
+   "posterFrom": "wikipedia",
+   "poster": "film-insidious-out-of-the-further.webp"
   }
  ],
  "franchises": [
@@ -25655,7 +25675,8 @@
       "film-insidious-chapter-2",
       "film-insidious-chapter-3",
       "film-insidious-the-last-key",
-      "film-insidious-the-red-door"
+      "film-insidious-the-red-door",
+      "film-insidious-out-of-the-further"
      ]
     }
    ]
