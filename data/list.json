@@ -24636,6 +24636,25 @@
    },
    "posterFrom": "wikipedia",
    "poster": "film-ong-bak-2.webp"
+  },
+  {
+   "id": "web-running-wild-with-bear-grylls",
+   "title": "Running Wild with Bear Grylls",
+   "kind": "web",
+   "status": "watched",
+   "group": "factual",
+   "info": {
+    "src": "tvmaze",
+    "id": 2438,
+    "name": "Running Wild with Bear Grylls",
+    "year": 2014,
+    "net": "National Geographic",
+    "genres": [
+     "Action",
+     "Adventure"
+    ]
+   },
+   "poster": "web-running-wild-with-bear-grylls.webp"
   }
  ],
  "franchises": [
